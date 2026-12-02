@@ -38,30 +38,20 @@ def tower(c,x,y):
   line(c,x+a,y+b,x+aa,y+bb,MUTED,1)
  for dx in [1,19]:line(c,x+dx,y+23,x+dx,y+27,MUTED,.8)
 def building(c,x,y):
- # Filled isometric volumes rather than the old outline-only factory symbol.
- def poly(points,fill):
-  p=c.beginPath();p.moveTo(x+points[0][0],H-y-points[0][1])
-  for a,b in points[1:]:p.lineTo(x+a,H-y-b)
-  p.close();c.setFillColor(HexColor(fill));c.drawPath(p,fill=1,stroke=0)
- poly([(0,8),(21,3),(33,10),(12,15)],'#c6cebe')
- poly([(0,8),(12,15),(12,31),(0,24)],'#809179')
- poly([(12,15),(33,10),(33,26),(12,31)],'#aab89e')
- for dx in [16,23,29]:
-  yy=16-(dx-16)*.235
-  poly([(dx,yy),(dx+2.6,yy-.6),(dx+2.6,yy+4),(dx,yy+4.6)],INK)
- poly([(18,24),(24,22.6),(24,28.2),(18,29.6)],INK)
+ # Flat schematic building symbol: no perspective, shading or architectural render.
+ c.setStrokeColor(HexColor(MUTED));c.setLineWidth(1.1)
+ c.roundRect(x+5,H-y-29,23,26,1,fill=0,stroke=1)
+ for dx in [10,19]:
+  for dy in [9,16]:
+   c.rect(x+dx,H-y-dy-3,3,3,fill=0,stroke=1)
+ c.rect(x+14,H-y-29,5,6,fill=0,stroke=1)
+ line(c,x+2,y+29,x+31,y+29,MUTED,1.1)
 def battery(c,x,y):
- # Small dimensional ESS cabinet with the product's distinctive round display.
- def poly(points,fill):
-  p=c.beginPath();p.moveTo(x+points[0][0],H-y-points[0][1])
-  for a,b in points[1:]:p.lineTo(x+a,H-y-b)
-  p.close();c.setFillColor(HexColor(fill));c.drawPath(p,fill=1,stroke=0)
- poly([(0,4),(12,0),(23,3),(11,7)],'#e4e6df')
- poly([(0,4),(11,7),(11,32),(0,29)],'#b9c1b2')
- poly([(11,7),(23,3),(23,28),(11,32)],'#f1f2eb')
- line(c,x+11,y+32,x+23,y+28,INK,1.3)
- c.setStrokeColor(HexColor(GREEN));c.setFillColor(HexColor(INK));c.setLineWidth(1.2);c.circle(x+17,H-y-15,3.2,fill=1,stroke=1)
- for dy in [23,25,27]:line(c,x+13,y+dy,x+21,y+dy-2,MUTED,.45)
+ # Matching flat ESS symbol; the selected flow diagram remains the focus.
+ c.setStrokeColor(HexColor(GREEN));c.setLineWidth(1.1)
+ c.roundRect(x+2,H-y-31,19,29,2,fill=0,stroke=1)
+ c.circle(x+11.5,H-y-12,3.8,fill=0,stroke=1)
+ for dy in [22,25]:line(c,x+6,y+dy,x+17,y+dy,GREEN,.8)
 def figure(lang):
  en=lang=='EN';b=BytesIO();c=canvas.Canvas(b,pagesize=(W,H))
  for n,x in enumerate([38,306]):
