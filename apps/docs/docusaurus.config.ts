@@ -48,7 +48,7 @@ const config: Config = {
     ],
   ],
 
-  clientModules: [require.resolve('./src/clientModules/reading.js')],
+  clientModules: [require.resolve('./src/clientModules/reading.js'), require.resolve('../shared/visual.js')],
 
   headTags: [
     {
@@ -111,7 +111,7 @@ const config: Config = {
           onUntruncatedBlogPosts: 'ignore',
         },
         theme: {
-          customCss: ['./src/css/fonts.css', './src/css/custom.css', './src/css/editorial.css'],
+          customCss: ['./src/css/fonts.css', './src/css/custom.css', './src/css/editorial.css', '../shared/visual.css'],
         },
         sitemap: {
           lastmod: 'date',

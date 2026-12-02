@@ -1,5 +1,6 @@
 ---
 import '../styles/fonts.css';
+import '../../../shared/visual.css';
 import '../styles/story.css';
 import { storyRoutes, type StoryLanguage } from '../data/home-story';
 import { commercialPaths } from '../../config/public-sites.mjs';
@@ -71,5 +72,6 @@ const canonical = commercialCanonical(commercialPaths[lang][page]);
    <div class="footer-bottom"><span>© 2026 Stroomlijnen B.V.</span><span>{en ? 'Energy, charging and control. Designed to work together.' : 'Energie, laden en besturing. In samenhang ontworpen.'}</span><span>{en ? 'Chamber of Commerce' : 'KVK'} 93264526</span></div>
   </footer>
   <script>import '../scripts/energy-story';</script>
- </body>
+ <script>import '../../../shared/visual.js';</script>
+  </body>
 </html>

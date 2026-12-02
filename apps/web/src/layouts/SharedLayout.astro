@@ -1,5 +1,6 @@
 ---
 import '../styles/fonts.css';
+import '../../../shared/visual.css';
 import '../styles/commercial.css';
 import '../styles/commercial-refresh.css';
 import { gatewayOrigin, commercialPaths, legacyPaths } from '../../config/public-sites.mjs';
@@ -39,6 +40,7 @@ const canonical = (l: Lang) => new URL(paths[l], gatewayOrigin).href;
     </div></header>
     <main id="main" tabindex="-1"><slot /></main>
     <footer class="shell shared-foot"><span>© {new Date().getFullYear()} Stroomlijnen B.V.</span>{page === 'receipt' && <a href={commercialPaths[lang].contact}>Contact</a>}<a href={gatewayHome(lang)}>{en ? 'All sectors' : 'Alle sectoren'}</a></footer>
+  <script>import '../../../shared/visual.js';</script>
   </body>
 </html>
 <style>

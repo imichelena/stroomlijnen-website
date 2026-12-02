@@ -83,12 +83,14 @@ function render(lang,page) {
   const desc=page==='home'?t.description:t.safetyIntro;
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${canonical+routes[lang][page]}">
   ${['nl','en','x-default'].map(l=>`<link rel="alternate" hreflang="${l}" href="${canonical+routes[l==='en'?'en':'nl'][page]}">`).join('')}
-  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${canonical}/assets/${page==='home'?'hotel-1536':'ess-detail'}.webp"><meta property="og:url" content="${canonical+routes[lang][page]}"><meta name="theme-color" content="#f5f4ef"><link rel="icon" href="/assets/favicon-hospitality.svg"><link rel="stylesheet" href="/assets/site.css">${page==='home'?'<link rel="stylesheet" href="/assets/ems.css"><script src="/assets/ems.js" defer></script>':''}<script src="/assets/nav.js" defer></script></head>
+  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${canonical}/assets/${page==='home'?'hotel-1536':'ess-detail'}.webp"><meta property="og:url" content="${canonical+routes[lang][page]}"><meta name="theme-color" content="#f5f4ef"><link rel="icon" href="/assets/favicon-hospitality.svg"><link rel="stylesheet" href="/assets/site.css">${page==='home'?'<link rel="stylesheet" href="/assets/ems.css"><script src="/assets/ems.js" defer></script>':''}<script src="/assets/nav.js" defer></script><link rel="stylesheet" href="/assets/visual.css"><script src="/assets/visual.js" defer></script></head>
   <body>${header(lang,page)}<main id="main">${page==='home'?home(lang):safety(lang)}</main>${footer(lang)}</body></html>`;
 }
 await rm(output,{recursive:true,force:true});
 await mkdir(output,{recursive:true});
 await cp(join(root,'assets'), join(output,'assets'), {recursive:true});
+await cp(join(root,'../shared/visual.css'), join(output,'assets/visual.css'));
+await cp(join(root,'../shared/visual.js'), join(output,'assets/visual.js'));
 for(const lang of ['nl','en']) for(const page of ['home','safety']){
   const dir=join(output,routes[lang][page]);
   await mkdir(dir,{recursive:true});

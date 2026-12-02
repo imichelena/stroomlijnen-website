@@ -1,0 +1,119 @@
+/* Shared visual hierarchy across the gateway, sector sites and knowledge base. */
+:root {
+  --sl-logo-width: 240px;
+  --sl-title-size: clamp(42px, 4.4vw, 64px);
+  --sl-section-size: clamp(32px, 3.2vw, 46px);
+  --sl-header-clearance: 112px;
+  --sl-image-radius: 14px;
+  --sl-image-shadow: 0 7px 16px -10px rgb(21 47 57 / 32%);
+}
+html:root { scroll-padding-top: var(--sl-header-clearance); }
+body main :is(section[id], article[id], h1[id], h2[id], h3[id]) {
+  scroll-margin-top: 0;
+}
+body h1 { font-size: var(--sl-title-size) !important; line-height: 1.12 !important; }
+body h2 { font-size: var(--sl-section-size) !important; line-height: 1.16 !important; }
+body h3 { font-size: clamp(22px, 2vw, 28px) !important; line-height: 1.25 !important; }
+body :is(h4, h5, h6) { font-size: 20px !important; line-height: 1.3 !important; }
+
+body :is(header.site-header, header.mast, header.masthead, header.header) {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #e8ecdf;
+  border-bottom: 1px solid #b9c5ad;
+  box-shadow: 0 4px 12px -10px rgb(21 47 57 / 40%);
+}
+body :is(.wordmark img, .brand img, .nav-logo img),
+body.gateway .wordmark {
+  width: var(--sl-logo-width);
+  max-width: none;
+  height: auto;
+}
+body :is(.footer-brand img, .footer-main .wordmark img) { width: var(--sl-logo-width); height: auto; }
+body :is(.site-header .nav-inner, .header-inner, .masthead-inner) { min-height: 88px; }
+body .site-header nav.is-open,
+body .site-header .nav-links { background: #e8ecdf; }
+body .site-header { --header-height: 94px; }
+body .site-header .primary-nav { margin-left: auto; }
+body .site-header .nav-links { margin-left: 0; }
+body .header .header-inner { flex-wrap: wrap; gap: .75rem; }
+body .nav-logo span { font-size: 1.1rem; }
+body .day-sticky { top: var(--sl-header-clearance); }
+
+main img:not([src*="logo"]):not([src*="mark.png"]),
+main figure > svg {
+  border-radius: var(--sl-image-radius);
+  box-shadow: var(--sl-image-shadow);
+}
+body .gateway .card-art,
+body.gateway .card-art,
+body .team-photo {
+  overflow: hidden;
+  border-radius: var(--sl-image-radius);
+  box-shadow: var(--sl-image-shadow);
+}
+body.gateway .destination { border-radius: var(--sl-image-radius); }
+body .team-photo img { filter: grayscale(1); }
+body.gateway h1 em { white-space: normal; }
+
+/* Hospitality shares the pale green band; the transparent logo has no plaque. */
+body header.mast { background: #e8ecdf; color: #193335; }
+body .mast :is(.brand > span, .langs i, .langs a, .topnav a, .top-contact) { color: #193335; }
+body .mast .brand > span,
+body .mast .top-contact { border-color: #b9c5ad; }
+body .mast .brand img { background: transparent; border-radius: 0; padding: 0; }
+body .mast-inner { min-height: 88px; }
+body .mast :is(a:focus-visible, button:focus-visible) { outline-color: #406333; }
+
+/* Docusaurus keeps the same pale green header in both reading themes. */
+:root, html[data-theme='dark'] {
+  --ifm-navbar-height: 88px;
+  --ifm-navbar-background-color: #e8ecdf;
+  --ifm-navbar-link-color: #193335;
+  --ifm-navbar-link-hover-color: #406333;
+}
+body .navbar { background: #e8ecdf; color: #193335; }
+body .navbar__logo { height: auto; }
+body .navbar__logo img { width: 220px; height: auto; max-width: none; }
+body .navbar__title { display: none; }
+body .navbar :is(button, .navbar__link) { color: #193335; }
+body .navbar-sidebar { background: var(--ifm-background-color); }
+
+@media (max-width: 1200px) {
+  body .mast-inner { flex-wrap: wrap; row-gap: .35rem; padding-block: .6rem; }
+  body .mast .topnav { order: 3; flex-basis: 100%; margin-left: 0; }
+  body .mast-right { margin-left: auto; }
+  :root { --sl-header-clearance: 140px; }
+}
+@media (max-width: 800px) {
+  :root { --sl-logo-width: 190px; --sl-title-size: 40px; --sl-section-size: 32px; --sl-header-clearance: 130px; }
+  body .site-header { height: 82px; --header-height: 82px; padding-inline: 16px; gap: 12px; }
+  body .site-header nav.is-open { top: 82px; }
+  body .nav-logo { flex-direction: column; align-items: flex-start; gap: 2px; }
+  body .nav-logo span { border: 0; padding: 0; font-size: .85rem; }
+  body .site-header .nav-inner { width: 100%; min-height: 82px; gap: 10px; }
+  body .site-header .primary-nav { margin-left: auto; }
+  body .brand { flex-wrap: wrap; gap: .45rem; }
+  body .mast .brand { display: block; }
+  body .mast .brand > span { display: block; border: 0; padding: .2rem 0 0; font-size: .9rem; }
+  body .navbar__logo img { width: 190px; }
+  body .navbar { padding-inline: .5rem; }
+  body .day-sticky { top: var(--sl-header-clearance); }
+  body h3 { font-size: 24px !important; }
+  body :is(h4,h5,h6) { font-size: 19px !important; }
+}
+@media (max-width: 380px) {
+  :root { --sl-logo-width: 170px; --sl-title-size: 35px; --sl-section-size: 29px; }
+  body .site-header { gap: 8px; padding-inline: 12px; }
+  body .site-header .wordmark img { max-width: none; }
+  body .navbar__logo img { width: 164px; }
+  body .navbar__brand { margin-right: 0; }
+  body.gateway .languages a { min-width: 30px; }
+}
+@media print {
+  body :is(header.site-header, header.mast, header.masthead, header.header) { position: static; }
+}
+
+body .network-path { border-radius: var(--sl-image-radius); box-shadow: var(--sl-image-shadow); }
+body .reading-progress { z-index: 110; }
