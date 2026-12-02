@@ -44,8 +44,9 @@
     "evidenceTitle": "Wat uw verzekeraar kan beoordelen",
     "evidence": "Voor het complete opslagsysteem is de elektrische veiligheid gecertificeerd volgens IEC 62933-5-2:2020. Het certificaat volgens IEC 63056:2020 geldt voor het batterijcluster. De UL 9540A-rapporten beschrijven proeven op afzonderlijke cellen. De IP55-behuizing is in de fabriek gecertificeerd.",
     "siteAssessment": "Voor plaatsing binnen of buiten beoordelen we met uw installateur de draagkracht, warmteafvoer, bereikbaarheid en brandveiligheid. Uw verzekeraar kan de certificaten, testrapporten en het plaatsingsplan opvragen. De opleveringstest en de beoordeling van de verzekering horen bij de gekozen locatie.",
-    "dimensions": "1,45 m breed × 1,33 m diep × 2,15 m hoog. Gewicht per kast: 2.650 ± 50 kg.",
-    "imageAlt": "Detail van de ESS 261 met de rode noodstop en het bedieningsvenster met groene lichtring."
+    "dimensions": "1,195 m breed × 1,80 m diep × 2,14 m hoog. Massa volgens het transportdossier: 2.700 kg.",
+    "imageAlt": "Detail van de ESS 261 met de rode noodstop en het bedieningsvenster met groene lichtring.",
+    "transportEvidence": "Het ESS 261-dossier bevat ook UN 38.3-transporttestdocumentatie voor model GCC261K-125, een classificatie voor zeevervoer als UN 3480 / klasse 9 en een veiligheidsinformatieblad (MSDS). Deze documenten gaan over vervoer en omgang met het product en staan los van certificering van de installatieveiligheid. Het zeevervoerrapport en de MSDS vermelden een geldigheid tot en met 31 december 2026."
   },
   "en": {
     "productTitle": "Battery storage for the evening peak",
@@ -92,7 +93,8 @@
     "evidenceTitle": "What your insurer can review",
     "evidence": "The complete storage system is certified for electrical safety to IEC 62933-5-2:2020. The IEC 63056:2020 certificate covers the battery cluster. The UL 9540A reports describe tests on individual cells. The enclosure is factory-certified to IP55.",
     "siteAssessment": "For indoor or outdoor installation, we review floor loading, heat removal, access and fire safety with your installer. Your insurer can request the certificates, test reports and siting plan. Site acceptance testing and the insurance assessment apply to the individual property.",
-    "dimensions": "1.45 m wide × 1.33 m deep × 2.15 m high. Weight per cabinet is 2,650 ± 50 kg.",
-    "imageAlt": "Detail of the ESS 261 showing the red emergency stop and the control window with its green light ring."
+    "dimensions": "1.195 m wide × 1.80 m deep × 2.14 m high. Mass stated in the transport dossier: 2,700 kg.",
+    "imageAlt": "Detail of the ESS 261 showing the red emergency stop and the control window with its green light ring.",
+    "transportEvidence": "The ESS 261 dossier also includes UN 38.3 transport testing documentation for model GCC261K-125, a UN 3480 / Class 9 sea-transport classification and a material safety data sheet (MSDS). These documents cover transport and handling; they are separate from installation safety certification. The sea-transport report and MSDS state validity through 31 December 2026."
   }
 }

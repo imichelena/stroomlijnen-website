@@ -67,6 +67,19 @@ Een batterij in een gebouw is een brandsafety-onderwerp, niet alleen een elektro
 
 Zie ook [Gemeente en verzekeraar](/docs/pandeneigenaren/gemeente-verzekeraar).
 
+## ESS 261: transportdocumentatie {#transport-documentation}
+
+Het productdossier voor de **ESS 261 / fabrikantmodel GCC261K-125** (261 kWh, 125 kW) bevat de volgende documenten. Ze vermelden Shenzhen Hongjiali New Energy Co., Ltd. als fabrikant.
+
+| Document | Referentie en uitgever | Reikwijdte |
+|---|---|---|
+| **UN 38.3-testrapport** | TSZ26GE053A01-01 · Shenzhen Tiansu Calibration and Testing · 21 augustus 2026 | Verwijst naar geverifieerde testgegevens van de interne batterijpakketten uit TSZ26GE053A02-01 volgens het UN Manual of Tests and Criteria, rev. 8, amendement 1, paragraaf 38.3. De testtabel vermeldt geslaagde T.1–T.8-tests op de toepasselijke pakket- en celniveaus. |
+| **UN 38.3-testoverzicht** | TSZ26GE053A01-03 · Shenzhen Tiansu · 21 augustus 2026 | Vat de transporttestresultaten voor het GCC261K-125-dossier samen en identificeert de batterij als 832 V, 314 Ah en 261 kWh. |
+| **Classificatie voor zeevervoer** | SEKSZ202608213985PXY560001 · Beijing DGM Air Transport Technology Development · 24 augustus 2026 | Classificeert het vermelde product als **UN 3480, lithium-ionbatterijen, klasse 9** volgens IMDG Code amendement 42-24. Het rapport vermeldt een geldigheid tot en met **31 december 2026**. |
+| **Veiligheidsinformatieblad (MSDS)** | TSZ26GE053A01-02 · Shenzhen Tiansu · 21 augustus 2026 | Informatie over gevaren, omgang, opslag, noodmaatregelen en vervoer. Het document vermeldt een geldigheid tot en met **31 december 2026**. |
+
+**Wat dit betekent:** de batterijtransporttests en de classificatie als gevaarlijke goederen zijn gedocumenteerd. Een MSDS is een veiligheidsinformatieblad, geen productveiligheidscertificaat. Deze documenten vervangen niet de locatiegebonden beoordeling van brandveiligheid, installatie en verzekering. De volledige documenten zijn op verzoek beschikbaar; bij het regelen van vervoer wordt de voor de zending geldige editie gecontroleerd.
+
 ## Wat het kost en wat er gesubsidieerd wordt
 
 Een batterij is de duurste component van het systeem. Er is wél subsidie op, maar met strikte voorwaarden. In 2026 geldt voor stationaire batterijen bij laadinfrastructuur (SPRILA):

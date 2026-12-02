@@ -56,6 +56,13 @@ const products = [
             <a class="text-link" download hreflang={code.toLowerCase()} href={`${docsOrigin}/brochures/Stroomlijnen-${product.file}-Brochure-${code}.pdf`}
               aria-label={`${product.title} · ${code === 'EN' ? 'English' : 'Nederlands'} (PDF)`}>{code === 'EN' ? 'English' : 'Nederlands'} ↓</a>
           )}</div>
+          {product.id === 'ess' && <div class="ess-documentation">
+            <h3>{en ? 'Documented for transport and handling' : 'Gedocumenteerd voor vervoer en gebruik'}</h3>
+            <p>{en
+              ? 'The GCC261K-125 dossier includes UN 38.3 transport testing documentation, UN 3480 / Class 9 sea-transport classification and an MSDS. Transport documentation is separate from installation safety certification.'
+              : 'Het GCC261K-125-dossier bevat UN 38.3-transporttestdocumentatie, een classificatie voor zeevervoer als UN 3480 / klasse 9 en een MSDS. Transportdocumentatie staat los van certificering van de installatieveiligheid.'}</p>
+            <a class="text-link" href={docsOrigin + (en ? '/en' : '') + '/docs/energie/ess/#transport-documentation'}>{en ? 'View the reports, scope and validity' : 'Bekijk de rapporten, reikwijdte en geldigheid'} →</a>
+          </div>}
           {product.id === 'dc' && <p class="other-chargers">
             {en ? 'For longer parking stays, there is also a 22 kW AC charger. A mobile 30 kW DC charger is available for temporary use.' : 'Voor voertuigen die langer geparkeerd staan is er ook een 22 kW AC-lader. Voor tijdelijk gebruik is er een mobiele DC-lader van 30 kW.'}
             {' '}<a href={docsOrigin + (en ? '/en' : '') + '/docs/pandeneigenaren/ac-vs-dc-laders/'}>{en ? 'Compare chargers' : 'Vergelijk de laders'} →</a>
@@ -67,6 +74,9 @@ const products = [
 </Layout>
 
 <style>
+  .ess-documentation { margin-top: 1.5rem; }
+  .ess-documentation h3 { font-size: 1.05rem; margin-bottom: .5rem; }
+  .ess-documentation p { font-size: .95rem; margin-bottom: .65rem; }
   .brochure-links { display:flex; align-items:baseline; flex-wrap:wrap; gap:.5rem 1.25rem; }
   .hardware-intro { padding-block: clamp(3rem, 6vw, 6rem) 2.5rem; }
   .hardware-intro p:not(.eyebrow) { max-width: 59ch; margin-top: 1.25rem; font-size: clamp(1.1rem, 1.5vw, 1.35rem); }
