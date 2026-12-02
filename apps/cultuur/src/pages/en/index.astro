@@ -2,16 +2,16 @@
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout lang="en" title="Charging for theatres and touring companies" activeNav="/" bodyClass="page-index">
-
+<Layout lang="en" title="Stroomlijnen — Charging for theatres and touring companies" activeNav="/" bodyClass="page-index">
+<!-- Hero — proposition first, products after -->
   <section class="hero">
     <div class="container">
       <div class="hero-grid">
 
-          <h1>Together we keep theatre <em>on the road</em></h1>
+          <h1>Install a charger now and you stay in <em>every touring plan</em></h1>
         <div class="hero-content">
-          <p class="hero-sub">The Dutch touring circuit is one of a kind. It’s worth keeping.</p>
-          <p class="hero-sub">Zero-emission zones, road charges and high diesel prices are changing how shows travel. Now is the time to plan the switch to electric.</p>
+          <p class="hero-sub">From 2030, diesel trucks will no longer be allowed into city centres. Touring companies are switching to electric now. And an electric truck only books venues where it can charge.</p>
+          <p class="hero-sub">With a Stroomlijnen charger, productions keep coming to you. You earn from power you do not use during the day. And you have nothing to look after yourself.</p>
           <div class="hero-ctas">
             <a href="/en/venues/" class="btn btn-primary">For venues →</a>
             <a href="/en/companies/" class="btn btn-outline">For touring companies →</a>
@@ -29,17 +29,17 @@ import Layout from '../../layouts/Layout.astro';
     </div>
   </section>
 
-
+  <!-- Core message between the two blocks -->
   <section class="claim-banner">
     <div class="container">
       <div class="claim-pair">
-        <p class="claim-line">As more companies go electric, they’ll need to know which venues can charge their trucks.</p>
-        <p class="claim-line">A charger at your stage door gives tour planners a reason to put you on the route.</p>
+        <p class="claim-line">Productions will only tour to theatres where they can charge.</p>
+        <p class="claim-line">Together we keep theatre running.</p>
       </div>
     </div>
   </section>
 
-
+<!-- Story: why this matters now — photo left, text right -->
   <section class="story">
     <div class="container">
       <div class="story-grid">
@@ -56,63 +56,114 @@ import Layout from '../../layouts/Layout.astro';
           </p>
         </div>
         <div class="story-text">
-          <p>Stroomlijnen grew out of Lichtwerk, Jacco Patist’s theatre production company. On tour, we see what it takes to get lighting, sound and scenery into a city-centre venue. As zero-emission zones expand, artists and their production teams are already factoring electric trucks into their next investment. Diesel costs and road charges make that decision more pressing. And an electric truck needs somewhere to charge at its destination, even when the theatre is outside a zero-emission zone.</p>
+          <h2 class="story-title">Why now?</h2>
+          <p>Touring companies are choosing their new trucks now.</p>
+          <p>High diesel prices, road charges and city-centre diesel bans make going electric unavoidable. But that truck has to be able to charge at every stop. Even if your theatre sits outside a zero-emission zone.</p>
+          <p>The theatre that installs a charger first becomes the one productions want to drive to. The one that waits runs the risk of having its tour planned around.</p>
+          <p>Stroomlijnen is a subsidiary of Lichtwerk, Jacco Patist’s theatre technology company. We know the loading dock, the build day and the performance evening from the inside. So you are talking to people who understand how a theatre works.</p>
         </div>
       </div>
 
       <div class="story-summary">
-        <h2>A venue’s grid connection is sized for the show.</h2>
-        <p>For much of the day, some of that power is available at the loading dock. If touring companies invest in electric vehicles and venues give them somewhere to plug in, theatre and concerts can keep travelling the length of the country, from Groningen to Maastricht.</p>
+        <h2>The setup is actually quite simple.</h2>
+        <p>Every venue has a power connection with plenty of spare capacity for most of the day. If touring companies invest in new vehicles, and every venue installs a charger, we can keep bringing theatre and concerts to the whole country, from Groningen to Maastricht, long into the future.</p>
+      </div>
+
+      <!-- New block below "The setup is actually quite simple." — photo right -->
+      <div class="next-grid">
+        <div class="next-text">
+          <h2 class="next-lead">Stroomlijnen:<br>not a standalone product, but part of a complete solution.</h2>
+        </div>
+        <figure class="next-figure">
+          <img src="/images/ems-edge-e410-1280.jpg"
+               srcset="/images/ems-edge-e410-640.jpg 640w, /images/ems-edge-e410-1280.jpg 1280w"
+               sizes="(max-width: 760px) 100vw, 50vw"
+               width="1280" height="853"
+               alt="Stroomlijnen EMS" loading="lazy" decoding="async">
+        </figure>
       </div>
     </div>
   </section>
 
-
+  <!-- Eight pillars: what Stroomlijnen delivers (2 rows of 4) -->
   <section>
     <div class="container">
+      <h2 class="pillars-title">What you get, and what it does for you</h2>
       <div class="pillars">
         <div class="pillar">
           <h4>Hardware</h4>
-          <p>We import our modular 120 kW DC chargers directly and keep stock in the Netherlands. Each comes with a two-year warranty and hot-swappable power modules.</p>
+          <p>Direct import, our own stock in the Netherlands. Modular 120 kW DC chargers with a two-year warranty. Hot-swappable power modules.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>Your charger is up and running quickly. And if a part fails, you do not wait weeks for an engineer or a part from abroad.</p>
+          </article>
         </div>
         <div class="pillar">
           <h4>Software</h4>
-          <p>We develop and validate our own software, configure it for each venue and support building automation and control systems (GACS).</p>
+          <p>Our own validated software. Not one size fits all, but configured to suit each venue. GACS compatible.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>The charger adapts to your building, not the other way round. It works with your building management system, so your technical team does not have to build anything around it.</p>
+          </article>
         </div>
         <div class="pillar">
-          <h4>Cybersecurity</h4>
-          <p>Chargers communicate over a private network with no public internet endpoint. Plug &amp; Charge uses digital credentials to identify the vehicle.</p>
+          <h4>Cyber security</h4>
+          <p>Zero Trust Architecture: not visible on the internet. We use the same class of cryptography as online banking.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>Your charger is not a back door into your ticketing system or office network. Your IT team and your insurer have nothing to worry about, and paying is as secure as at your bank.</p>
+          </article>
         </div>
         <div class="pillar">
           <h4>Platform</h4>
-          <p>See charging sessions, payments, CO₂ reports and incidents in one portal. Set your own commercial rate. We test updates separately, including compatibility with the installed equipment.</p>
+          <p>Portal with all charging sessions, invoices, CO₂ reporting and incidents. Set your own commercial rate. Updates are tested separately in advance, including for compatibility, with a guarantee that your charger keeps working.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>You see at a glance what the charger earns, and it is paid into your account automatically each month. You decide what commercial charging costs. Your CO₂ figures are ready for your sustainability report. And an update never takes your charger offline.</p>
+          </article>
         </div>
         <div class="pillar">
           <h4>Energy management</h4>
-          <p>We programme the energy management system (EMS) for your venue. It keeps charging within your contracted power limit and continues to operate locally if the internet connection drops.</p>
+          <p>Our energy management system (EMS) is fully programmable to your site and never charges above your contracted capacity. It keeps working without an internet connection.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>Your performance always comes first. No equipment failing during the premiere, and no extra costs for going over your contracted capacity. Even if the internet drops out.</p>
+          </article>
         </div>
         <div class="pillar">
           <h4>Service</h4>
-          <p>Round-the-clock monitoring, remote diagnostics and a response within four hours. We keep spare parts in stock and can provide a mobile backup if a DC charger fails.</p>
+          <p>24/7 monitoring, remote diagnostics, response within 4 hours. Mobile backup charger if a DC charger fails. Parts in stock.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>If something goes wrong, we often know before you do.</p>
+          </article>
         </div>
         <div class="pillar">
           <h4>Fire safety</h4>
-          <p>The charging system can connect to the venue’s fire alarm panel. Fire crews can then switch off the chargers in a single action.</p>
+          <p>Our charging system can be connected to the fire alarm panel, so the fire service can switch the chargers off in a single action.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>The charger fits into your existing fire safety plan. That makes the conversation with the fire service, the municipality and your insurer much easier, and in an emergency it is one single action.</p>
+          </article>
         </div>
         <div class="pillar">
-          <h4>EREs and the Cultuurfonds</h4>
-          <p>All proceeds from emission reduction units (EREs) go to the Cultuurfonds to support musicians, theatre makers and their projects.</p>
+          <h4>EREs &amp; the Cultuurfonds</h4>
+          <p>All proceeds from emission reduction units (EREs) go to the Cultuurfonds, for projects and makers in music and theatre.</p>
+          <article class="benefit">
+            <p class="benefit-kicker"><span class="benefit-check" aria-hidden="true">✓</span>Your benefit</p>
+            <p>Your charger supports the makers on your stage. And as a venue you get €9,000 off the purchase price in return. A good story for your audience, funds and municipality.</p>
+          </article>
         </div>
       </div>
     </div>
   </section>
 
-
+  <!-- CTA -->
   <section class="cta-section">
     <div class="container cta-inner">
-      <h2>What would work at your venue?</h2>
-      <p>Electric trucks need a place to charge at each stop. We’d be happy to visit your venue and look at the options with you.</p>
-      <a href="https://stroomlijnen.nl/en/contact/" class="btn btn-primary">Arrange a visit →</a>
+      <h2>See what fits your venue?</h2>
+      <p>Electric trucks need a place to charge at every destination. We are happy to visit and look at what is possible at your location, with no obligation.</p>
+      <a href="https://stroomlijnen.nl/en/contact/" class="btn btn-primary">Arrange a no-obligation talk →</a>
     </div>
   </section>
 </Layout>
