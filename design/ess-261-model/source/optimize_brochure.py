@@ -46,6 +46,12 @@ def optimize(source, output, dpi=300, quality=95):
         image.getchannel('A').save(mask, format='PNG', optimize=True)
         # Same replacement pattern as PyMuPDF's Page.replace_image, with a mask.
         new_xref = page.insert_image(page.rect, stream=jpeg.getvalue(), mask=mask.getvalue())
+        # A PDF soft mask must use DeviceGray; an ICCBased gray mask is rejected
+        # by Poppler even though MuPDF renders it. RGB JPEG data is standard sRGB.
+        doc.xref_set_key(new_xref, 'ColorSpace', '/DeviceRGB')
+        mask_type, mask_ref = doc.xref_get_key(new_xref, 'SMask')
+        if mask_type == 'xref':
+            doc.xref_set_key(int(mask_ref.split()[0]), 'ColorSpace', '/DeviceGray')
         doc.xref_copy(new_xref, xref)
         doc.update_stream(page.get_contents()[-1], b' ')
         page._image_info = None
