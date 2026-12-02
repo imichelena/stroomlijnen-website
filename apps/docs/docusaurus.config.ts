@@ -1,6 +1,14 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {readFileSync, readdirSync} from 'node:fs';
+import {join} from 'node:path';
+import {createHash} from 'node:crypto';
+
+const brochureDirectory = join(__dirname, 'static/brochures');
+const brochureVersions = Object.fromEntries(readdirSync(brochureDirectory)
+  .filter(name => name.endsWith('.pdf'))
+  .map(name => [name, createHash('sha256').update(readFileSync(join(brochureDirectory, name))).digest('hex').slice(0, 12)]));
 
 const isEnglish = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
 const siteTitle = isEnglish ? 'Stroomlijnen Knowledge Base' : 'Stroomlijnen Kennisbank';
@@ -92,6 +100,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           showLastUpdateTime: true,
+          remarkPlugins: [[require('./plugins/remark-brochures.cjs'), {versions: brochureVersions}]],
         },
         blog: {
           showReadingTime: true,

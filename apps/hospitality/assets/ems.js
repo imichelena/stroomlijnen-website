@@ -1,3 +1,4 @@
+import {attachDiscovery} from './discovery.mjs';
 // Without scripting the three scenarios are available in an ordinary HTML table.
 for (const figure of document.querySelectorAll('[data-hotel-ems]')) {
   const controls = figure.querySelector('.hotel-ems__choices');
@@ -20,4 +21,8 @@ for (const figure of document.querySelectorAll('[data-hotel-ems]')) {
   table.hidden = true;
   controls.hidden = false;
   display.hidden = false;
+  const choices = [...controls.querySelectorAll('input[type=radio]')];
+  attachDiscovery(figure, {steps:[2,0,1], select:index => {
+    choices[index].checked = true; showSnapshot(choices[index]);
+  }});
 }

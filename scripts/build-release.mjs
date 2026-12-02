@@ -2,6 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { cp, mkdtemp, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { brochureVersions, versionBrochureLinks } from './brochure-versions.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const staging = await mkdtemp(join(root, '.release-'));
@@ -40,6 +41,7 @@ try {
     run(npm, ['run', script], cwd);
     await cp(join(cwd, output), join(staging, 'release', host), { recursive: true });
   }
+  await versionBrochureLinks(join(staging, 'release'), await brochureVersions(join(root, 'apps/docs/static/brochures')));
   run(process.execPath, [join(root, 'scripts/verify-release.mjs'), join(staging, 'release')], root);
   // Keep the existing apex hosting configuration working: npm run build still emits dist/.
   await cp(join(staging, 'release', hosts[0].host), join(staging, 'dist'), {recursive: true});

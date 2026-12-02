@@ -1,3 +1,4 @@
+import {attachDiscovery} from '../../../shared/discovery.mjs';
 type DayPeriod = { key: string; time: string; heading: string; text: string };
 
 document.querySelectorAll<HTMLElement>('[data-capacity]').forEach(explorer => {
@@ -43,6 +44,7 @@ document.querySelectorAll<HTMLElement>('[data-capacity]').forEach(explorer => {
  };
  slider?.addEventListener('input', updateCapacity);
  updateCapacity();
+ if(slider) attachDiscovery(explorer, {steps:[20,75,Number(slider.max),45],select:(value:number)=>{slider.value=String(value);updateCapacity();}});
 });
 
 document.querySelectorAll<HTMLElement>('[data-day-flow]').forEach(dayExplorer => {
@@ -76,6 +78,7 @@ document.querySelectorAll<HTMLElement>('[data-day-flow]').forEach(dayExplorer =>
    tabs[next].focus();
   });
  });
+ attachDiscovery(dayExplorer, {steps:[2,0,1],select:(index:number)=>activate(tabs[index])});
 });
 
 const motionToggle = document.querySelector<HTMLButtonElement>('[data-motion-toggle]');

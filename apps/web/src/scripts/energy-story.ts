@@ -1,3 +1,4 @@
+import {attachDiscovery} from '../../../shared/discovery.mjs';
 import { storyIds } from '../data/home-story';
 
 const isEnglish = document.documentElement.lang === 'en';
@@ -36,13 +37,16 @@ const states = isEnglish ? [
 ];
 let currentDay = -1;
 function activateDay(index:number) { if(index===currentDay) return; currentDay=index; const s=states[index]; const visual=document.querySelector<HTMLElement>('.day-visual'); if(!visual) return; visual.dataset.currentDay=String(index); const time=visual.querySelector('.visual-time');if(time)time.textContent=s.time; const status=visual.querySelector('.day-state');if(status)status.textContent=s.name; ['grid','building','charging','solar','battery'].forEach(key=>{const value=s[key as keyof typeof s] as number;const num=document.getElementById(`${key}-value`);if(num)num.textContent=String(value);const bar=document.getElementById(key==='grid'?'grid-gauge':`${key}-bar`);if(bar)bar.style.width=`${value}%`;}); const bl=document.getElementById('battery-label');if(bl)bl.textContent=s.batteryLabel; const insight=document.getElementById('day-insight');if(insight)insight.textContent=s.insight; document.querySelectorAll<HTMLElement>('[data-day-link]').forEach(a=>{const active=Number(a.dataset.dayLink)===index;a.classList.toggle('is-active',active);if(active)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');}); document.querySelectorAll<HTMLElement>('.day-chapter').forEach(ch=>ch.classList.toggle('is-active',Number(ch.dataset.day)===index)); }
+let dayDiscovery: ReturnType<typeof attachDiscovery>;
 const chapters=Array.from(document.querySelectorAll<HTMLElement>('.day-chapter'));let scheduled=false;
 function readingPoint(){ const header=document.querySelector<HTMLElement>('.site-header'); const headerHeight=header?.offsetHeight ?? 0; const sticky=document.querySelector<HTMLElement>('.day-sticky'); const overlay=window.innerWidth<=800 && sticky ? Math.min(headerHeight+sticky.offsetHeight+10,window.innerHeight*.7) : headerHeight; return overlay+(window.innerHeight-overlay)*.49; }
-function updateScroll(){ const max=document.documentElement.scrollHeight-window.innerHeight;document.documentElement.style.setProperty('--reading',`${max>0?window.scrollY/max*100:0}%`);if(chapters.length){const point=readingPoint();let nearest=0;let distance=Infinity;chapters.forEach((ch,i)=>{const rect=ch.getBoundingClientRect();const d=Math.abs(rect.top+rect.height*.45-point);if(d<distance){distance=d;nearest=i;}});activateDay(nearest);}scheduled=false; }
+function updateScroll(){ const max=document.documentElement.scrollHeight-window.innerHeight;document.documentElement.style.setProperty('--reading',`${max>0?window.scrollY/max*100:0}%`);if(chapters.length){const point=readingPoint();let nearest=0;let distance=Infinity;chapters.forEach((ch,i)=>{const rect=ch.getBoundingClientRect();const d=Math.abs(rect.top+rect.height*.45-point);if(d<distance){distance=d;nearest=i;}});if (dayDiscovery?.state !== 'running') activateDay(nearest);}scheduled=false; }
 window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(updateScroll);}},{passive:true});window.addEventListener('resize',updateScroll);updateScroll();
+dayDiscovery = attachDiscovery(document.querySelector('.day-visual'), {steps:[1,2,3,0],select:activateDay});
 const tabs=Array.from(document.querySelectorAll<HTMLButtonElement>('[data-sector]'));
 function activateTab(index:number,focus=false){tabs.forEach((tab,i)=>{const active=i===index;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;const panel=document.getElementById(tab.getAttribute('aria-controls')!);if(panel)panel.hidden=!active;});if(focus)tabs[index].focus();}
 tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>activateTab(index));tab.addEventListener('keydown',e=>{let next=index;if(e.key==='ArrowDown'||e.key==='ArrowRight')next=(index+1)%tabs.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')next=(index-1+tabs.length)%tabs.length;else if(e.key==='Home')next=0;else if(e.key==='End')next=tabs.length-1;else return;e.preventDefault();activateTab(next,true);});});
+attachDiscovery(document.querySelector('.sector-explorer'), {steps:[1,2,3,4,0], select:(index:number)=>activateTab(index)});
 reduceMotion.addEventListener('change',()=>document.documentElement.classList.toggle('reduce-motion',reduceMotion.matches));
 
 document.querySelectorAll<HTMLAnchorElement>('[data-day-link]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();const index=Number(link.dataset.dayLink);const chapter=chapters[index];if(!chapter)return;const target=window.scrollY+chapter.getBoundingClientRect().top+chapter.offsetHeight*.45-readingPoint();history.replaceState(null,'',link.hash);window.scrollTo({top:target,behavior:reduceMotion.matches?'instant':'smooth'});}));
@@ -52,9 +56,12 @@ motionToggle?.addEventListener('click',()=>{const paused=document.body.classList
 document.querySelectorAll<HTMLElement>('[data-rendered-campus]').forEach(campus=>{
   const choices=Array.from(campus.querySelectorAll<HTMLButtonElement>('[data-campus-choice]'));
   const detail=campus.querySelector<HTMLElement>('.campus-detail');
-  choices.forEach((button,index)=>button.addEventListener('click',()=>{
+  const activateChoice = (index:number) => {
+    const button = choices[index];
     choices.forEach((choice,i)=>choice.setAttribute('aria-pressed',String(i===index)));
     campus.querySelectorAll<HTMLElement>('[data-campus-point]').forEach((point,i)=>point.classList.toggle('is-active',i===index));
     if(detail)detail.textContent=button.dataset.description||'';
-  }));
+  };
+  choices.forEach((button,index)=>button.addEventListener('click',()=>activateChoice(index)));
+  attachDiscovery(campus, {steps:[1,2,3,0], select:activateChoice});
 });

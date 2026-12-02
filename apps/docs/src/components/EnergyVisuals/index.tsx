@@ -2,6 +2,7 @@ import React, {useId, useRef, useState} from 'react';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './styles.module.css';
+import {useDiscovery, DiscoveryCue} from '../Discovery';
 import {strings, type Locale} from './strings';
 import {capacityLimits, compareChargingDemand, daySnapshots, calculateDayFlow} from './powerModel.mjs';
 
@@ -11,12 +12,15 @@ function useVisual(locale?: string) {
  const {i18n} = useDocusaurusContext();
  const id = `energy-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
  const scenes = useBaseUrl('/images/scenes/');
- return {id, scenes, t: strings[(locale ?? i18n.currentLocale) === 'nl' ? 'nl' : 'en']};
+ return {id, scenes, en: (locale ?? i18n.currentLocale) !== 'nl', t: strings[(locale ?? i18n.currentLocale) === 'nl' ? 'nl' : 'en']};
 }
 
 function FigureHeader({eyebrow, model}: {eyebrow:string; model:string}) {
  return <div className={styles.header}><span className={styles.eyebrow}><i aria-hidden="true"/>{eyebrow}</span><span className={styles.model}>{model}</span></div>;
 }
+
+const capacityPreview = [20, 75, capacityLimits.maxBuildingKw, 45];
+const dayPreview = [{period:2, storage:true}, {period:2, storage:false}, {period:0, storage:true}, {period:1, storage:false}, {period:1, storage:true}];
 
 const comparisonScaleKw = capacityLimits.maxBuildingKw + capacityLimits.requestedChargingKw;
 const limitPosition = `${100 * capacityLimits.siteKw / comparisonScaleKw}%`;
@@ -45,13 +49,15 @@ function DemandRow({label, description, buildingKw, chargingKw}: DemandRowProps)
 }
 
 export function CapacityExplorer({locale}: EnergyVisualProps = {}) {
-  const {id, t} = useVisual(locale);
+  const {id, t, en} = useVisual(locale);
   const c = t.capacity;
   const [buildingKw, setBuildingKw] = useState(45);
   const allocation = compareChargingDemand(buildingKw);
+  const discovery = useDiscovery(capacityPreview, setBuildingKw);
 
   return (
-    <figure className={styles.visual} aria-labelledby={`${id}-caption`}>
+    <figure ref={discovery.root} className={styles.visual} aria-labelledby={`${id}-caption`}>
+      <DiscoveryCue state={discovery.state} stop={discovery.stop} en={en} />
       <FigureHeader eyebrow={c.eyebrow} model={t.model} />
       <div className={styles.capacityLayout}>
         <div className={styles.capacityControl}>
@@ -123,11 +129,12 @@ function FlowColumn({title, total, segments}: {title: string; total: number; seg
 }
 
 export function DayFlow({locale}: EnergyVisualProps = {}) {
-  const {id, t, scenes} = useVisual(locale);
+  const {id, t, scenes, en} = useVisual(locale);
   const c = t.day;
   const [period, setPeriod] = useState(1);
   const [storageEnabled, setStorageEnabled] = useState(true);
   const tabs = useRef<Array<HTMLButtonElement | null>>([]);
+  const discovery = useDiscovery(dayPreview, step => {setPeriod(step.period); setStorageEnabled(step.storage);});
   const snapshot = daySnapshots[period];
   const flow = calculateDayFlow(snapshot, storageEnabled);
   const storageKw = flow.batteryChargeKw + flow.batterySupplyKw;
@@ -159,7 +166,8 @@ export function DayFlow({locale}: EnergyVisualProps = {}) {
   }
 
   return (
-    <figure className={styles.visual} aria-labelledby={`${id}-caption`}>
+    <figure ref={discovery.root} className={styles.visual} aria-labelledby={`${id}-caption`}>
+      <DiscoveryCue state={discovery.state} stop={discovery.stop} en={en} />
       <FigureHeader eyebrow={c.eyebrow} model={t.model} />
       <div className={styles.dayTabs} role="tablist" aria-label={c.tabsLabel}>
         {daySnapshots.map((item, index) => (

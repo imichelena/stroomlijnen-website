@@ -46,7 +46,7 @@ const closeLabel = en ? 'Close menu' : 'Menu sluiten';
     <header class="site-header">
       <div class="container nav-inner">
         <a href={gatewayOrigin + (en ? '/en/' : '/')} class="nav-logo sl-header-brand" aria-label={en ? 'Stroomlijnen homepage' : 'Stroomlijnen startpagina'}>
-          <img src="/stroomlijnen-logo-transparent-OFFICIAL.png" alt="Stroomlijnen" width="216" height="36" /><span>Cultuur</span>
+          <img src="/stroomlijnen-logo-transparent-OFFICIAL.png" alt="Stroomlijnen" width="216" height="36" /><span class="sl-sector-name">{en ? 'Culture' : 'Cultuur'}</span>
         </a>
         <nav class="primary-nav" aria-label={en ? 'Main navigation' : 'Hoofdnavigatie'}>
           <button class="nav-toggle" id="navToggle" type="button" aria-label={menuLabel}

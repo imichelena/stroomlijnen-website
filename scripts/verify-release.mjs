@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { brochureVersions } from './brochure-versions.mjs';
 
 const gateway = 'stroomlijnen.nl';
 const formEndpoint = 'https://formspree.io/f/mlgpjlbn';
@@ -12,6 +13,8 @@ const root = resolve(process.argv[2] ?? join(dirname(fileURLToPath(import.meta.u
 const files = new Map();
 const pages = new Map();
 const errors = new Set();
+const brochureSource = join(dirname(fileURLToPath(import.meta.url)), '../apps/docs/static/brochures');
+const expectedBrochures = await brochureVersions(brochureSource);
 let targetCount = 0;
 let crossHostCount = 0;
 const report = (source, message) => errors.add(source + ' — ' + message);
@@ -96,6 +99,10 @@ function checkTarget(raw, source, fragment = true) {
   if (url.protocol !== 'https:') report(source, 'Insecure production URL ' + raw);
   const path = staticPath(url);
   if (!path) { report(source, 'Missing destination ' + url.href); return; }
+  if (url.hostname === 'docs.stroomlijnen.nl' && path.startsWith('/brochures/')) {
+    const version = expectedBrochures.get(path.slice('/brochures/'.length));
+    if (!version || url.searchParams.get('v') !== version) report(source, 'Outdated brochure link ' + url.href);
+  }
   if (fragment && url.hash.length > 1 && path.endsWith('.html')) {
     const first = resolvePage(url);
     // These static redirect stubs carry the incoming hash to the final page.
@@ -133,6 +140,14 @@ for (const host of hosts) {
     const canonical = links.find(t => t.attrs.rel === 'canonical');
     pages.set(pageKey(host,path), {url, tags, ids, alternate, lang:baseLocale(tags.find(t => t.name === 'html')?.attrs.lang),
       canonical:canonical && address(canonical.attrs.href, url), redirect:target && address(target,url)});
+  }
+}
+
+for (const [name] of expectedBrochures) {
+  const published = join(root, 'docs.stroomlijnen.nl/brochures', name);
+  if (!statSync(published, {throwIfNoEntry:false})?.isFile() ||
+      !readFileSync(published).equals(readFileSync(join(brochureSource, name)))) {
+    report(published, 'Brochure differs from the current source PDF');
   }
 }
 
@@ -223,6 +238,11 @@ for (const host of hosts) {
     if (!/\.(?:html|css|js|mjs|json|xml|txt)$/i.test(file)) continue;
     const text = readFileSync(join(root,host,file),'utf8');
     if (/https?:\/\/[a-z\d.-]+\.chatgpt\.site\b/i.test(text)) report(url,'Private preview hostname in production output');
+    if (file.endsWith('.js')) {
+      for (const match of text.matchAll(/\/brochures\/(Stroomlijnen-[A-Za-z0-9.-]+-Brochure-(?:NL|EN)\.pdf)(?:\?v=([a-f0-9]+))?/g)) {
+        if (match[2] !== expectedBrochures.get(match[1])) report(url, 'Client navigation contains a stale brochure URL: ' + match[1]);
+      }
+    }
     if (file.endsWith('.css')) {
       for (const match of text.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/gi)) {
         if (!match[2].startsWith('data:')) checkTarget(match[2], url, false);
