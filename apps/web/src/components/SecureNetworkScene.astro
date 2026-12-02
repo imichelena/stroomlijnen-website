@@ -5,8 +5,8 @@ const en = lang === 'en';
 const id = mobile ? 'overlay-mobile' : 'overlay-wide';
 const pos = mobile ? {
   view: '0 0 480 1045', site: [16,16,448,630], cloud: [16,846,448,180],
-  ac: [40,82,170,235], dc: [270,82,170,235], ess: [40,365,170,235], bastion: [270,424,170,154],
-  platform: [240,921], tunnel: 'M355 588V663Q355 679 339 679H256Q240 679 240 695V846', tunnelLabel: [264,755],
+  ac: [40,82,170,235], dc: [270,82,170,235], ess: [40,365,170,235], bastion: [270,365,170,235],
+  platform: [240,921], tunnel: 'M355 600V663Q355 679 339 679H256Q240 679 240 695V846', tunnelLabel: [264,755],
   acRoute: 'M125 317V331Q125 343 137 343H228Q240 343 240 355V489Q240 501 252 501H270',
   dcRoute: 'M355 317V331Q355 343 343 343H252Q240 343 240 355V489Q240 501 252 501H270',
   essRoute: 'M210 483H228Q240 483 240 495V501H270',
@@ -14,7 +14,7 @@ const pos = mobile ? {
   local: [240,345], siteLabel: [40,49], cloudLabel: [40,879],
 } : {
   view: '0 0 1440 580', site: [24,24,870,420], cloud: [1124,24,292,420],
-  ac: [54,108,170,235], dc: [248,108,170,235], ess: [442,108,170,235], bastion: [660,176,190,154],
+  ac: [54,108,170,235], dc: [248,108,170,235], ess: [442,108,170,235], bastion: [660,108,190,235],
   platform: [1270,243], tunnel: 'M850 253H1146', tunnelLabel: [997,210],
   acRoute: 'M139 343V364Q139 378 153 378H621Q636 378 636 363V268Q636 253 651 253H660',
   dcRoute: 'M333 343V364Q333 378 347 378H621Q636 378 636 363V268Q636 253 651 253H660',
@@ -29,7 +29,6 @@ const [dx,dy,dw,dh] = pos.dc;
 const [ex,ey,ew,eh] = pos.ess;
 const [bx,by,bw,bh] = pos.bastion;
 const [px,py] = pos.platform;
-const logo = '/stroomlijnen-logo-transparent-OFFICIAL.png';
 ---
 <svg class:list={['overlay-scene', mobile ? 'scene-mobile' : 'scene-wide']} viewBox={pos.view} xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby={`${id}-title ${id}-desc`}>
   <title id={`${id}-title`}>{en ? 'AC chargers, DC chargers and the ESS battery connect to the bastion, then through a private VPN tunnel to the secure cloud overlay.' : 'AC-laders, DC-laders en de ESS-batterij verbinden met het bastion, dat via een private VPN-tunnel verbinding maakt met de beveiligde cloudomgeving.'}</title>
@@ -38,9 +37,10 @@ const logo = '/stroomlijnen-logo-transparent-OFFICIAL.png';
     <linearGradient id={`${id}-site`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9faf5"/><stop offset="1" stop-color="#e8ecdf"/></linearGradient>
     <linearGradient id={`${id}-cloud`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d3d51"/><stop offset="1" stop-color="#0c2340"/></linearGradient>
     <linearGradient id={`${id}-tunnel`} x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00b0e4" stop-opacity=".04"/><stop offset=".5" stop-color="#00b0e4" stop-opacity=".19"/><stop offset="1" stop-color="#00b0e4" stop-opacity=".04"/></linearGradient>
-    <linearGradient id={`${id}-steel`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2e5168"/><stop offset=".45" stop-color="#17374d"/><stop offset="1" stop-color="#0c2340"/></linearGradient>
     <filter id={`${id}-shadow`} x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0c2340" flood-opacity=".12"/></filter>
     <clipPath id={`${id}-dc-clip`}><rect x={dx+8} y={dy+8} width={dw-16} height="187" rx="9"/></clipPath>
+    <clipPath id={`${id}-ac-clip`}><rect x={ax+8} y={ay+8} width={aw-16} height="187" rx="9"/></clipPath>
+    <clipPath id={`${id}-ems-clip`}><rect x="8" y="8" width={bw-16} height="187" rx="9"/></clipPath>
     <g id={`${id}-lock`} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-1" width="16" height="13" rx="3"/><path d="M-5-1v-5a5 5 0 0 1 10 0v5M0 4v3"/></g>
     <g id={`${id}-shield`} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0-15 13-10v12c0 10-13 17-13 17S-13 12-13 2v-12z"/><path d="m-6 2 4 4 9-10"/></g>
   </defs>
@@ -76,7 +76,10 @@ const logo = '/stroomlijnen-logo-transparent-OFFICIAL.png';
 
   <g class="charger-card ac-card">
     <rect x={ax} y={ay} width={aw} height={ah} rx="13" fill="#f7f6f2" stroke="#d5ddd1" filter={`url(#${id}-shadow)`}/>
-    <image href="/images/hardware/ac-stroomlijnen.webp" x={ax+30} y={ay+9} width={aw-60} height="181" preserveAspectRatio="xMidYMid meet"/>
+    <g style="mix-blend-mode:multiply">
+      <rect x={ax+8} y={ay+8} width={aw-16} height="187" rx="9" fill="#e6e2de"/>
+      <image href="/images/hardware/ac-stroomlijnen-studio.webp" x={ax+8} y={ay+8} width={aw-16} height="187" preserveAspectRatio="xMidYMid meet" clip-path={`url(#${id}-ac-clip)`}/>
+    </g>
     <path d={`M${ax+17} ${ay+198}h${aw-34}`} stroke="#d6dcd2"/>
     <text class="device-label" x={ax+aw/2} y={ay+222} text-anchor="middle">{en ? 'AC charger' : 'AC-lader'}</text>
   </g>
@@ -95,24 +98,17 @@ const logo = '/stroomlijnen-logo-transparent-OFFICIAL.png';
   </g>
 
   <g class="bastion-node" transform={`translate(${bx} ${by})`}>
-    <rect x="-6" y="-8" width={bw+12} height={bh+16} rx="17" fill="#f7f8f3" stroke="#b8c5b0" filter={`url(#${id}-shadow)`}/>
-    <g transform={`translate(${mobile ? 10 : 20} 9)`}>
-      <rect x="17" y="-4" width="44" height="9" rx="1" fill="#202b32"/>
-      {[20,27,34,41,48,55].map(x=><rect x={x} y="-7" width="4" height="4" fill="#c5843f"/>)}
-      <path d="M122 4V-9h23" fill="none" stroke="#202b32" stroke-width="5" stroke-linecap="round"/>
-      <path d="m0 8 8-5h142v87l-8 7H0z" fill="#162c3a"/>
-      <rect x="0" y="8" width="142" height="89" rx="4" fill={`url(#${id}-steel)`} stroke="#436478"/>
-      <path d="M0 29h142M0 77h142" stroke="#58778b" stroke-opacity=".6"/>
-      <image href={logo} x="14" y="43" width="113" height="19" preserveAspectRatio="xMidYMid meet"/>
-      {[18,28,38,76,86,96].map(x=><rect x={x} y="18" width="4" height="3" fill="#a4cb6b"/>)}
-      {[18,28,38].map(x=><rect x={x} y="84" width="4" height="3" fill="#a4cb6b"/>)}
-      <path d="M90 84h11v7H90zm16 0h11v7h-11z" fill="#0a1628" stroke="#8ba7b6" stroke-width=".7"/>
-      <circle cx="7" cy="13" r="1.5" fill="#9daeb7"/><circle cx="135" cy="91" r="1.5" fill="#9daeb7"/>
+    <rect width={bw} height={bh} rx="13" fill="#f7f6f2" stroke="#d5ddd1" filter={`url(#${id}-shadow)`}/>
+    <g clip-path={`url(#${id}-ems-clip)`}>
+      <svg x="8" y="8" width={bw-16} height="187" viewBox="432 110 696 800" preserveAspectRatio="xMidYMid meet" style="mix-blend-mode:multiply">
+        <image href="/images/hardware/ems-edge-e410.webp" width="1536" height="1024"/>
+      </svg>
     </g>
-    <circle cx={bw-23} cy="102" r="22" fill="#dbe8cd" stroke="#8ea980"/>
-    <use href={`#${id}-shield`} transform={`translate(${bw-23} 100) scale(.8)`} color="#30573d"/>
-    <text class="device-label" x={bw/2} y="135" text-anchor="middle">Bastion · EMS</text>
-    <text class="secondary-label" x={bw/2} y="155" text-anchor="middle">{mobile ? (en ? 'Security gateway' : 'Beveiligde toegang') : (en ? 'Your site’s security gateway' : 'De beveiligde toegangspoort')}</text>
+    <circle cx={bw-24} cy="176" r="18" fill="#dbe8cd" stroke="#8ea980"/>
+    <use href={`#${id}-shield`} transform={`translate(${bw-24} 174) scale(.7)`} color="#30573d"/>
+    <path d={`M17 198h${bw-34}`} stroke="#d6dcd2"/>
+    <text class="device-label" x={bw/2} y="222" text-anchor="middle">Bastion · EMS</text>
+    <text class="secondary-label" x={bw/2} y="257" text-anchor="middle">{mobile ? (en ? 'Security gateway' : 'Beveiligde toegang') : (en ? 'Your site’s security gateway' : 'De beveiligde toegangspoort')}</text>
   </g>
 
   <g class="cloud-platform" transform={`translate(${px} ${py})`}>
