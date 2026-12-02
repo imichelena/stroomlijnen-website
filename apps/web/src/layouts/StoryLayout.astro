@@ -44,7 +44,7 @@ const canonical = commercialCanonical(commercialPaths[lang][page]);
   <a class="skip-link" href="#main">{en ? 'Skip to content' : 'Naar de inhoud'}</a>
   <div class="reading-progress" aria-hidden="true"></div>
   <header class="site-header">
-   <a class="wordmark sl-header-brand" href={gatewayHome(lang)} aria-label={en ? 'Stroomlijnen home' : 'Stroomlijnen startpagina'}><img src="/stroomlijnen-logo-docs.png" alt="Stroomlijnen" width="219" height="37"/></a>
+   <a class="wordmark sl-header-brand" href={gatewayHome(lang)} aria-label={en ? 'Stroomlijnen home' : 'Stroomlijnen startpagina'}><img src="/stroomlijnen-logo-docs.png" alt="Stroomlijnen" width="219" height="37"/><span class="sl-sector-name">{en ? 'Commercial' : 'Commercieel'}</span></a>
    <nav id="story-nav" aria-label={en ? 'Main navigation' : 'Hoofdnavigatie'}>
     <a href={routes.home} aria-current={page === 'home' ? 'page' : undefined}>{en ? 'Overview' : 'Overzicht'}</a>
     <a href={routes.hardware} aria-current={page === 'hardware' ? 'page' : undefined}>Hardware</a>

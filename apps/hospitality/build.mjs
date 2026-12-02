@@ -1,5 +1,6 @@
 import {brochureLinks} from './src/brochures.mjs';
-import {readFile, mkdir, writeFile, cp, rm} from 'node:fs/promises';
+import {readFile, readdir, mkdir, writeFile, cp, rm} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
 import {resolve, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {copy} from './src/copy.mjs';
@@ -21,7 +22,7 @@ const contact = lang => 'https://lemnion.nl' + (lang === 'en' ? '/en/' : '/');
 function header(lang, page) {
   const t=copy[lang], here=routes[lang], other=lang==='nl'?'en':'nl';
   return `<a class="skip" href="#main">${t.skip}</a><header class="mast"><div class="frame mast-inner">
-    <a href="${gateway + here.home}" class="brand sl-header-brand" aria-label="Stroomlijnen home"><img src="/assets/wordmark.png" alt="Stroomlijnen" width="1094" height="182"><span>Hospitality</span></a>
+    <a href="${gateway + here.home}" class="brand sl-header-brand" aria-label="Stroomlijnen home"><img src="/assets/wordmark.png" alt="Stroomlijnen" width="1094" height="182"><span class="sl-sector-name">Hospitality</span></a>
     <nav class="topnav" aria-label="${t.nav}"><a href="${here.home}#laden">${t.charge}</a><a href="${here.home}#ems">${t.ems}</a><a href="${here.safety}" ${page==='safety'?'aria-current="page"':''}>${t.safety}</a></nav>
     <div class="mast-right"><a class="top-contact" href="${contact(lang)}">${t.contact} ${arrow}</a><nav class="langs sl-languages" aria-label="${t.language}">${['nl','en'].map(l=>`<a lang="${l}" hreflang="${l}" aria-label="${l==='nl'?'Nederlands':'English'}" href="${routes[l][page]}" ${l===lang?'aria-current="page"':''} ${l===other?'data-language-switch':''}>${l.toUpperCase()}</a>`).join('<i aria-hidden="true">/</i>')}</nav></div>
     </div></header>
@@ -93,10 +94,18 @@ await cp(join(root,'assets'), join(output,'assets'), {recursive:true});
 await cp(join(root,'../shared/visual.css'), join(output,'assets/visual.css'));
 await cp(join(root,'../shared/visual.js'), join(output,'assets/visual.js'));
 await cp(join(root,'../shared/about.css'), join(output,'assets/about.css'));
+const assetVersions = new Map();
+for (const name of await readdir(join(output, 'assets'))) {
+  if (!/\.(?:css|js|png)$/.test(name)) continue;
+  const hash = createHash('sha256').update(await readFile(join(output, 'assets', name))).digest('hex').slice(0, 12);
+  assetVersions.set('/assets/' + name, hash);
+}
 for(const lang of ['nl','en']) for(const page of ['home','safety','about']){
   const dir=join(output,routes[lang][page]);
   await mkdir(dir,{recursive:true});
-  await writeFile(join(dir,'index.html'),render(lang,page));
+  const html = render(lang,page).replace(/\/assets\/[\w.-]+\.(?:css|js|png)(?=["'])/g,
+    url => assetVersions.has(url) ? `${url}?v=${assetVersions.get(url)}` : url);
+  await writeFile(join(dir,'index.html'),html);
 }
 await writeFile(join(output,'sitemap.xml'), '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Object.values(routes).flatMap(Object.values).map(p=>'<url><loc>'+canonical+p+'</loc></url>').join('')+'</urlset>');
 await writeFile(join(output,'robots.txt'), preview?'User-agent: *\nDisallow: /\n':'User-agent: *\nAllow: /\nSitemap: '+canonical+'/sitemap.xml\n');
