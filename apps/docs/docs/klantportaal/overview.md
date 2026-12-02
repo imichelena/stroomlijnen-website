@@ -13,7 +13,7 @@ Het Klantportaal is de webomgeving waarin u ziet wat er op uw locatie(s) gebeurt
 
 **Adres:** [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl)
 
-U krijgt toegang tijdens de onboarding; er is geen zelfregistratie. Zo voorkomen we dat gegevens van de ene organisatie bij de andere terechtkomen.
+U krijgt toegang bij de inrichting van uw account; er is geen zelfregistratie. Zo voorkomen we dat gegevens van de ene organisatie bij de andere terechtkomen.
 
 :::note Over de namen van de onderdelen
 De indeling van het portaal verandert en kan per account verschillen. De namen hieronder zijn beschrijvend bedoeld, niet als exacte knopnamen. Log in op [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl) voor de actuele indeling, of vraag het uw accountmanager.
@@ -25,10 +25,10 @@ De indeling van het portaal verandert en kan per account verschillen. De namen h
 
 | Onderdeel | Wat u er doet |
 |---|---|
-| **Dashboard** | Live status van de laders, wat er vandaag geladen is, en de belangrijkste kengetallen |
+| **Dashboard** | Actuele status van de laders, wat er vandaag geladen is, en de belangrijkste kengetallen |
 | **Energie** | Verbruik, opwek, batterij en net in één beeld — inclusief het vermogen dat op dit moment beschikbaar is |
 | **Sessies** | Alle laadsessies, filterbaar, met details en export |
-| **Voertuigen** | Uw voertuigen en de laadpassen die eraan hangen |
+| **Voertuigen** | Uw voertuigen en de laadpassen die eraan zijn gekoppeld |
 | **Tarieven** | Het tarief per locatie en de opbouw ervan |
 | **Facturen** | Uw maandfacturen, met sessiedetails, als PDF |
 | **Team** | Wie toegang heeft en met welke rol |
@@ -60,7 +60,7 @@ Beheert u meer dan één locatie, dan verschijnt er een locatiekeuze in de navig
 ## Inloggen
 
 - Wachtwoord vergeten? Gebruik de link op de inlogpagina.
-- Tweestapsverificatie en andere inrichting van accounts bespreken we bij de onboarding.
+- Tweestapsverificatie en andere accountinstellingen bespreken we bij de inrichting van uw account.
 - Werkt iets niet, meld het via uw accountmanager of [stroomlijnen.nl/contact](https://stroomlijnen.nl/contact).
 
 ## Verder lezen

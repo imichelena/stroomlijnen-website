@@ -12,7 +12,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 De laadsector draait op open standaarden. Wij volgen die standaarden en de richtlijnen die in Nederland door [ElaadNL](https://elaad.nl) en internationaal door de **Open Charge Alliance** worden onderhouden — niet omdat het verplicht is, maar omdat het de enige manier is om niet vast te lopen in een eigen ecosysteem.
 
 :::note Over "partnerschap"
-Wij zijn geen deelnemer aan ElaadNL-programma's en hebben geen formele partnerschapsovereenkomst met ElaadNL. Wat we doen is hun **publicaties en standaarden volgen** en onze implementaties daaraan toetsen. De vorige versie van deze pagina suggereerde meer dan dat; dat is gecorrigeerd.
+Wij zijn geen deelnemer aan ElaadNL-programma's en hebben geen formele partnerschapsovereenkomst met ElaadNL. Wat we doen is hun **publicaties en standaarden volgen** en onze implementaties daaraan toetsen. Dit houdt geen formeel partnerschap in.
 :::
 
 <ArticleVisual topic="about/elaadnl-partnership" locale="nl" />
@@ -23,7 +23,7 @@ ElaadNL is het Nederlandse kenniscentrum voor laadinfrastructuur, opgericht door
 
 - **Interoperabiliteitstests** — vaststellen of laders, voertuigen en backend-systemen samenwerken
 - **Protocolkennis** — bijdragen aan en uitleg over OCPP, OCPI en ISO 15118
-- **Netimpactonderzoek** — wat massaal laden met het net doet, en hoe je dat spreidt
+- **Netimpactonderzoek** — wat massaal laden met het net doet, en hoe die belasting kan worden gespreid
 - **Kennisdeling** — publicaties en de jaarlijkse Kennisdag
 
 ## Welke standaarden wij volgen
@@ -40,7 +40,7 @@ ElaadNL is het Nederlandse kenniscentrum voor laadinfrastructuur, opgericht door
 
 Een veelgehoorde aanname is dat "open standaard" automatisch interoperabiliteit betekent. In de praktijk niet:
 
-- Twee partijen kunnen beide OCPP-compliant zijn en toch verschillen in wat zeimplementeren.
+- Twee partijen kunnen beide OCPP-compliant zijn en toch verschillen in wat ze implementeren.
 - De standaard beschrijft berichten, niet het gedrag in randgevallen (wat gebeurt er als een sessie eindigt terwijl de stekker nog zit?).
 - Beveiliging is grotendeels buiten de standaard geregeld.
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: AC- en DC-laders uitgelegd
-description: Het verschil tussen wisselstroom en gelijkstroom laden, wat het betekent voor laadtijd en kosten, en hoe u kiest.
+description: Het verschil tussen laden met wisselstroom en met gelijkstroom, wat het betekent voor laadtijd en kosten, en hoe u kiest.
 keywords: [AC lader, DC lader, wisselstroom, gelijkstroom, CCS2, Type 2, laadvermogen, MCS]
 ---
 
@@ -15,12 +15,12 @@ Er zijn twee manieren om een elektrisch voertuig te laden, en het verschil zit o
 
 ## Het principe
 
-Het net levert **wisselstroom (AC)**. Een batterij slaat **gelijkstroom (DC)** op. Ergens moet dus worden omgezet.
+Het net levert **wisselstroom (AC)**. Een batterij wordt geladen met **gelijkstroom (DC)**. De wisselstroom moet dus eerst worden omgezet.
 
 - **AC-laden** — de omzetting gebeurt **in het voertuig**, in de boordlader (OBC)
 - **DC-laden** — de omzetting gebeurt **in de lader**; het voertuig krijgt direct gelijkstroom
 
-Daaruit volgt alles wat verder verschillend is.
+Die keuze bepaalt onder meer het laadvermogen en de benodigde apparatuur.
 
 ## Vergelijking
 
@@ -36,7 +36,7 @@ Daaruit volgt alles wat verder verschillend is.
 | Geschikt voor nacht-/verblijfladen | Ja | Ja |
 | Geschikt voor snel bijladen | Nee | Ja |
 
-:::note De prijsrange is enorm — en dat is informatie
+:::note Grote prijsverschillen vragen om een zorgvuldige vergelijking
 Voor een 60 kW DC-lader bestaan offertes van rond de € 50.000 (Europees, inclusief installatie en service) en inkoopprijzen van enkele duizenden euro's (directe import uit Azië, exclusief transport, inklaring en inbedrijfname). Dat verschil is geen "afzetterij": het zit in marge, certificering, service, garantie en wie het risico draagt als er iets stukgaat. Vergelijk dus nooit alleen het getal op de offerte.
 :::
 
@@ -60,7 +60,7 @@ AC-laden is langzamer maar heeft echte voordelen:
 - **goedkoper** in aanschaf en installatie
 - **lichter voor het net** — minder piekvermogen nodig
 - **beter voor de accu** bij langdurig stilstaan
-- **meer laadpunten voor hetzelfde vermogen** — met 30 kW kun je drie AC-punten van 11 kW plaatsen in plaats van één DC-punt
+- **meer laadpunten voor hetzelfde vermogen** — met 30 kW kunt u drie AC-punten van 11 kW plaatsen in plaats van één DC-punt
 
 Voor een hotelgast die een nacht blijft, is AC prima. Voor een vrachtwagen die om 23:00 weg moet, is het dat niet.
 

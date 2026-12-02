@@ -9,7 +9,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Koppelingen en data-export
 
-Uw laadgegevens zijn van u. Er zijn drie niveaus waarop u ze kunt gebruiken, van simpel naar technisch.
+Uw laadgegevens zijn van u. Er zijn drie niveaus waarop u ze kunt gebruiken, van een eenvoudige export tot een technische koppeling.
 
 <ArticleVisual topic="technical/integration" locale="nl" />
 
@@ -30,8 +30,8 @@ Voor structurele integratie met een ERP, vlootmanagementsysteem of boekhoudpakke
 | Koppeling | Waarvoor | Status |
 |---|---|---|
 | **OCPI** (CPO ↔ eMSP) | Roaming: dat een andere eMSP bij ons kan laden, of wij bij hen | Technisch aanwezig (OCPI 2.2.1); standaard uit, op verzoek bilateraal aan te zetten |
-| **OCPI publicatie** | Uw laadpunten zichtbaar maken in publieke kaarten en databanken | In voorbereiding |
-| **Maatwerk-API** | Uw systeem leest sessies of schrijft voertuigen | Op aanvraag, per klant |
+| **OCPI-publicatie** | Uw laadpunten zichtbaar maken in publieke kaarten en databanken | In voorbereiding |
+| **Maatwerk-API** | Uw systeem leest sessiegegevens uit of registreert voertuigen | Op aanvraag, per klant |
 
 De private locatie-API verbindt het bastion met het platform. Voor klantrapportages gebruikt u de portaalexport of spreekt u met uw accountmanager een aparte koppeling af. In beide gevallen blijft het laadnetwerk afgeschermd.
 
@@ -50,7 +50,7 @@ Een sessie-export bevat per sessie in ieder geval:
 - gebruikt tarief en kosten
 - wijze van authenticatie (automatische herkenning, pas, QR)
 
-Wat er **niet** in staat: gegevens die het voertuig niet deelt. De accu-status (SoC) wordt lang niet door alle voertuigen doorgegeven; als die ontbreekt is dat geen fout in de export.
+Wat er **niet** in staat: gegevens die het voertuig niet deelt. De accustatus (SoC) wordt lang niet door alle voertuigen doorgegeven; als die ontbreekt is dat geen fout in de export.
 
 ## Verder lezen
 

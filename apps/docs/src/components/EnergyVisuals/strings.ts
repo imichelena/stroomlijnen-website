@@ -9,7 +9,7 @@ export const strings = {
    help: 'Verhoog het gebouwverbruik. Zodra de gezamenlijke vraag boven 100 kW komt, verlaagt de regelaar het laadvermogen.',
    connection: 'kW plafond', building: 'kW gebouw', available: 'kW ruimte voor laden',
    requested: 'Gevraagd', allocated: 'Na regeling', limit: 'Plafond 100 kW',
-   buildingLabel: 'Gebouw', charging: 'Laden', headroom: 'Ruimte onder het plafond', reduced: 'Laadvermogen begrensd met',
+   buildingLabel: 'Gebouw', charging: 'Laden', headroom: 'Ruimte onder het plafond', reduced: 'Laadvermogen verlaagd met',
    value: (building: number, charging: number) => `${building} kW gebouwverbruik en ${charging} kW voor laden`,
    description: (building: number, charging: number) => `${building} kW voor het gebouw en ${charging} kW voor de voertuigen`,
    result: (charging: number, reduction: number, headroom: number) => reduction > 0

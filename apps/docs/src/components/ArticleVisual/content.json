@@ -38,14 +38,14 @@
           "en": "Follow charging"
         },
         "text": {
-          "nl": "kW is het vermogen op dit moment; kWh is de geleverde energie. Voertuig, batterij en beschikbare locatieruimte bepalen samen het laadtempo.",
+          "nl": "kW is het vermogen op dit moment; kWh is de geleverde energie. Voertuig, batterij en beschikbaar vermogen op de locatie bepalen samen het laadtempo.",
           "en": "kW is power at this moment; kWh is energy delivered. The vehicle, battery and available site capacity together determine charging speed."
         }
       },
       {
         "icon": "check",
         "label": {
-          "nl": "Stoppen en los",
+          "nl": "Stoppen en loskoppelen",
           "en": "Stop and disconnect"
         },
         "text": {
@@ -72,7 +72,7 @@
           "en": "Present card"
         },
         "text": {
-          "nl": "De lezer leest de kaartidentiteit. De pas moet bekend zijn en aan uw organisatie gekoppeld zijn.",
+          "nl": "De kaartlezer leest de identificatiecode van de pas. De pas moet bekend zijn en aan uw organisatie gekoppeld zijn.",
           "en": "The reader reads the card identifier. The card must be known and linked to your organisation."
         }
       },
@@ -184,7 +184,7 @@
           "en": "Administration"
         },
         "text": {
-          "nl": "Controleer tarieven, facturen en exports binnen uw rechten. Welke secties beschikbaar zijn hangt af van uw account.",
+          "nl": "Controleer tarieven, facturen en exports binnen uw rechten. Welke onderdelen beschikbaar zijn, hangt af van uw account.",
           "en": "Check tariffs, invoices and exports within your permissions. Available sections depend on your account."
         }
       }
@@ -229,7 +229,7 @@
           "en": "Approve separately"
         },
         "text": {
-          "nl": "De accounteigenaar geeft afzonderlijk toestemming. Controleer bij verkoop zowel die toestemming als gekoppelde laadpassen.",
+          "nl": "De accounthouder geeft afzonderlijk toestemming. Controleer bij verkoop zowel die toestemming als gekoppelde laadpassen.",
           "en": "The account owner gives separate approval. On sale, check both that permission and linked charge cards."
         }
       }
@@ -263,7 +263,7 @@
           "en": "Plateau"
         },
         "text": {
-          "nl": "Het vermogen wordt begrensd door voertuig, lader en beschikbare locatieruimte. Een lagere waarde is niet automatisch een storing.",
+          "nl": "Het vermogen wordt begrensd door voertuig, lader en beschikbaar vermogen op de locatie. Een lagere waarde is niet automatisch een storing.",
           "en": "Power is limited by the vehicle, charger and available site capacity. A lower value is not automatically a fault."
         }
       },
@@ -399,7 +399,7 @@
           "en": "Appropriate access"
         },
         "text": {
-          "nl": "Geef alleen de rechten die iemand voor het werk nodig heeft. Stem alleen-lezen toegang en beheerrechten af op het account.",
+          "nl": "Geef alleen de rechten die iemand voor het werk nodig heeft. Stem toegang met alleen leesrechten en beheerrechten af op het account.",
           "en": "Grant only the access needed for the job. Agree read-only and management permissions for the account."
         }
       },
@@ -455,7 +455,7 @@
           "en": "Arrange access"
         },
         "text": {
-          "nl": "Controleer opening, afspraak of toegangscode en of u er mag laden. Een pas van een andere aanbieder is niet vanzelf geldig.",
+          "nl": "Controleer de openingstijden en eventuele afspraken of toegangscodes en of u er mag laden. Een pas van een andere aanbieder is niet vanzelf geldig.",
           "en": "Check opening hours, appointment or entry code and charging permission. Another provider’s card is not automatically accepted."
         }
       },
@@ -534,7 +534,7 @@
           "en": "Finish charging"
         },
         "text": {
-          "nl": "Verplaats het voertuig zodra de afgesproken laadtijd voorbij is of voldoende geladen is, volgens de locatieafspraken.",
+          "nl": "Verplaats het voertuig zodra de afgesproken laadtijd voorbij is of het voertuig voldoende is opgeladen, volgens de locatieafspraken.",
           "en": "Move the vehicle when the agreed charging time ends or enough energy has been delivered, following site rules."
         }
       },
@@ -894,7 +894,7 @@
       "en": "Recording and permission are separate steps"
     },
     "note": {
-      "nl": "De totale aanmeldtijd is 5 minuten vanaf Begin; vastleggen duurt maximaal 3 minuten binnen die totale tijd.",
+      "nl": "De totale aanmeldtijd is 5 minuten vanaf Begin; het uitlezen duurt maximaal 3 minuten binnen die totale tijd.",
       "en": "Total enrolment time is 5 minutes from Begin; capture takes up to 3 minutes within that total."
     },
     "steps": [
@@ -938,7 +938,7 @@
           "en": "Approve separately"
         },
         "text": {
-          "nl": "De accounteigenaar moet afzonderlijk toestemming geven. Een succesvolle registratie of e-mail is geen laadgoedkeuring.",
+          "nl": "De accounthouder moet afzonderlijk toestemming geven. Een geslaagde registratie of e-mail is geen toestemming om te laden.",
           "en": "The account owner must approve separately. Successful recording or an email is not charging approval."
         }
       }
@@ -961,7 +961,7 @@
           "en": "Suitable connection"
         },
         "text": {
-          "nl": "Controleer connector, elektrische specificaties en voertuigondersteuning. Alleen CCS hebben is geen bewijs van automatische herkenning.",
+          "nl": "Controleer connector, elektrische specificaties en voertuigondersteuning. Alleen een CCS-aansluiting hebben is geen bewijs van automatische herkenning.",
           "en": "Check connector, electrical specifications and vehicle support. Having CCS alone does not prove automatic recognition."
         }
       },
@@ -1028,7 +1028,7 @@
           "en": "Permission"
         },
         "text": {
-          "nl": "Vraag de accounteigenaar naar registratie, goedkeuring en einddatum. Opnieuw aanmelden omzeilt een weigering niet.",
+          "nl": "Vraag de accounthouder naar registratie, goedkeuring en einddatum. Opnieuw aanmelden omzeilt een weigering niet.",
           "en": "Ask the account owner about registration, approval and expiry. Enrolling again does not bypass a denial."
         }
       },
@@ -1047,7 +1047,7 @@
   },
   "plug-and-charge/how-it-works": {
     "title": {
-      "nl": "Van kabel naar toegestane energie",
+      "nl": "Van aansluiten naar laden",
       "en": "From cable to authorised energy"
     },
     "note": {
@@ -1084,7 +1084,7 @@
           "en": "Authorise"
         },
         "text": {
-          "nl": "Het verzoek loopt via het lokale bastion. Registratie en geldige toestemming worden gecontroleerd; het EMS bepaalt de beschikbare vermogensruimte.",
+          "nl": "Het verzoek loopt via het lokale bastion. Registratie en geldige toestemming worden gecontroleerd; het EMS bepaalt het beschikbare laadvermogen.",
           "en": "The request passes through the local bastion. Registration and valid permission are checked; the EMS determines available power headroom."
         }
       },
@@ -1140,7 +1140,7 @@
           "en": "Testing"
         },
         "text": {
-          "nl": "Test de combinatie en uitzonderingssituaties vóór ingebruikname. Het volgen van een standaard is op zichzelf geen partnerstatus of certificering.",
+          "nl": "Test de combinatie en uitzonderingssituaties vóór ingebruikname. Het volgen van een standaard betekent op zichzelf niet dat er een partnerschap of certificering is.",
           "en": "Test the combination and edge cases before commissioning. Following a standard alone does not confer partnership status or certification."
         }
       }
@@ -1444,7 +1444,7 @@
           "en": "Charging network"
         },
         "text": {
-          "nl": "Geef laders lokale verbinding met het bastion op het geïsoleerde laadnetwerk. Stel geen publieke OCPP-poort open.",
+          "nl": "Geef laders een lokale verbinding met het bastion op het geïsoleerde laadnetwerk. Stel geen publieke OCPP-poort open.",
           "en": "Provide local charger connectivity to the bastion on the isolated charging network. Do not expose a public OCPP port."
         },
         "nodes": [
@@ -1606,7 +1606,7 @@
           {
             "icon": "charger",
             "label": {
-              "nl": "Bestaande klant-AC\nOCPP 1.6J",
+              "nl": "Bestaande AC-lader\nOCPP 1.6J",
               "en": "Existing customer AC\nOCPP 1.6J"
             }
           },
@@ -1727,7 +1727,7 @@
           "en": "DC: in the charger"
         },
         "text": {
-          "nl": "Bij een externe DC-snellader gebeurt de omzetting in de lader. Voertuig, laadtoestand en beschikbare locatieruimte blijven het tempo mede bepalen.",
+          "nl": "Bij een externe DC-snellader gebeurt de omzetting in de lader. Voertuig, laadtoestand en beschikbaar vermogen op de locatie blijven het tempo mede bepalen.",
           "en": "At an external DC fast charger, conversion happens in the charger. Vehicle, state of charge and available site power still help determine speed."
         },
         "nodes": [
@@ -1801,7 +1801,7 @@
           {
             "icon": "account",
             "label": {
-              "nl": "Accounteigenaar\nkeurt goed",
+              "nl": "Accounthouder\nkeurt goed",
               "en": "Account owner\napproves"
             }
           }
@@ -1849,7 +1849,7 @@
       "en": "Two identification methods"
     },
     "note": {
-      "nl": "Huidige Stroomlijnen-herkenning gebruikt EVCCID. Het certificaatschema in dit artikel beschrijft een andere technologie.",
+      "nl": "De huidige voertuigherkenning van Stroomlijnen gebruikt EVCCID. Het certificaatschema in dit artikel beschrijft een andere technologie.",
       "en": "Current Stroomlijnen recognition uses EVCCID. The certificate sequence in this article describes a different technology."
     },
     "steps": [
@@ -1881,7 +1881,7 @@
           {
             "icon": "account",
             "label": {
-              "nl": "Accounteigenaar\nkeurt goed",
+              "nl": "Accounthouder\nkeurt goed",
               "en": "Account owner\napproves"
             }
           }
@@ -2078,7 +2078,7 @@
           "en": "Slow charging"
         },
         "text": {
-          "nl": "Bekijk hoe voertuiglimieten en beschikbare locatieruimte het laadvermogen bepalen.",
+          "nl": "Bekijk hoe voertuiglimieten en beschikbaar vermogen op de locatie het laadvermogen bepalen.",
           "en": "See how vehicle limits and available site capacity determine charging power."
         },
         "href": "energie/ems"

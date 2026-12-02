@@ -10,7 +10,7 @@ import ArchitectureDiagram from '@site/src/components/ArchitectureDiagram';
 
 **Beveiliging staat centraal in de aanpak van Stroomlijnen voor energie-infrastructuur.** Daarvoor kijken we verder dan de laadpaal: naar het cloudplatform, het bastion op locatie en de software op het apparaat. Elke laag heeft een andere verantwoordelijkheid. Een privénetwerk vervangt geen apparaatidentiteit of beveiliging op applicatieniveau.
 
-## Privébesturingsnetwerk, geen internetgerichte laadpalen
+## Besloten besturingsnetwerk, geen rechtstreeks met internet verbonden laadpalen {#privébesturingsnetwerk-geen-internetgerichte-laadpalen}
 
 De gedocumenteerde locatie-implementatie plaatst laadpalen en andere apparaten op het binnennetwerk achter het bastion, **zonder directe doorsturing van het binnennetwerk naar internet**. Het bastion bemiddelt hun toegestane communicatie en initieert de locatieverbinding via de private WireGuard-overlay. Deze architectuur heeft geen publiek OCPP-eindpunt voor laadpalen.
 
@@ -18,13 +18,13 @@ Dit is bewuste scheiding, niet slechts een publiek laadpaaleindpunt met een wach
 
 ## Bastionbeveiliging en bescherming tegen ongewenste externe verbindingen
 
-De gedocumenteerde bastionmaatregelen omvatten een standaard blokkerende firewall, scheiding van het binnennetwerk en de WAN, lokale protocolbeëindiging en certificaatvalidatie op het directe APK-eindpunt. In plaats van onbeperkte uitgaande toegang te geven en iedere ongewenste bestemming afzonderlijk op te sommen, beperkt de locatiegrens de communicatie tot noodzakelijke lokale diensten.
+De gedocumenteerde bastionmaatregelen omvatten een standaard blokkerende firewall, scheiding van het binnennetwerk en het WAN, lokale protocolbeëindiging en certificaatvalidatie op het directe APK-eindpunt. In plaats van onbeperkte uitgaande toegang te geven en iedere ongewenste bestemming afzonderlijk op te sommen, beperkt de locatiegrens de communicatie tot noodzakelijke lokale diensten.
 
 Die grens is ook belangrijk voor OEM-apparaten waarvan wij de firmware niet beheren. Zij is bedoeld om te voorkomen dat een ongeautoriseerd afstandsbesturings- of telemetriekanaal een externe server bereikt. Dat bewijst niet dat het apparaat zelf geen ongewenste code bevat.
 
 ## Een Europese softwarelaag onder beheer van Stroomlijnen
 
-Op onze eigen DC-laders is de APK de applicatielaag van Stroomlijnen, niet slechts de standaardfabrikantsapplicatie met een ander logo. Stroomlijnen beheert deze softwarelaag en de integratie met het locatiebastion. Dit staat los van de onderliggende hardware, het besturingssysteem en de ingebedde controllers; het is geen claim dat elk onderdeel in Europa is gemaakt.
+Op onze eigen DC-laders is de APK de applicatielaag van Stroomlijnen, niet slechts de standaardapplicatie van de fabrikant met een ander logo. Stroomlijnen beheert deze softwarelaag en de integratie met het locatiebastion. Dit staat los van de onderliggende hardware, het besturingssysteem en de ingebedde controllers; het is geen claim dat elk onderdeel in Europa is gemaakt.
 
 De beveiligingsaanpak combineert beheer van de laadpaalapplicatie met isolatie aan de locatiegrens. De canonieke architectuur bepaalt dat apparaten op het binnennetwerk geen direct internetpad hebben, ook niet voor ongeautoriseerde externe verbindingen. Dit zijn concrete architectuurmaatregelen, geen algemene claim dat elk onderdeel van een volledig apparaat aantoonbaar vrij is van achterdeuren.
 
@@ -48,11 +48,11 @@ Onze eigen DC-APK gebruikt de directe API in plaats van OCPP. De verbinding naar
 
 **Transportbeveiliging en applicatie-identiteit zijn verschillende lagen.** WireGuard verbindt het transport tussen locatie en cloud. Wederzijdse TLS geldt voor de directe API-verbinding van onze eigen APK. OEM-AC-laders krijgen die mogelijkheid niet automatisch doordat ze achter een bastion staan.
 
-<ArchitectureDiagram nl name="02-network-protocols" title="Netwerkoverlay en protocolgrenzen" description="Het bastion initieert platform-API-verkeer via de WireGuard-overlay. Op locatie verbindt de eigen DC-APK met het bastion via HTTPS met wederzijdse TLS, terwijl OEM-AC lokaal beëindigde OCPP gebruikt. Oudere onversleutelde WebSocket-verbindingen zijn niet end-to-end versleuteld." />
+<ArchitectureDiagram nl name="02-network-protocols" title="Netwerkoverlay en protocolgrenzen" description="Het bastion initieert platform-API-verkeer via de WireGuard-overlay. Op locatie maakt de eigen DC-APK verbinding met het bastion via HTTPS met wederzijdse TLS, terwijl OEM-AC OCPP gebruikt waarvan de verbinding lokaal bij het bastion eindigt. Oudere onversleutelde WebSocket-verbindingen zijn niet end-to-end versleuteld." />
 
 ### Waarom AC en DC apart staan
 
-OEM-AC-firmware en onze eigen DC-APK zijn verschillende softwareomgevingen. Ondersteuning voor clientcertificaten kan niet voor de hele OEM-vloot worden aangenomen. Het gedocumenteerde ontwerp houdt de OEM-OCPP-verbinding binnen het locatienetwerk en vertaalt deze naar de platform-API. Als een oudere lokale verbinding onversleutelde WebSocket gebruikt, blijft die beperking bestaan: netwerkisolatie is geen versleuteling.
+OEM-AC-firmware en onze eigen DC-APK zijn verschillende softwareomgevingen. Ondersteuning voor clientcertificaten kan niet voor de hele OEM-vloot worden aangenomen. Het gedocumenteerde ontwerp houdt de OEM-OCPP-verbinding binnen het locatienetwerk en vertaalt deze naar de platform-API. Als een oudere lokale verbinding een onversleutelde WebSocket-verbinding gebruikt, blijft die beperking bestaan: netwerkisolatie is geen versleuteling.
 
 ## Wat deze diagrammen wel en niet aantonen
 

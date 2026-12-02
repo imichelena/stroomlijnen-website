@@ -1,8 +1,8 @@
 ---
 sidebar_position: 4
 title: Facturering
-description: Hoe de maandfactuur is opgebouwd, wat erin staat, hoe u hem controleert en waar u terechtkomt bij een geschil.
-keywords: [factuur, facturering, kWh-tarief, BTW, sessiedetails, factuur betwisten]
+description: Hoe de maandfactuur is opgebouwd, wat erin staat, hoe u hem controleert en waar u terechtkunt bij een geschil.
+keywords: [factuur, facturering, kWh-tarief, btw, sessiedetails, factuur betwisten]
 ---
 
 import ArticleVisual from '@site/src/components/ArticleVisual';
@@ -18,7 +18,7 @@ U betaalt voor **energie**, niet voor sessies of tijd. Dat is het hele tariefmod
 | Onderdeel | Toelichting |
 |---|---|
 | **Energie** | Geladen kWh × het afgesproken tarief per locatie |
-| **BTW** | 21%, apart vermeld |
+| **btw** | 21%, apart vermeld |
 | **Totaal** | Te betalen bedrag |
 
 Er zijn **geen startkosten per sessie** en **geen tijdgebonden kosten**. Staat dat er wel op, dan klopt er iets niet — meld het.
@@ -66,11 +66,11 @@ Wijkt er iets af, meld het met het factuurnummer en de betreffende sessie(s).
 2. Wij zoeken het uit aan de hand van de sessiegegevens en de meterwaarden.
 3. Is de factuur onjuist, dan volgt een creditnota of een correctie op de volgende factuur.
 
-U hoeft een betwiste factuur niet eerst te betalen om in behandeling genomen te worden; laat het ons wel weten vóór de vervaldatum.
+U hoeft een betwiste factuur niet eerst te betalen voordat wij uw bezwaar behandelen; laat het ons wel weten vóór de vervaldatum.
 
 ## Boekhouding
 
-- Facturen zijn voorzien van de gegevens die uw boekhouding nodig heeft (bedragen excl. en incl. BTW)
+- Facturen zijn voorzien van de gegevens die uw boekhouding nodig heeft (bedragen excl. en incl. btw)
 - De CSV-export van sessies is bruikbaar voor kostenplaatsen en managementrapportage
 - Voor structurele koppelingen met een ERP: zie [Koppelingen en data-export](/docs/technical/integration)
 

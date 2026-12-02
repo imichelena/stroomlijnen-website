@@ -30,7 +30,7 @@ const COPY = {
     ],
   },
   nl: {
-    title: 'Kennisbank Elektrisch Laden', heading: 'Laden, helder uitgelegd.',
+    title: 'Kennisbank elektrisch laden', heading: 'Laden, helder uitgelegd.',
     description: 'Alles over elektrisch laden, vermogen en netcongestie — voor chauffeurs, vlootbeheerders en locatie-eigenaren. Door Stroomlijnen B.V., Nederlandse CPO en eMSP.',
     subtitle: 'Lees hoe laden, energiemanagement en de achterliggende infrastructuur werken. Begin bij de basis of kies een onderwerp.',
     searchLabel: 'Waar wilt u meer over weten?', searchPlaceholder: 'Zoek naar laden, vermogen, het portaal…', searchButton: 'Zoeken',
@@ -39,15 +39,15 @@ const COPY = {
     library: 'Uw leesplek', saved: 'Bewaarde artikelen', recent: 'Recent gelezen',
     privacy: 'Uw leesplek blijft in deze browser. Er wordt niets tussen apparaten gesynchroniseerd.',
     savedEmpty: 'Houd nuttige uitleg bij de hand. Bewaar een artikel tijdens het lezen en het verschijnt hier.',
-    recentEmpty: 'Open een artikel om te beginnen. Wat u recent heeft gelezen verschijnt hier, zodat u het makkelijk terugvindt.',
+    recentEmpty: 'Open een artikel om te beginnen. Wat u recent heeft gelezen, verschijnt hier, zodat u het makkelijk terugvindt.',
     progress: 'Leesvoortgang',
     note: 'Deze kennisbank is geschreven om te kloppen, niet om te verkopen. Waar iets nog in ontwikkeling is, staat dat erbij.',
     topics: [
-      {heading: 'Energie en vermogen', body: 'Waarom vermogen het echte knelpunt is, wat netcongestie betekent, hoe een EMS het verbruik verdeelt en wat een batterij oplevert.', to: '/docs/energie/netcongestie', link: 'Begin bij netcongestie'},
+      {heading: 'Energie en vermogen', body: 'Waarom vermogen het echte knelpunt is, wat netcongestie betekent, hoe een EMS het beschikbare vermogen verdeelt en wat een batterij oplevert.', to: '/docs/energie/netcongestie', link: 'Begin bij netcongestie'},
       {heading: 'Plug & Charge', body: 'Inpluggen en laden zonder pas. Wat er technisch gebeurt, welke twee varianten er zijn en wat wij vandaag wel en niet leveren.', to: '/docs/plug-and-charge/what-is-pnc', link: 'Wat is Plug & Charge?'},
       {heading: 'Beveiliging en architectuur', body: 'Hoe cloud, locatiegateway en laadpaalsoftware samenwerken, en waar de beveiligingsgrenzen liggen.', to: '/docs/security/architecture', link: 'Bekijk de architectuur'},
-      {heading: 'Klantportaal', body: 'Sessies, voertuigen, tarieven en facturen. Wat u zelf beheert, wat wij doen en waar u terechtkomt bij een vraag.', to: '/docs/klantportaal/overview', link: 'Naar het portaal'},
-      {heading: 'Voor locatie-eigenaren', body: 'Uw aansluiting is gedimensioneerd op de piek en staat de rest van de dag stil. Wat er komt kijken bij plaatsen, verdienen en subsidiëren.', to: '/docs/pandeneigenaren/overzicht', link: 'Laadpunten plaatsen'},
+      {heading: 'Klantportaal', body: 'Sessies, voertuigen, tarieven en facturen. Wat u zelf beheert, wat wij doen en waar u terechtkunt met een vraag.', to: '/docs/klantportaal/overview', link: 'Naar het portaal'},
+      {heading: 'Voor locatie-eigenaren', body: 'Uw aansluiting is berekend op de piekbelasting. Lees hoe u de resterende capaciteit kunt benutten met laadpunten, wat die kunnen opleveren en welke subsidies er zijn.', to: '/docs/pandeneigenaren/overzicht', link: 'Laadpunten plaatsen'},
     ],
   },
 };

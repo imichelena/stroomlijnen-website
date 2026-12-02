@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Welke voertuigen kunnen dit?
-description: Waar compatibiliteit van afhangt, hoe u het voor uw voertuig controleert, en waarom wij geen vaste merkenlijst publiceren.
+description: Waarvan compatibiliteit afhangt, hoe u het voor uw voertuig controleert, en waarom wij geen vaste merkenlijst publiceren.
 keywords: [compatibiliteit, CCS2, ISO 15118, Plug and Charge voertuigen, EVCCID, merken]
 ---
 
@@ -19,12 +19,12 @@ Voor onze DC-laders is CCS Combo 2 de relevante aansluiting. Controleer ook de e
 
 ## Automatische herkenning
 
-De huidige herkenning gebruikt **EVCCID: het MAC-adres van de voertuigcommunicatiecontroller**, niet het VIN. Voor gebruik moet:
+De huidige herkenning gebruikt **EVCCID: het MAC-adres van de voertuigcommunicatiecontroller**, niet het VIN. Automatische herkenning werkt alleen als:
 
-- de lader de functie ondersteunen;
-- het voertuig een bruikbare, bij volgend gebruik herkenbare EVCCID leveren;
-- die identifier via de [aanmeldprocedure](/docs/plug-and-charge/setup-guide) aan het juiste account zijn gekoppeld;
-- de accounthouder afzonderlijk toestemming hebben gegeven en die toestemming nog geldig zijn.
+- de lader de functie ondersteunt;
+- het voertuig een bruikbare EVCCID doorgeeft die bij volgend gebruik herkenbaar is;
+- die identificatiecode via de [aanmeldprocedure](/docs/plug-and-charge/setup-guide) aan het juiste account is gekoppeld;
+- de accounthouder afzonderlijk toestemming heeft gegeven en die toestemming nog geldig is.
 
 Een CCS-aansluiting, een ingevuld VIN of een vermelding dat het voertuig ISO 15118 ondersteunt bewijst niet dat deze MAC-gebaseerde herkenning werkt. Certificaatgebaseerde Plug & Charge is een andere techniek.
 
@@ -32,7 +32,7 @@ Een CCS-aansluiting, een ingevuld VIN of een vermelding dat het voertuig ISO 151
 
 Voertuiguitvoering en software kunnen het gedrag beïnvloeden. Daarom staat hier geen universele merkenlijst of garantie voor alle moderne EV's. Controleer het concrete voertuig op een geschikte lader: lukt het uitlezen tijdens de aanmelding, is de registratie bevestigd en werkt herkenning bij later aansluiten na goedkeuring?
 
-Bij vragen geeft u merk, model, bouwjaar, kenteken, locatie en de schermmelding door aan uw accountmanager. Een VIN kan nuttige voertuigmetadata zijn, maar vervangt deze test of de EVCCID-registratie niet. Er is geen vaste doorlooptijd voor zo'n onderzoek toegezegd.
+Bij vragen geeft u merk, model, bouwjaar, kenteken, locatie en de schermmelding door aan uw accountmanager. Een VIN kan nuttige informatie over het voertuig zijn, maar vervangt deze test of de EVCCID-registratie niet. Er is geen vaste doorlooptijd voor zo'n onderzoek toegezegd.
 
 ## Als automatisch starten niet lukt
 

@@ -30,7 +30,7 @@ De chauffeur meldt het voertuig aan op het laadscherm met een pas die bij het ac
 
 ## Wat dit wel en niet bewijst
 
-Een MAC-adres is een identifier, **geen cryptografisch bewijs van een contract of voertuigidentiteit**. Verwar herkenning daarom niet met certificaatauthenticatie of een garantie tegen nabootsing. De koppeling aan het account en de toestemming bepalen of er geladen mag worden. Wie een goedgekeurd voertuig gebruikt, kan daarmee toegang tot laden op dat account hebben.
+Een MAC-adres is een identificatiecode, **geen cryptografisch bewijs van een contract of voertuigidentiteit**. Verwar herkenning daarom niet met certificaatauthenticatie of een garantie tegen nabootsing. De koppeling aan het account en de toestemming bepalen of er geladen mag worden. Wie een goedgekeurd voertuig gebruikt, kan daarmee toegang tot laden op dat account hebben.
 
 Laat bij verkoop, verhuur of ongewenst gebruik de toestemming controleren of intrekken en controleer gekoppelde passen afzonderlijk. Een huurregistratie kan een einddatum hebben.
 

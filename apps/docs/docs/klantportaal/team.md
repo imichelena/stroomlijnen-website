@@ -29,7 +29,7 @@ Rechten zijn **cumulatief**: een manager kan alles wat een viewer kan, plus meer
 
 ## Iemand toevoegen
 
-1. Open in het Klantportaal het onderdeel voor gebruikersbeheer (uw accountmanager wijst u waar dat staat).
+1. Open in het Klantportaal het onderdeel voor gebruikersbeheer (uw accountmanager laat u zien waar u dit vindt).
 2. Vul het e-mailadres en de rol in.
 3. De genodigde ontvangt een bericht en stelt zelf een wachtwoord in.
 
@@ -40,15 +40,15 @@ Toegang is gekoppeld aan het e-mailadres. Gebruik bij voorkeur een zakelijk adre
 Bij vertrek of functiewijziging, in deze volgorde:
 
 1. **Team** — zet de gebruiker op inactief of verwijder hem.
-2. **Voertuigen** — blokkeer laadpassen die aan die persoon hingen.
+2. **Voertuigen** — blokkeer laadpassen die aan die persoon waren gekoppeld.
 3. Controleer of er **e-mailadressen voor facturen** zijn die nog naar die persoon gaan.
 
 Stap 2 wordt vaak vergeten. Een medewerker die vertrekt met een pas in zijn tas kan blijven laden tot die pas geblokkeerd is. Zie [RFID-passen](/docs/getting-started/rfid-cards).
 
 ## Aanbevelingen
 
-- **Minimaal één extra owner.** Eén owner is één persoon die het bedrijf verlaat verwijderd van een geblokkeerd account.
-- **Viewer voor de controller**, niet owner. Wie alleen hoeft mee te kijken, hoeft geen wijzigrechten.
+- **Minimaal één extra owner.** Als de enige owner vertrekt, kan uw organisatie de toegang tot het account verliezen.
+- **Viewer voor de controller**, niet owner. Wie alleen hoeft mee te kijken, heeft geen wijzigrechten nodig.
 - **Geen gedeelde inloggegevens.** Als meerdere mensen hetzelfde account gebruiken, is achteraf niet te herleiden wie wat heeft gedaan.
 - **Jaarlijks opschonen.** Loop één keer per jaar de gebruikerslijst na.
 

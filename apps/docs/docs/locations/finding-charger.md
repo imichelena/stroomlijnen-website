@@ -18,7 +18,7 @@ Onze laadplekken staan op locaties waar we ze samen met de eigenaar hebben gepla
 | Bron | Wat u er vindt |
 |---|---|
 | **[stroomlijnen.nl](https://stroomlijnen.nl)** | De locaties die publiek toegankelijk zijn, met adres |
-| **Het Klantportaal** | Alle locaties waar u toegang toe heeft, met live status per laadpunt |
+| **Het Klantportaal** | Alle locaties waar u toegang toe heeft, met de actuele status per laadpunt |
 | **Uw accountmanager** | Locaties in voorbereiding, en toegang voor specifieke kentekens |
 
 :::note Nog niet op publieke kaarten
@@ -33,7 +33,7 @@ Afhankelijk van de locatie:
 - **Op afspraak of met code** — vooraf geregeld met de locatiebeheerder
 - **Besloten** — alleen voor eigen vloot of gasten; niet bruikbaar voor derden
 
-Twijfelt u? Vraag het na vóór u erheen rijdt, in plaats van er te staan met een volle agenda.
+Twijfelt u? Vraag het na vóór u erheen rijdt, zodat u niet onnodig omrijdt of tijd verliest.
 
 ## Wat u op een locatie aantreft
 
@@ -49,7 +49,7 @@ Dat betekent niet dat u nergens anders kunt laden — het betekent dat u bij ons
 
 Voor ritten die buiten onze locaties vallen, zijn er landelijke en Europese netwerken. Let op twee dingen die vaak verrassend zijn:
 
-- **Vrachtwagens kunnen niet overal terecht.** Veel snelladers zijn ontworpen voor personenauto's: te krap, te lage kabel, geen doorrijdmogelijkheid. Zoek vrachtwagenlaadpleinen, niet de eerste de beste snellader.
+- **Vrachtwagens kunnen niet overal terecht.** Veel snelladers zijn ontworpen voor personenauto's: te krap, ongunstig geplaatste kabelhouder, geen doorrijdmogelijkheid. Zoek vrachtwagenlaadpleinen, niet de eerste de beste snellader.
 - **Prijzen verschillen sterk** tussen netwerken en tussen betaalmethoden. Wie met een pas van een derde laadt, betaalt vaak meer dan de prijs op de paal.
 
 ## Verder lezen

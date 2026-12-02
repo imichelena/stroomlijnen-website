@@ -11,9 +11,9 @@ const copy = {
     heading: 'Uw hotel bepaalt <em>de prioriteiten.</em>',
     intro: 'Een congres op dinsdag, een vol restaurant op zaterdag. U bepaalt samen met ons welke activiteiten voorrang krijgen. Wij vertalen die keuzes in regels voor uw energiemanagementsysteem (EMS). Per tijdvak, seizoen of evenement kunnen andere prioriteiten gelden.',
     policies: [
-      ['Tijdens het diner', 'De keuken krijgt de ruimte die ze nodig heeft. Flexibele laadsessies kunnen tijdelijk langzamer laden. Eerder toegezegde laadruimte telt mee bij elke nieuwe aanvraag.'],
+      ['Tijdens het diner', 'De keuken krijgt de ruimte die ze nodig heeft. Voertuigen zonder vaste laadreservering kunnen tijdelijk langzamer laden. Eerder toegezegde laadruimte telt mee bij elke nieuwe aanvraag.'],
       ['Voor een vroeg vertrek', 'Geef de gewenste energie en vertrektijd op. Het EMS toetst de aanvraag en plant een haalbare reservering in. Auto’s die langer kunnen blijven, benutten de uren eromheen.'],
-      ['Met eigen opwek of opslag', 'Laat zonnestroom naar het gebouw en de laders gaan. Met een geschikte batterij kan een overschot mee naar de avond. Bij een dynamisch tarief kunt u flexibel laden naar goedkopere uren verschuiven.'],
+      ['Met eigen opwek of opslag', 'Laat zonnestroom naar het gebouw en de laders gaan. Met een geschikte batterij kunt u een overschot bewaren voor de avond. Bij een dynamisch tarief kunt u flexibel laden naar goedkopere uren verschuiven.'],
     ],
     basis: 'We toetsen de instellingen aan uw kwartiermetingen, de belasting per fase en de apparatuur op locatie. Bij opslag tellen ook de resterende lading en de afgesproken batterijreserve mee.',
     link: 'Hoe het EMS het vermogen verdeelt',

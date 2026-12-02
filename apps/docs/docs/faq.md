@@ -23,7 +23,7 @@ Theaters hebben een grote aansluiting die overdag grotendeels onbenut is, ruimte
 Nee. Dezelfde aanpak werkt voor hotels (laden als kamervoorziening) en bedrijven (wagenpark op eigen terrein, binnen de bestaande aansluiting).
 
 ### Kunnen personenauto's bij jullie laden?
-Personenauto’s met CCS Combo 2 kunnen in aanmerking komen voor onze DC-laders; controleer voertuigcompatibiliteit en toegang op de locatie. Onze laadplekken zijn wel op bedrijfsvoertuigen ontworpen: ruimere vakken, hogere kabelhouders.
+Personenauto’s met CCS Combo 2 kunnen in aanmerking komen voor onze DC-laders; controleer voertuigcompatibiliteit en toegang op de locatie. Onze laadplekken zijn wel voor bedrijfsvoertuigen ontworpen: ruimere vakken, hogere kabelhouders.
 
 ### Hoeveel vermogen levert een lader?
 Onze DC-lader is **120 kW**, configureerbaar als 1×120 kW of 2×60 kW, modulair uitbreidbaar tot 180 kW. Onze AC-lader is 30 kW. Zie [Onze laders](/docs/getting-started/intro#onze-laders).
@@ -60,7 +60,7 @@ De huidige herkenning op ondersteunde DC-laders gebruikt **EVCCID: het MAC-adres
 Voor deze aanmeldprocedure vraagt u geen contractcertificaat aan. Gebruik een accountgebonden pas op het laadscherm en sluit pas aan als daarom wordt gevraagd; de lader leest de EVCCID uit. Het voertuig moet die herkenning wel ondersteunen. Zie [Instellen](/docs/plug-and-charge/setup-guide).
 
 ### Hoe lang duurt het voor een voertuig werkt?
-Vanaf **Begin** op het laadscherm heeft de aanmelding 5 minuten. Het uitlezen kan tot 3 minuten duren, binnen die totale deadline. Vastleggen gebeurt automatisch na uitlezen; de accounthouder moet daarna afzonderlijk goedkeuren. Dit is geen belofte dat laden binnen die tijd mogelijk is.
+Vanaf **Begin** op het laadscherm heeft u 5 minuten voor de volledige aanmelding. Het uitlezen kan tot 3 minuten duren, binnen die totale tijd. Vastleggen gebeurt automatisch na uitlezen; de accounthouder moet daarna afzonderlijk goedkeuren. Dit is geen belofte dat laden binnen die tijd mogelijk is.
 
 ## Kosten
 
@@ -79,7 +79,7 @@ Voor laadinfrastructuur bij bedrijven is er SPRILA (RVO). Let op: de aanvraag mo
 Het stroomnet zit in veel gebieden vol, waardoor verzwaren lang duurt of niet kan. Daarom werken we met slimme sturing en waar nodig een batterij. Zie [Netcongestie](/docs/energie/netcongestie).
 
 ### Wat doet een EMS?
-Het meet continu het verbruik van het gebouw, berekent de ruimte onder uw aansluiting en verdeelt die over de laadpunten. Zie [Wat doet een EMS?](/docs/energie/ems).
+Het meet continu het verbruik van het gebouw, berekent het beschikbare vermogen binnen uw aansluiting en verdeelt die over de laadpunten. Zie [Wat doet een EMS?](/docs/energie/ems).
 
 ### Wat is een energiebudget?
 Een afspraak over hoeveel een voertuig, persoon of afdeling mag laden — per dag, week of maand. Zie [Energiebudgetten](/docs/energie/energiebudget).
@@ -93,7 +93,7 @@ Niet vandaag. Bidirectioneel laden is toekomstige functionaliteit; we claimen he
 ## Portaal en data
 
 ### Waar log ik in?
-Op [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl). Er is geen zelfregistratie; toegang krijgt u tijdens de onboarding. Zie [Klantportaal](/docs/klantportaal/overview).
+Op [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl). Er is geen zelfregistratie; toegang krijgt u bij de inrichting van uw account. Zie [Klantportaal](/docs/klantportaal/overview).
 
 ### Is er een app?
 Chauffeurs kunnen starten met een QR-code. Er is geen Stroomlijnen-app in de app stores; als u die ergens genoemd ziet, klopt dat niet meer.

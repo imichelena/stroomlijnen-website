@@ -9,7 +9,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Hoe Plug & Charge technisch werkt
 
-Deze pagina legt uit wat er gebeurt tussen inpluggen en stroom. Voor de diepere protocoluitleg: zie [ISO 15118 verdieping](/docs/technical/iso-15118).
+Deze pagina legt uit wat er gebeurt tussen het aansluiten van de kabel en het begin van de laadsessie. Voor de diepere protocoluitleg: zie [ISO 15118 verdieping](/docs/technical/iso-15118).
 
 <ArticleVisual topic="plug-and-charge/how-it-works" locale="nl" />
 
@@ -47,7 +47,7 @@ In gewone taal:
 3. **Onderhandelen** — voertuig en lader spreken af welke protocolversie ze gebruiken.
 4. **Identificeren** — het voertuig maakt zich bekend. Bij ons met een voertuigidentiteit; bij de certificaatvariant met een contractcertificaat.
 5. **Autoriseren** — de lader vraagt de backend: mag dit, en binnen welk budget?
-6. **Parameters** — er wordt afgesproken hoeveel vermogen er mag vloeien. Hier komt ook de EMS-limiet binnen.
+6. **Parameters** — er wordt afgesproken hoeveel vermogen er mag worden geleverd. Hier komt ook de EMS-limiet binnen.
 7. **Laden** — stroom gaat lopen; meterwaarden worden doorgegeven.
 
 ## Waar het meestal misgaat
@@ -71,7 +71,7 @@ De lader beslist niet zelf of u mag laden. Hij vraagt het. Dat betekent dat de *
 - welke limiet er nu geldt (van het EMS)
 - of een sessie moet stoppen
 
-En dat de lader moet blijven werken als die backend even niet bereikbaar is. Bij ons staat de aansturing op locatie, in het bastion bij de lader, niet in een datacenter. Valt de cloud weg, dan blijven lopende sessies doorlopen en worden gegevens later verwerkt.
+En dat de lader moet blijven werken als die backend even niet bereikbaar is. Bij ons staat de aansturing op locatie, in het bastion bij de lader, niet in een datacenter. Valt de cloud weg, dan lopen actieve sessies door en worden gegevens later verwerkt.
 
 ## Waarom "gewoon inpluggen" zo lastig is
 

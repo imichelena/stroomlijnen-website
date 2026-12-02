@@ -22,15 +22,15 @@ Maak onderscheid tussen **aanmelden**, **goedkeuring** en **laden**. Een vastgel
 | Lezer of platform niet beschikbaar | Volg de foutmelding; probeer later opnieuw als het platform onbereikbaar is. |
 | Geen RDW-gegevens | Kies **“Doorgaan”** om zonder RDW-bevestiging verder te gaan; corrigeer een verkeerd kenteken. |
 | Geen voertuig gevonden | Sluit pas aan wanneer daarom wordt gevraagd en controleer of de kabel goed zit. Een voertuig moet een bruikbare EVCCID leveren. |
-| Tijd verstreken | Begin opnieuw. De totale 5 minuten lopen vanaf **Begin**; uitlezen kan tot 3 minuten duren, maar niet voorbij de totale deadline. |
-| Vastleggen mislukt | Een uitlezing alleen bewijst geen registratie. Volg de melding **“Niet gelukt”** en de aangeboden retry-optie. |
+| Tijd verstreken | Begin opnieuw. De totale 5 minuten lopen vanaf **Begin**; uitlezen kan tot 3 minuten duren, maar niet langer dan de resterende tijd voor de hele aanmelding. |
+| Vastleggen mislukt | Een uitlezing alleen bewijst geen registratie. Volg de melding **“Niet gelukt”** en de aangeboden optie om opnieuw te proberen. |
 | Bevestigingsmail mislukt | Lees of het voertuig wél is vastgelegd. Een mailfout is niet automatisch een mislukte registratie. Laat de accounthouder de registratie controleren. |
 
 Zie [Instellen](/docs/plug-and-charge/setup-guide) voor de volledige volgorde. Huur- en kentekenstappen kunnen per configuratie verschillen.
 
 ## De sessie start niet automatisch
 
-- **Nog niet aangemeld:** gebruik de aanmeldfunctie op een geschikte lader; alleen portalgegevens zijn niet voldoende.
+- **Nog niet aangemeld:** gebruik de aanmeldfunctie op een geschikte lader; alleen portaalgegevens zijn niet voldoende.
 - **Wachten op de accounthouder:** laat de accounthouder de toestemming controleren. De bevestiging van vastleggen is geen goedkeuring.
 - **Geweigerd of verlopen:** laat de accounthouder dit beoordelen; opnieuw aanmelden omzeilt geen weigering of einddatum.
 - **Herkenning ontbreekt:** laat de EVCCID-koppeling en voertuigcommunicatie controleren. Noteer of het eerder werkte en of voertuigsoftware gewijzigd is.

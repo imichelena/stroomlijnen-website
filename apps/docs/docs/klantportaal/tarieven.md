@@ -34,7 +34,7 @@ Twee locaties kunnen een ander tarief hebben, ook bij dezelfde aanbieder, omdat:
 - er wel of geen eigen opwek of batterij is
 - de locatie andere kosten kent (huur van de ruimte, service)
 
-Een tarief is dus geen eigenschap van de aanbieder maar van de **combinatie** locatie en contract.
+Een tarief is dus geen eigenschap van de aanbieder maar van de **combinatie van locatie en contract**.
 
 ## Het cultuurtarief
 
@@ -48,10 +48,10 @@ Tarieven veranderen jaarlijks en verschillen per locatie en contract. Daarom sta
 
 Let bij het vergelijken op deze vier dingen — ze verklaren meestal het verschil:
 
-1. **Is het tarief inclusief of exclusief BTW?** Een verschil van 21% wordt vaak als "goedkoper" gepresenteerd.
+1. **Is het tarief inclusief of exclusief btw?** Een verschil van 21% wordt vaak als "goedkoper" gepresenteerd.
 2. **Zijn er startkosten per sessie?** Bij tien sessies per maand tikt dat aan.
 3. **Zijn er tijd- of parkeerkosten?** Vooral relevant als voertuigen lang stilstaan.
-4. **Geldt het tarief ook bij drukte?** Een tarief dat alleen geldt als er niemand anders laadt, is geen tarief.
+4. **Geldt het tarief ook bij drukte?** Controleer of de geadverteerde prijs ook geldt wanneer meerdere voertuigen tegelijk laden.
 
 ## Wat een tarief níet dekt
 

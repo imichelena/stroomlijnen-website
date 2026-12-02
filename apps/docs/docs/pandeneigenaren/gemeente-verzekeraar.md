@@ -21,15 +21,15 @@ Op deze pagina staan argumenten, geen garanties. Of uw verzekeraar akkoord gaat,
 
 ### "We moeten dit intern afstemmen"
 
-> Dit sluit aan op uw eigen duurzaamheidsdoelen, en het kost de gemeente geen investering. Wij dragen de installatie, het beheer en de exploitatie.
+> Dit sluit aan op uw eigen duurzaamheidsdoelen, en het kost de gemeente geen investering. Wij nemen de installatie, het beheer en de exploitatie voor onze rekening.
 
 ### "We willen geen commerciële activiteit in ons gebouw"
 
-> De laadinfrastructuur is een voorziening voor uw gebruikers en bezoekers, vergelijkbaar met fietsenstalling of een pin-automaat. Wie de exploitatie doet, is een contractuele keuze; wat er ligt is een voorziening.
+> De laadinfrastructuur is een voorziening voor uw gebruikers en bezoekers, vergelijkbaar met een fietsenstalling of een pinautomaat. Wie de exploitatie doet, is een contractuele keuze; wat er ligt is een voorziening.
 
 ### "Wie is aansprakelijk bij schade?"
 
-> Dat staat in de overeenkomst, en dat moet u vooral laten toetsen. In de ons standaardmodel ligt de aansprakelijkheid voor de laadinstallatie en de exploitatie bij de exploitant, niet bij de pandeigenaar — maar laat dat per contract bevestigen in plaats van erop te vertrouwen.
+> Dat staat in de overeenkomst, en dat moet u vooral laten toetsen. In ons standaardmodel ligt de aansprakelijkheid voor de laadinstallatie en de exploitatie bij de exploitant, niet bij de pandeigenaar — maar laat dat per contract bevestigen in plaats van erop te vertrouwen.
 
 ### "Wat verandert er aan het pand?"
 
@@ -69,7 +69,7 @@ Meld de installatie **proactief**. Niet omdat het moet van ons, maar omdat een n
 
 ### Wat u níet moet beweren
 
-De vorige versie van deze pagina stond vol met dit soort zinnen. Ze zijn geschrapt, want ze zijn niet hard te maken:
+Vermijd algemene garanties die u niet kunt onderbouwen:
 
 - ~~"De laadpaal verhoogt het brandrisico niet"~~ — vraag het uw verzekeraar
 - ~~"In de praktijk leidt dit niet tot premieverhoging"~~ — dat is een uitspraak namens uw verzekeraar

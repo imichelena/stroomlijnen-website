@@ -9,21 +9,21 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Voertuigen en laadpassen
 
-Voor automatische herkenning zijn een vastgelegde voertuigidentifier en geldige toestemming nodig. Administratieve voertuiggegevens alleen zijn daarvoor niet voldoende.
+Voor automatische herkenning zijn een vastgelegde voertuigidentificatiecode en geldige toestemming nodig. Administratieve voertuiggegevens alleen zijn daarvoor niet voldoende.
 
 <ArticleVisual topic="klantportaal/vehicles" locale="nl" />
 
 ## Een voertuig aanmelden voor automatische herkenning
 
-Voertuigadministratie en automatische herkenning zijn niet hetzelfde. Een kenteken, merk/model of VIN kan administratieve informatie zijn; het VIN is niet de identifier voor onze huidige automatische herkenning.
+Voertuigadministratie en automatische herkenning zijn niet hetzelfde. Een kenteken, merk/model of VIN kan administratieve informatie zijn; het VIN is niet de identificatiecode voor onze huidige automatische herkenning.
 
-De registratie voor herkenning gebeurt **op het laadscherm**, met een pas die aan het account is gekoppeld. De lader leest bij het aansluiten de **EVCCID (het MAC-adres van de voertuigcommunicatiecontroller)** uit en legt de koppeling vast. Zie [Automatische herkenning instellen](/docs/plug-and-charge/setup-guide) voor de volledige procedure, inclusief de optionele huur- en kentekenstappen. Een kenteken kan daar via RDW worden gecontroleerd; geen RDW-resultaat sluit aanmelden niet uit.
+De registratie voor herkenning gebeurt **op het laadscherm**, met een pas die aan het account is gekoppeld. De lader leest bij het aansluiten de **EVCCID (het MAC-adres van de voertuigcommunicatiecontroller)** uit en legt de koppeling vast. Zie [Automatische herkenning instellen](/docs/plug-and-charge/setup-guide) voor de volledige procedure, inclusief de optionele huur- en kentekenstappen. Een kenteken kan daar via RDW worden gecontroleerd; ook zonder RDW-resultaat kunt u het voertuig aanmelden.
 
 ## Vastleggen en goedkeuren
 
 De accounthouder moet afzonderlijk toestemming geven. Een melding dat het voertuig is toegevoegd is geen bevestiging dat het al automatisch mag laden. Wachten op goedkeuring, weigering en verlopen toestemming zijn verschillende situaties. Laat de accounthouder de registratie in het [Klantportaal](https://portal.stroomlijnen.nl) controleren; vraag uw accountmanager om uitleg over de beschikbare beheeropties.
 
-Portalgegevens invoeren of een voertuigenlijst aanleveren vervangt het uitlezen op de lader en de goedkeuring niet. Ook na goedkeuring blijven voertuigcompatibiliteit en laadrechten van belang.
+Portaalgegevens invoeren of een voertuigenlijst aanleveren vervangt het uitlezen op de lader en de goedkeuring niet. Ook na goedkeuring blijven voertuigcompatibiliteit en laadrechten van belang.
 
 ## Groepen en kostenplaatsen
 
@@ -60,7 +60,7 @@ De sessiehistorie blijft bewaard voor uw administratie; u verliest geen historis
 
 ## Wat u niet kunt instellen
 
-We zijn hier eerlijk over, want de vorige documentatie suggereerde meer:
+De volgende instellingen zijn niet beschikbaar in het portaal:
 
 - **Geen laadvermogen per voertuig** — het vermogen wordt bepaald door het EMS en wat het voertuig vraagt
 - **Geen SoC-doel per voertuig** — het voertuig bepaalt tot welk niveau het laadt

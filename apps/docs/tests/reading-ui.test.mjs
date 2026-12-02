@@ -35,7 +35,7 @@ test('toolbar: localised controls, persistence, resume opt-in, errors, focus and
  assert.equal(jumps,0,'never automatically restores scroll');
  assert.match(document.body.textContent,/min lezen/);
  assert.ok(document.querySelector('progress[aria-label="Leesvoortgang"]'));
- await click('Hervat lezen');assert.equal(jumps,1);
+ await click('Verder lezen');assert.equal(jumps,1);
  await click('Bewaren');assert.equal(button('Bewaard').getAttribute('aria-pressed'),'true');
  assert.equal(storage.listBookmarks('nl').length,1);assert.equal(storage.listBookmarks('en').length,0);
  await click('Afdrukken');assert.equal(printed,1);

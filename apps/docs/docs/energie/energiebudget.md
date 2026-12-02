@@ -26,7 +26,7 @@ Een **energiebudget** legt vast hoeveel een voertuig, persoon of afdeling mag la
 Het budget wordt gekoppeld aan de identiteit die het voertuig bij het inpluggen kenbaar maakt (meestal het voertuig zelf). Zo hoeft niemand een tegoed te "activeren": het voertuig wordt herkend en het budget is bekend.
 
 :::tip Waarom een budget beter werkt dan een limiet per sessie
-Een limiet per sessie zegt niets over gedrag over een maand. Een budget over een langere periode verdeelt schaarse ruimte eerlijk en maakt kosten voorspelbaar — ook als iemand elke dag laadt.
+Een limiet per sessie zegt niets over het totale laadgedrag gedurende een maand. Een budget over een langere periode verdeelt schaarse ruimte eerlijk en maakt kosten voorspelbaar — ook als iemand elke dag laadt.
 :::
 
 ## Twee soorten sessies
@@ -35,20 +35,20 @@ Dit onderscheid is de kern van het systeem:
 
 | | **Gecontracteerd** | **Opportunistisch** |
 |---|---|---|
-| Wat er is afgesproken | Energie **en** een tijd waarop het klaar moet zijn | "Laad zoveel als kan" |
+| Wat er is afgesproken | Energie **en** een tijdstip waarop het laden klaar moet zijn | "Laad zoveel als kan" |
 | Wordt gereserveerd | Ja, capaciteit wordt gereserveerd | Nee |
 | Bij schaarste | Gaat voor | Wacht of laadt langzamer |
 | Wat u krijgt | Een onderbouwde belofte | Een inspanning |
 
-Een **gecontracteerde** sessie is er voor het geval waarin "ongeveer" niet genoeg is: de vrachtwagen moet om 23:00 weg, punt. Een **opportunistische** sessie is voor de auto die er toch staat en mag laden zolang er ruimte is.
+Een **gecontracteerde** sessie is er voor het geval waarin "ongeveer" niet genoeg is: de vrachtwagen moet bijvoorbeeld om 23:00 vertrekken. Een **opportunistische** sessie is voor de auto die er toch staat en mag laden zolang er ruimte is.
 
 ## Reserveren: capaciteit vrijhouden
 
-Een reservering reserveert geen laadpaal, maar **vermogen in de tijd**. Dat heeft een paar consequenties die mensen verrassen:
+Met een reservering houdt u geen laadpaal vrij, maar **vermogen in de tijd**. Dat heeft een paar consequenties die mensen verrassen:
 
 - **Een reservering kost ruimte, ook als er niets gebeurt.** Zodra een blok gereserveerd is, kan een opportunistische sessie er niet meer bij.
 - **Er wordt pessimistisch gerekend.** De haalbaarheid wordt getoetst tegen een ongunstige laadcurve, niet tegen het mooiste scenario.
-- **U krijgt een uitkomst, geen ja/nee.** Bij het plannen van een gecontracteerde sessie hoort een resultaat met haalbaarheid, laadsnelheid, verwachte eindtijd, het slechtste geval en de speling in kWh.
+- **U krijgt een uitkomst, meer dan alleen ja of nee.** Bij het plannen van een gecontracteerde sessie hoort een resultaat met haalbaarheid, laadsnelheid, verwachte eindtijd, het slechtste geval en de speling in kWh.
 
 ```
 { haalbaar, snelheid_kw, klaar_om, slechtste_geval, speling_kwh, reden }

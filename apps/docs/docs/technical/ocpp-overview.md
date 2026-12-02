@@ -32,7 +32,7 @@ OCPP wordt beheerd door de **Open Charge Alliance (OCA)** en is vrij te gebruike
 | **Meting** | Meterwaarden (kWh, vermogen) doorgeven tijdens de sessie |
 | **Aansturing** | Limieten zetten, sessies starten of stoppen, herstarten |
 | **Diagnose** | Status, foutcodes, logbestanden opvragen |
-| **Slim laden** | Laadprofielen die bepalen hoeveel vermogen er wanneer mag vloeien |
+| **Slim laden** | Laadprofielen die bepalen hoeveel vermogen er op welk moment mag worden geleverd |
 | **Firmware** | Updates uitrollen en volgen |
 
 ## Wat OCPP *niet* doet
@@ -41,8 +41,8 @@ Dit is waar het meest wordt overdreven:
 
 - **OCPP gaat niet over roaming.** Dat is OCPI. Zie [Roaming uitgelegd](/docs/pandeneigenaren/cpo-roaming-uitgelegd).
 - **OCPP levert geen energiemanagement.** Het kan een limiet *ontvangen*, maar niet beslissen hoeveel ruimte er is. Die beslissing hoort bij een EMS. Zie [Wat doet een EMS?](/docs/energie/ems).
-- **OCPP gaat niet over betalen aan de chauffeur.** Het gaat over autoriseren, niet over afrekenen.
-- **OCPP garandeert geen interoperabiliteit in de praktijk.** Twee partijen kunnen beide "OCPP-compliant" zijn en toch verschillen. Daarom zijn er conformiteitstests en in de praktijk altijd integratiewerk.
+- **OCPP gaat niet over betalingen door de chauffeur.** Het gaat over autoriseren, niet over afrekenen.
+- **OCPP garandeert geen interoperabiliteit in de praktijk.** Twee partijen kunnen beide "OCPP-compliant" zijn en toch verschillen. Daarom zijn conformiteitstests en integratiewerk in de praktijk noodzakelijk.
 
 ## Versies
 
@@ -65,7 +65,7 @@ OCPP kent een paar soorten laadprofielen:
 - **TxDefaultProfile** — standaardlimiet voor elke nieuwe sessie
 - **TxProfile** — limiet voor één specifieke lopende sessie
 
-Een EMS vertaalt "er is nu 50 kW ruimte" naar een profiel en stuurt dat naar de lader. De lader voert het uit. Wie dat profiel zet, is precies één partij — anders vechten twee systemen om dezelfde lader.
+Een EMS vertaalt "er is nu 50 kW ruimte" naar een profiel en stuurt dat naar de lader. De lader voert het uit. Eén partij stelt het profiel in, zodat twee systemen niet tegelijk dezelfde lader proberen aan te sturen.
 
 ## Beveiliging van het lokale laadnetwerk
 

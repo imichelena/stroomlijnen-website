@@ -12,7 +12,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 Voor laadinfrastructuur bij bedrijven is er in Nederland één regeling die er echt toe doet: **SPRILA**. Daarnaast zijn er fiscale regelingen (KIA, EIA) die de investering verlichten.
 
 :::warning Controleer altijd de actuele versie
-Subsidiebedragen en voorwaarden veranderen jaarlijks. De cijfers hieronder zijn de stand van **2026** en geverifieerd tegen de RVO-bronnen die onderaan staan. Controleer vóór een aanvraag altijd de actuele RVO-pagina — en dien de aanvraag in **vóórdat** u de opdracht geeft.
+Subsidiebedragen en voorwaarden veranderen jaarlijks. De cijfers hieronder zijn de stand van **2026** en gecontroleerd aan de hand van de RVO-bronnen die onderaan staan. Controleer vóór een aanvraag altijd de actuele RVO-pagina — en dien de aanvraag in **vóórdat** u de opdracht geeft.
 :::
 
 <ArticleVisual topic="pandeneigenaren/subsidies" locale="nl" />
@@ -25,9 +25,9 @@ SPRILA staat voor de **Subsidieregeling Private Laadinfrastructuur bij bedrijven
 
 ### Bedragen laadstations (2026)
 
-Het vermogen wordt bij AC bepaald door het maximumvermogen van het **laadpunt**, bij DC door het **totale vermogen van het station**. MKB-tarief is het dubbele van grootbedrijf.
+Het vermogen wordt bij AC bepaald door het maximumvermogen van het **laadpunt**, bij DC door het **totale vermogen van het station**. Het mkb-tarief is het dubbele van het tarief voor grote bedrijven.
 
-| Categorie | Grootbedrijf | MKB |
+| Categorie | Grootbedrijf | mkb |
 |---|---|---|
 | AC ≥ 11 kW (1 laadpunt) | € 400 | € 800 |
 | AC duopaal 2× 11 kW | € 800 | € 1.600 |
@@ -42,14 +42,14 @@ Het vermogen wordt bij AC bepaald door het maximumvermogen van het **laadpunt**,
 | DC ≥ 550 kW | € 44.000 | € 88.000 |
 
 :::note Onze 120 kW-lader valt in de categorie DC ≥ 100 kW
-Dat betekent € 17.700 subsidie per station voor MKB — mits het totaalbedrag binnen de staatssteunruimte past. Zie de rekenmethodiek hieronder.
+Dat betekent € 17.700 subsidie per station voor mkb — mits het totaalbedrag binnen de staatssteunruimte past. Zie de rekenmethodiek hieronder.
 :::
 
 ### Bedragen stationaire batterij
 
 | Parameter | Waarde |
 |---|---|
-| Bedrag | **€ 85/kWh** (MKB), € 60/kWh (grootbedrijf) |
+| Bedrag | **€ 85/kWh** (mkb), € 60/kWh (grootbedrijf) |
 | Maximum gesubsidieerd | **1.000 kWh** per laadplek |
 | C-waarde (kW/kWh) | **≤ 0,5** |
 | Ontlading naar laadstations | **≥ 70%** van de ontladen energie aantoonbaar naar laadstations |
@@ -59,11 +59,11 @@ Dat betekent € 17.700 subsidie per station voor MKB — mits het totaalbedrag 
 
 | Voorwaarde | Waarde |
 |---|---|
-| Minimum subsidiebedrag | **€ 2.500 per locatie** — daaronder wordt niets uitgekeerd |
-| Staatssteunruimte (AGVV) | Maximaal **40%** van de subsidiabele kosten (MKB), 20% grootbedrijf |
+| Minimaal subsidiebedrag | **€ 2.500 per locatie** — daaronder wordt niets uitgekeerd |
+| Staatssteunruimte (AGVV) | Maximaal **40%** van de subsidiabele kosten (mkb), 20% grootbedrijf |
 | Aanvraag vóór aanleg | Verplicht bij een investering **boven € 25.000** |
 | Toegankelijkheid | ≥ 24 maanden na vaststelling, voor derden |
-| Aanvraag | **eHerkenning niveau 3**; mkb-verklaring voor het MKB-tarief |
+| Aanvraag | **eHerkenning niveau 3**; mkb-verklaring voor het mkb-tarief |
 
 :::warning Twee dingen die vaak misgaan
 1. **€ 25.000 is niet het minimumbedrag** maar de drempel waarboven u *vóór de opdracht* moet aanvragen. Het minimum is **€ 2.500 subsidie per locatie**.
@@ -75,7 +75,7 @@ Dat betekent € 17.700 subsidie per station voor MKB — mits het totaalbedrag 
 ```
 per station:  bedrag = staffel(vermogen, categorie)
 bruto         = som van alle bedragen (DC + AC)
-ruimte        = 0,40 × subsidiabele investeringskosten   (MKB)
+ruimte        = 0,40 × subsidiabele investeringskosten   (mkb)
 subsidie      = min(bruto, ruimte)
 indien subsidie < € 2.500 per locatie  →  geen subsidie
 batterij      = min(kWh, 1000) × € 85, mits C-waarde ≤ 0,5 en ≥ 70% naar laadstations
@@ -93,7 +93,7 @@ De KIA verlaagt uw winst en daarmee uw belasting; het is geen subsidie die u ont
 
 ### EIA — energie-investeringsaftrek
 
-De EIA geeft extra aftrek voor energiebesparende bedrijfsmiddelen die op de **Energielijst** van het jaar staan. Of uw specifieke configuratie erop staat, hangt af van het jaarbestand — controleer dat vóór aanschaf, niet erna.
+De EIA geeft extra aftrek voor energiebesparende bedrijfsmiddelen die op de **Energielijst** van het jaar staan. Of uw specifieke configuratie erop staat, hangt af van de Energielijst van dat jaar — controleer dat vóór aanschaf, niet erna.
 
 ## Provinciale en gemeentelijke regelingen
 

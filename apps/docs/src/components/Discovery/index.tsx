@@ -21,7 +21,7 @@ export function useDiscovery<T>(steps: T[], select: (step:T) => void) {
 }
 
 export function DiscoveryCue({state, stop, en}: {state:string; stop:()=>void; en:boolean}) {
-  const copy = discoveryCopy(en);
+  const copy = en ? discoveryCopy(true) : {hint: 'Kies een optie om de uitleg te bekijken', preview: 'De opties worden kort getoond', stop: 'Voorbeeld stoppen', stopped: 'Voorbeeld gestopt'};
   return <div className="sl-discovery-cue">
     <span>{state === 'running' ? copy.preview : copy.hint}</span>
     <button type="button" onClick={stop} hidden={state === 'done' || state === 'reduced'} disabled={state === 'manual'}>

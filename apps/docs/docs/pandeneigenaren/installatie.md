@@ -9,7 +9,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Van beslissing tot eerste laadsessie
 
-Een laadpunt plaatsen is geen installatie van een paar dagen; het is een traject met een lange levertijd. Reken realistisch op **vier tot zes maanden** van eerste gesprek tot eerste sessie. Wie hier acht weken belooft, heeft nog nooit een laadpaal uit Azië laten komen.
+Een laadpunt plaatsen is geen installatie van een paar dagen; het is een traject met een lange levertijd. Reken realistisch op **vier tot zes maanden** van eerste gesprek tot eerste sessie. De productie en het transport van de laadapparatuur bepalen een groot deel van die doorlooptijd.
 
 <ArticleVisual topic="pandeneigenaren/installatie" locale="nl" />
 
@@ -25,7 +25,7 @@ Een laadpunt plaatsen is geen installatie van een paar dagen; het is een traject
 7. Inbedrijfname en test         1–3 dagen
 ```
 
-Stappen 3 tot en met 5 lopen deels parallel, maar de levertijd uit Azië is de harde rand: daar zit niets te winnen.
+Stappen 3 tot en met 5 lopen deels parallel, maar de productie- en transporttijd blijven bepalend voor de planning.
 
 ## 1. Intake en data-analyse
 
@@ -59,7 +59,7 @@ Onze DC-laders komen van **Hongjiali (HGL)** uit China. Dat is bewust: het is de
 - Zeetransport naar Rotterdam: **circa 25 dagen**
 - Daarna: inklaring, transport naar de locatie, ontvangstcontrole
 
-Verwacht in deze fase geen dagelijkse updates — er gebeurt wekenlang niets zichtbaars. Dat is normaal.
+Tijdens productie en transport kan het enkele weken duren voordat een volgende stap zichtbaar is.
 
 ## 6. Installatie en aansluiting
 
@@ -91,7 +91,7 @@ Pas na die test noemen we het "live".
 - **Uw kwartierdata vroeg aanleveren** — de analyse is anders de bottleneck
 - **Elektrotechniek vroeg uitzoeken** — als de meterkast moet worden aangepast, komt dat vaak als verrassing
 - **Subsidie vroeg starten** — de aanvraag moet voor de opdracht
-- **Besluitvorming intern afronden** — de meest voorkomende vertraging zit niet bij ons
+- **Besluitvorming intern afronden** — tijdige interne afstemming voorkomt vertraging
 
 ## Verder lezen
 

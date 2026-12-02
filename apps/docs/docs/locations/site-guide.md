@@ -9,7 +9,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Locatiegids
 
-Wat u op een typische Stroomlijnen-locatie aantreft, en hoe u er laadt zonder problemen.
+Wat u op een typische Stroomlijnen-locatie aantreft, en hoe u er probleemloos kunt laden.
 
 <ArticleVisual topic="locations/site-guide" locale="nl" />
 
@@ -19,7 +19,7 @@ Laadplekken zijn te herkennen aan de laders zelf en aan de belijning van het vak
 
 Praktisch:
 
-- **Rij tot het vak en kijk waar de kabel het beste uitkomt.** Bij een doorrij-opstelling hoeft u niet achteruit.
+- **Rijd naar het vak en kijk waar de kabel het beste uitkomt.** Bij een doorrijopstelling hoeft u niet achteruit.
 - **Let op de hoogte en de ruimte.** Vrachtwagenvakken zijn ruimer, maar niet elke locatie is voor elke combinatie geschikt.
 - **Parkeer één voertuig per laadpunt.**
 
@@ -43,12 +43,12 @@ De DC-lader is modulair: valt er een vermogensmodule uit, dan blijven de andere 
 2. **Open** de laadklep van het voertuig.
 3. **Pak** de CCS-connector uit de houder.
 4. **Steek** hem in tot u een klik voelt. Niet forceren.
-5. **Authenticeer** — bij automatische herkenning: niets doen. Anders: pas tikken of QR scannen.
+5. **Authenticeer** — bij automatische herkenning: niets doen. Anders: uw pas bij de lezer houden of de QR-code scannen.
 6. **Controleer** op het display dat het laden begint en dat het vermogen oploopt.
 
 ## Ontkoppelen
 
-1. **Stop** de sessie — pas tikken, in de app stoppen, of de stopknop op de lader.
+1. **Stop** de sessie — houd uw pas bij de lezer, stop via de app of gebruik de stopknop op de lader.
 2. **Wacht** tot de lader bevestigt en de connector ontgrendelt.
 3. **Verwijder** de connector en hang hem terug in de houder.
 4. **Sluit** de laadklep en rijd weg, zodat het vak vrijkomt.
@@ -81,7 +81,7 @@ Wij zien aan onze kant ook of een lader online is en welke fouten er zijn opgetr
 
 ## Voorzieningen
 
-Wat er verder op een locatie aanwezig is — toilet, koffie, wachtruimte — verschilt per gebouw en wordt door de locatie beheerd, niet door ons. Er is geen eigen WiFi-netwerk van Stroomlijnen. Wat wél overal geldt: de laadinstallatie is 24/7 bereikbaar en verlicht voor zover de locatie dat toelaat.
+Wat er verder op een locatie aanwezig is — toilet, koffie, wachtruimte — verschilt per gebouw en wordt door de locatie beheerd, niet door ons. Er is geen eigen wifinetwerk van Stroomlijnen. Wat wél overal geldt: de laadinstallatie is 24/7 bereikbaar en verlicht voor zover de locatie dat toelaat.
 
 ## Verder lezen
 

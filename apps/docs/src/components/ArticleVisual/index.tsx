@@ -23,7 +23,7 @@ export default function ArticleVisual({topic, locale}: {topic:string; locale?:st
  const selected=visual.steps[active];
  const route=selected.nodes;
  return <figure ref={discovery.root} className="doc-visual" data-doc-visual={topic} data-active-step={active} aria-labelledby={`${id}-title`}>
-  <div className="doc-visual-heading"><span>{en?'Explore the explanation':'Ontdek de uitleg'}</span><strong id={`${id}-title`}>{visual.title[lang]}</strong></div>
+  <div className="doc-visual-heading"><span>{en?'Explore the explanation':'Bekijk stap voor stap'}</span><strong id={`${id}-title`}>{visual.title[lang]}</strong></div>
   <DiscoveryCue state={discovery.state} stop={discovery.stop} en={en}/>
   {visual.kind==='curve' && <svg className="doc-visual-curve" viewBox="0 0 640 220" role="img" aria-label={en?'Illustrative charging curve: power rises, holds, tapers, then stops.':'Illustratieve laadcurve: vermogen stijgt, blijft stabiel, neemt af en stopt.'}>
    <path className="curve-grid" d="M55 25V175H610M55 75H610M55 125H610"/>

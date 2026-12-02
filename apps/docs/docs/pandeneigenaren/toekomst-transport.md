@@ -32,7 +32,7 @@ Het aandeel elektrisch verschilt sterk per voertuigsegment. Personenauto's lopen
 
 Drie ontwikkelingen maken de overstap onomkeerbaar:
 
-**1. Zero-emissiezones.** Een groot aantal Nederlandse gemeenten heeft per 2025 zero-emissiezones voor stadslogistiek ingevoerd. Dieselvrachtwagens en -bestelbussen mogen daar in principe niet meer in. Voor tournende producties betekent dit dat het materieel dat de binnenstad in moet, elektrisch moet zijn.
+**1. Zero-emissiezones.** Een groot aantal Nederlandse gemeenten heeft per 2025 zero-emissiezones voor stadslogistiek ingevoerd. Dieselvrachtwagens en -bestelbussen mogen daar in principe niet meer in. Voor tourende producties betekent dit dat het materieel dat de binnenstad in moet, elektrisch moet zijn.
 
 **2. Europese CO₂-normen voor trucks.** Fabrikanten zijn verplicht een oplopend aandeel zero-emissievoertuigen te verkopen. Dat dwingt het aanbod — en daarmee de prijs.
 
@@ -44,7 +44,7 @@ Drie ontwikkelingen maken de overstap onomkeerbaar:
 
 Dit is het grootste structurele knelpunt. Laadpleinen langs corridors zijn nog beperkt, en de beschikbaarheid is onvoorspelbaar. Voor een chauffeur met een strak schema is "misschien is er een vrije lader" geen plan.
 
-Daar komt de **rijtijdenwet** bij: laden telt als werktijd. Een laadstop van twee uur is geen pauze maar verloren productieve tijd — en kan de dag niet meer passen.
+Daar komt de **rijtijdenwet** bij: laden telt als werktijd. Een laadstop van twee uur is geen pauze maar verloren productieve tijd — en past daardoor mogelijk niet meer in de dagplanning.
 
 ### Netcongestie
 
@@ -52,7 +52,7 @@ Ook bij depots en locaties is vermogen het probleem. Zie [Netcongestie](/docs/en
 
 ### Investeringsvermogen
 
-Een elektrische trekker kost een veelvoud van een diesel. Voor veel toeleveranciers en gezelschappen is dat de grootste hobbel — groter dan de laadvraagstuk.
+Een elektrische trekker kost een veelvoud van een diesel. Voor veel toeleveranciers en gezelschappen is dat de grootste hobbel — groter dan het laadvraagstuk.
 
 ## Waarom locaties als theaters interessant zijn
 
@@ -67,7 +67,7 @@ Dat maakt van "laden bij de zaal" geen noodoplossing maar een logische combinati
 
 ## Wat dat betekent voor de sector
 
-Zonder laadmogelijkheid op locatie wordt touren elektrisch praktisch onmogelijk. De consequentie is niet dat er minder wordt getourd, maar dat **plaatsen zonder laadmogelijkheid uit het programma verdwijnen**. Dat is de kern van het argument om als locatie nu te investeren: niet omdat het moet van een regeling, maar omdat je anders op termijn niet meer op de route staat.
+Zonder laadmogelijkheid op locatie wordt elektrisch touren praktisch onmogelijk. De consequentie is niet dat er minder wordt getourd, maar dat **plaatsen zonder laadmogelijkheid uit het programma verdwijnen**. Dat is de kern van het argument om als locatie nu te investeren: niet omdat het moet van een regeling, maar omdat u anders op termijn niet meer op de route staat.
 
 ## Verder lezen
 

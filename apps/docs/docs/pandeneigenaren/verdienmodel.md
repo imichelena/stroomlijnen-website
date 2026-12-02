@@ -54,7 +54,7 @@ U verhuurt de ruimte en het vermogen aan een exploitant voor een vast bedrag, on
 Aantrekkelijk als u zekerheid wilt en niet wilt meeprofiteren van groei.
 
 :::note Waarom hier geen bedragen staan
-Opbrengsten per kWh en per maand verschillen per locatie, contractduur en jaar. Getallen in een kennisbank verouderen en worden dan gebruikt in onderhandelingen waar ze niet meer kloppen. Uw concrete voorstel komt uit een berekening op uw eigen data; daar zit een onderbouwing bij, geen tabelletje.
+Opbrengsten per kWh en per maand verschillen per locatie, contractduur en jaar. Getallen in een kennisbank verouderen en worden dan gebruikt in onderhandelingen waar ze niet meer kloppen. Uw concrete voorstel komt uit een berekening op basis van uw eigen gegevens; daarbij krijgt u een onderbouwing voor uw situatie.
 :::
 
 ## De ERE-opbrengst
@@ -64,7 +64,7 @@ Voor de culturele sector geldt een bijzondere afspraak. Laadsessies leveren **ER
 Dat is de kern van het cultuurtarief: het is niet "goedkoper omdat we aardig zijn", maar een model waarin de opbrengst van de energie terugvloeit naar de sector die de transitie moet maken.
 
 :::note Wat u moet aanleveren
-Om ERE's te kunnen registreren moet de opwek en het verbruik aantoonbaar zijn. Bij een bestaande zonnepaneleninstallatie kan daar een extra meter voor nodig zijn. Bespreek dit in de intake; achteraf is het lastiger.
+Om ERE's te kunnen registreren moeten de opwek en het verbruik aantoonbaar zijn. Bij een bestaande zonnepaneleninstallatie kan daar een extra meter voor nodig zijn. Bespreek dit in de intake; achteraf is het lastiger.
 :::
 
 ## Wat u zelf betaalt
@@ -87,8 +87,8 @@ Wees wantrouwig bij een aanbieder die zegt dat u "niets" betaalt: meestal worden
 Een laadpunt verdient aan **volume**, niet aan een hoge marge per kWh. Dat heeft een paar consequenties:
 
 - Een locatie waar één vrachtwagen per maand laadt, verdient de hardware nooit terug.
-- Een locatie waar elke week een gezelschap staat, kan uitstekend uit.
-- Daarom is *zichtbaarheid* belangrijk: als productieleiders niet weten dat u kunt laden, komt er niemand.
+- Een locatie waar elke week een gezelschap staat, kan rendabel zijn.
+- Daarom is *zichtbaarheid* belangrijk: als productieleiders niet weten dat zij bij u kunnen laden, komt er niemand.
 
 Dat laatste is ook de reden dat we locaties actief aanraden bij producties en vervoerders, in plaats van ze alleen op een kaart te zetten.
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Vermogensbeheer en netaansluiting
-description: Aansluitvermogen, gecontracteerd vermogen, per-fase plafonds, peakshaving en wanneer netverzwaring echt nodig is.
+description: Aansluitvermogen, gecontracteerd vermogen, vermogensgrenzen per fase, peakshaving en wanneer netverzwaring echt nodig is.
 keywords: [aansluitvermogen, GTV, gecontracteerd vermogen, peakshaving, loadmanagement, verzwaring, kVA]
 ---
 
@@ -29,9 +29,9 @@ Aansluitingen worden uitgedrukt in **kVA** over **drie fasen samen**. Een aanslu
 
 ## Per fase, niet alleen totaal
 
-Dit is de tweede veelgemaakte fout. Uw aansluiting bestaat uit **drie zekeringen**. Een netjes gebalanceerd totaal kan alsnog één fase laten doorslaan als de belasting scheef is verdeeld.
+Dit is de tweede veelgemaakte fout. Uw aansluiting bestaat uit **drie zekeringen**. Ook als het totale vermogen binnen de grens blijft, kan één fase overbelast raken wanneer de belasting ongelijk is verdeeld.
 
-Daarom werkt een goede sturing met een **per-fase plafond**: de krapste fase bepaalt wat er nog bij kan. Een laadpunt op één fase aansluiten terwijl die fase al zwaar belast is, is vragen om problemen — ook als het totaal ruim lijkt.
+Daarom werkt een goede sturing met een **vermogensgrens per fase**: de krapste fase bepaalt wat er nog bij kan. Een laadpunt op één fase aansluiten terwijl die fase al zwaar belast is, is vragen om problemen — ook als het totaal ruim lijkt.
 
 ## Hoeveel ruimte heeft u?
 
@@ -43,7 +43,7 @@ Gemeten avondpiek  220 kW   →  50 kW ruimte
 Gemeten overdag     40 kW   →  230 kW ruimte
 ```
 
-Let op wat hier staat: de ruimte is er **op bepaalde momenten**, niet altijd. Een laadpunt dat continu 150 kW vraagt op deze aansluiting is 's avonds een probleem. Een laadpunt dat gestuurd wordt, laadt overdag snel en 's avonds langzaam — en dan kan het wel.
+Let op wat hier staat: de ruimte is er **op bepaalde momenten**, niet altijd. Een laadpunt dat continu 150 kW vraagt op deze aansluiting vormt 's avonds een probleem. Een laadpunt dat gestuurd wordt, laadt overdag snel en 's avonds langzaam — en dan kan het wel.
 
 ## Wat een lader vraagt
 
@@ -77,7 +77,7 @@ Zelden voor een eerste laadpunt. Verzwaring wordt relevant als:
 - u meerdere zware laadpunten tegelijk wilt laten draaien zonder batterij
 
 :::note Wachttijden
-Verzwaring aanvragen betekent een studie en een wachtrij bij de netbeheerder. In drukke gebieden loopt dat van maanden tot meerdere jaren, en soms is er nog geen datum. Reken er niet op als plan-A. Een batterij kan de wachttijd overbruggen — zie [Batterijopslag](/docs/energie/ess).
+Verzwaring aanvragen betekent een studie en een wachtrij bij de netbeheerder. In drukke gebieden loopt dat van maanden tot meerdere jaren, en soms is er nog geen datum. Reken er niet op als eerste optie. Een batterij kan de wachttijd overbruggen — zie [Batterijopslag](/docs/energie/ess).
 :::
 
 ## Batterij als buffer

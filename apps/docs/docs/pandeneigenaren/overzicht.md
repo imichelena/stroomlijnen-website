@@ -17,7 +17,7 @@ U heeft ruimte, een grote elektriciteitsaansluiting en een parkeerterrein dat ee
 
 Een laadpunt heeft twee dingen nodig die zeldzaam zijn: **ruimte** en **vermogen**.
 
-Gebouwen als theaters, hotels en bedrijfspanden hebben beide. Uw aansluiting is gedimensioneerd op uw piek — bij een theater de avond, bij een hotel de ochtend en het restaurant, bij een bedrijf de werkdag. Buiten die piek staat er capaciteit stil.
+Gebouwen als theaters, hotels en bedrijfspanden hebben beide. Uw aansluiting is gedimensioneerd op uw piek — bij een theater de avond, bij een hotel de ochtend en het restaurant, bij een bedrijf de werkdag. Buiten die piek blijft een deel van de capaciteit onbenut.
 
 Precies daar past laden in:
 
@@ -29,7 +29,7 @@ Precies daar past laden in:
 
 ## Wat er veranderd is in de markt
 
-Toen we begonnen, was het verhaal simpel: een laadpaal bij een theater, zodat een tournende productie kon laden. Dat is nog steeds de kern, maar het speelveld is breder geworden:
+Toen we begonnen, was het verhaal simpel: een laadpaal bij een theater, zodat een tourende productie kon laden. Dat is nog steeds de kern, maar het speelveld is breder geworden:
 
 - **Het net zit vol.** Verzwaring is vaak geen optie meer binnen een acceptabele termijn. Zie [Netcongestie](/docs/energie/netcongestie).
 - **Daarom is het niet meer "een lader plaatsen" maar "vermogen beheren".** Een EMS dat het gebouw en de laders samen bestuurt is geen extraatje meer, het is de voorwaarde.
@@ -50,7 +50,7 @@ Bij plaatsing en exploitatie:
 
 ## Wat u zelf regelt
 
-Wees hier helder over — dit is geen "u doet niets"-verhaal:
+Een aantal onderdelen regelt u zelf, met ondersteuning van ons waar nodig:
 
 | Onderdeel | Wie |
 |---|---|

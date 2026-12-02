@@ -38,14 +38,14 @@ Eén bedrijf kan beide rollen hebben. Stroomlijnen is zowel CPO als eMSP.
 
 ## Twee protocollen, twee richtingen
 
-Dit is het onderscheid dat het meeste verwarring geeft:
+Dit is het onderscheid dat de meeste verwarring geeft:
 
 | Protocol | Wat het verbindt | Richting |
 |---|---|---|
 | **OCPP** | Laadpunt ↔ backend van de CPO | Verticaal (naar beneden) |
 | **OCPI** | Backend van CPO ↔ backend van eMSP | Horizontaal (zijwaarts) |
 
-OCPP gaat over "hoe bestuur ik deze lader". OCPI gaat over "hoe verreken ik een sessie met een andere partij". Ze staan volledig los van elkaar: je kunt OCPP perfect hebben en helemaal geen roaming.
+OCPP gaat over "hoe bestuur ik deze lader". OCPI gaat over "hoe verreken ik een sessie met een andere partij". Ze staan volledig los van elkaar: een laadnetwerk kan OCPP volledig ondersteunen zonder roaming aan te bieden.
 
 ## Hoe roaming werkt
 
@@ -59,7 +59,7 @@ Backend CPO B  →  Backend eMSP A
 Factuur van eMSP A aan de chauffeur
 ```
 
-De CPO factureert de eMSP, de eMSP factureert de chauffeur. Beide kanten rekenen iets bovenop: de hub of de directe koppeling kost geld, en de eMSP moet ook bestaan.
+De CPO factureert de eMSP, de eMSP factureert de chauffeur. Beide kanten rekenen iets bovenop: de hub of de directe koppeling kost geld, en ook de eMSP moet zijn kosten dekken.
 
 ### Hubs
 
@@ -71,7 +71,7 @@ In plaats van tientallen bilaterale koppelingen kunnen partijen via een **hub** 
 | **Hubject** | Europese hub, sterk in Plug & Charge |
 | **e-clearing.net** | Europese neutrale hub |
 
-Een hub is een technische en commerciële tussenpartij, geen liefdadigheidsinstelling: elke sessie via een hub kost commissie.
+Een hub is een technische en commerciële tussenpartij, die voor sessies via het platform een commissie rekent.
 
 ## Wat "300.000 laadpunten" betekent
 
@@ -85,7 +85,7 @@ Voor een vloot is het daarom meestal verstandiger om **directe accounts** te heb
 
 ## Wat Stroomlijnen doet
 
-Dit is het eerlijke deel.
+Zo gebruiken wij deze koppelingen in de praktijk.
 
 ### Wat we hebben
 
@@ -96,7 +96,7 @@ Dit is het eerlijke deel.
 ### Wat we bewust niet doen
 
 :::warning Roaming staat bij onze laadpunten uit
-Roaming is technisch aanwezig maar **uitgeschakeld**. De reden is kosten: elke sessie via een hub of eMSP geeft commissie af, en dat geldt zowel voor sessies van derden bij ons als voor onze gebruikers elders. Voor de meeste van onze locaties — besloten of op afspraak — levert roaming vooral kosten op en weinig gebruik.
+Roaming is technisch aanwezig maar **uitgeschakeld**. De reden is kosten: elke sessie via een hub of eMSP brengt commissiekosten met zich mee, en dat geldt zowel voor sessies van derden bij ons als voor onze gebruikers elders. Voor de meeste van onze locaties — besloten of op afspraak — levert roaming vooral kosten op en weinig gebruik.
 
 Op verzoek is een **directe bilaterale koppeling** met een specifieke partij mogelijk. Dat is maatwerk en geen selfservice.
 :::

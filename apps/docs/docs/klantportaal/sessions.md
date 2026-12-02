@@ -20,7 +20,7 @@ Bovenaan ziet u wat er nu laadt:
 - welk voertuig
 - op welke locatie en welk laadpunt
 - sinds wanneer
-- hoeveel kWh er tot nu toe is geleverd
+- hoeveel energie er tot nu toe is geleverd, in kWh
 - het actuele vermogen
 
 Het vermogen wordt met een interval bijgewerkt, niet continu. Een scherm dat "60 kW" toont terwijl het voertuig net terugregelt, loopt dus even achter. Voor een exact beeld gebruikt u de vermogenscurve achteraf.
@@ -29,7 +29,7 @@ Het vermogen wordt met een interval bijgewerkt, niet continu. Een scherm dat "60
 
 Filter op:
 
-- **periode** (dag, week, maand, aangepast bereik)
+- **periode** (dag, week, maand, zelfgekozen periode)
 - **voertuig** of voertuiggroep
 - **locatie**
 - **wijze van authenticatie** (automatische herkenning, pas, QR)
@@ -57,7 +57,7 @@ Een DC-sessie ziet er meestal zo uit:
 
 1. **Start** — het vermogen loopt op terwijl voertuig en lader onderhandelen
 2. **Plateau** — het maximum dat het voertuig aankan, of het maximum dat de locatie toelaat
-3. **Afloop** — boven roughly 60–80% SoC zakt het vermogen geleidelijk in
+3. **Afloop** — boven ongeveer 60–80% SoC zakt het vermogen geleidelijk in
 4. **Einde** — bij het doel of bij handmatig stoppen
 
 Een "dip" midden in het plateau is meestal het EMS dat het vermogen terugneemt omdat het gebouw het nodig had. Dat is zichtbaar in de curve en te herleiden in het portaal.

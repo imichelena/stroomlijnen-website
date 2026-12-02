@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Batterijopslag als buffer (ESS)
-description: Hoe een stationaire batterij laden mogelijk maakt dat de aansluiting niet kan leveren, wat de beperkingen zijn en waar u op moet letten.
+description: Hoe een stationaire batterij extra laadvermogen levert wanneer de netaansluiting onvoldoende ruimte biedt, wat de beperkingen zijn en waar u op moet letten.
 keywords: [ESS, batterijopslag, peakshaving, buffer, netcongestie, C-waarde, SPRILA]
 ---
 
@@ -28,16 +28,16 @@ Dat zijn drie verschillende businesscases met verschillende eisen aan de batteri
 
 ## De rekensom die telt
 
-De bruikbare capaciteit is niet het getal op de datasheet. Twee verhoudingen bepalen wat u er echt aan heeft:
+De bruikbare capaciteit is niet het getal op de datasheet. Twee grootheden en hun verhouding bepalen wat u er echt aan heeft:
 
-- **Capaciteit (kWh)** — hoeveel energie er in past. Bepaalt hoe *lang* de batterij kan bijdragen.
-- **Vermogen (kW)** — hoe snel er energie in of uit kan. Bepaalt hoe *veel* de batterij kan bijdragen.
+- **Capaciteit (kWh)** — hoeveel energie erin past. Bepaalt hoe *lang* de batterij kan bijdragen.
+- **Vermogen (kW)** — hoe snel er energie in of uit kan. Bepaalt hoeveel de batterij kan bijdragen.
 - **C-waarde (kW/kWh)** — de verhouding tussen die twee. Een batterij van 200 kWh met een C-waarde van 0,5 kan 100 kW leveren en is in twee uur leeg.
 
 Vuistregel: **een lege batterij levert niets**. Elke berekening die uitgaat van "de batterij vult het gat wel" moet ook laten zien wanneer die batterij weer gevuld wordt — en of daar ruimte voor was.
 
 :::warning Reken niet met de volledige capaciteit
-Fabrikanten noemen graag de bruto capaciteit. In de praktijk gaan er procenten af voor levensduurbehoud, temperatuur en een veiligheidsreserve. Reken met de **bruikbare** capaciteit en met de laadcurve, niet met het ideaalplaatje.
+Fabrikanten noemen graag de brutocapaciteit. In de praktijk gaan er procenten af voor levensduurbehoud, temperatuur en een veiligheidsreserve. Reken met de **bruikbare** capaciteit en met de laadcurve, niet met het ideaalplaatje.
 :::
 
 ## Batterij plus slim aansturen
@@ -49,7 +49,7 @@ Een batterij zonder goede aansturing is een dure accu. De combinatie is wat werk
 3. Op piekmomenten levert de batterij bij — aan het gebouw of aan de laders.
 4. Het geheel blijft binnen het GTV.
 
-Dezelfde batterij doet dus meerdere diensten: hij vangt de gebouwpiek op, maakt laden mogelijk en verplaatst energie naar goedkope uren. Dat is precies de reden om de batterij niet als los product te verkopen maar als onderdeel van één systeem.
+Dezelfde batterij vervult dus meerdere functies: hij vangt de gebouwpiek op, maakt laden mogelijk en verplaatst energie naar goedkope uren. Dat is precies de reden om de batterij niet als los product te verkopen maar als onderdeel van één systeem.
 
 ### Een werkdag met opslag
 
@@ -71,12 +71,12 @@ MPPT en geïntegreerd DC-laden zijn configuratieafhankelijk. Het EMS stemt laden
 
 ## Veiligheid en gebouwintegratie
 
-Een batterij in een gebouw is een brandsafety-onderwerp, niet alleen een elektrotechnisch onderwerp. Waar u op moet letten:
+Bij een batterij in een gebouw zijn zowel brandveiligheid als elektrotechniek van belang. Waar u op moet letten:
 
 - **Meerlaags veiligheidsontwerp** — celbewaking, ontkoppeling en fysieke scheiding horen alle drie aanwezig te zijn, niet slechts één ervan
 - **Koppeling met de brandmeldinstallatie** — de laadinfrastructuur moet kunnen worden afgeschakeld door de bestaande brandmeldinstallatie
 - **Opstelplaats** — ventilatie, bereikbaarheid voor de brandweer en afstand tot (brand)compartimenten
-- **Documentatie voor de verzekeraar** — certificaten, conformiteitsverklaringen en het aansprakelijkheidsverhaal
+- **Documentatie voor de verzekeraar** — certificaten, conformiteitsverklaringen en de afspraken over aansprakelijkheid
 
 Zie ook [Gemeente en verzekeraar](/docs/pandeneigenaren/gemeente-verzekeraar).
 
@@ -97,7 +97,7 @@ Het productdossier voor de **ESS 261 / fabrikantmodel GCC261K-125** (261 kWh, 12
 
 Een batterij is de duurste component van het systeem. Er is wél subsidie op, maar met strikte voorwaarden. In 2026 geldt voor stationaire batterijen bij laadinfrastructuur (SPRILA):
 
-- **€ 85 per kWh** voor MKB (€ 60 voor grootbedrijf)
+- **€ 85 per kWh** voor mkb (€ 60 voor grootbedrijf)
 - Maximaal **1.000 kWh** gesubsidieerd per laadplek
 - C-waarde **≤ 0,5**
 - Minimaal **70%** van de ontladen energie moet aantoonbaar naar de laadstations gaan
@@ -111,7 +111,7 @@ Een batterij is zinvol als:
 
 - de gewenste laadsnelheid structureel groter is dan de ruimte op uw aansluiting, **en** verzwaring niet op tijd kan
 - u uw gebouwpiek wilt afvlakken om binnen het contract te blijven
-- u veel eigen opwek hebt die u anders zou wegwerpen
+- u veel zelfopgewekte energie heeft die u anders niet kunt benutten
 
 Een batterij is **niet** zinvol als:
 

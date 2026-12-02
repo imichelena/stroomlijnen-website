@@ -29,7 +29,7 @@ Een aansluiting wordt uitgedrukt in **kVA** (schijnbaar vermogen), verdeeld over
 
 ## Waarom verzwaren geen optie is
 
-In veel regio's staat het net vol. Verzwaring aanvragen betekent een studie, een wachtrij en vaak een nieuw trafostation. Wachttijden lopen in de praktijk van **maanden tot meerdere jaren**, afhankelijk van regio en omvang — en in de drukste gebieden is er simpelweg nog geen datum.
+In veel regio's is de beschikbare netcapaciteit volledig benut. Verzwaring aanvragen betekent een studie, een wachtrij en vaak een nieuw trafostation. Wachttijden lopen in de praktijk van **maanden tot meerdere jaren**, afhankelijk van regio en omvang — en in de drukste gebieden is er simpelweg nog geen datum.
 
 Dat betekent niet dat er niets kan. Het betekent dat u moet werken met het vermogen dat er **al** is.
 
@@ -43,9 +43,9 @@ Avondverbruik      220 kW   →  50 kW ruimte
 Overdag             40 kW   →  230 kW ruimte
 ```
 
-Precies in dat overdagse gat past een vrachtwagen die 8–10 uur bij het laaddok staat. U hoeft dus geen vermogen bij te kopen; u moet het **op het juiste moment** beschikbaar maken.
+Precies in die beschikbare ruimte overdag past een vrachtwagen die 8–10 uur bij het laaddok staat. U hoeft dus geen vermogen bij te kopen; u moet het **op het juiste moment** beschikbaar maken.
 
-En dat is de hele reden dat een EMS bestaat: dat gat continu meten en het laden er binnen houden. Zie [Wat doet een EMS?](/docs/energie/ems).
+En dat is de hele reden dat een EMS bestaat: dat gat continu meten en het laden daarbinnen houden. Zie [Wat doet een EMS?](/docs/energie/ems).
 
 ### Bekijk hoe de ruimte meebeweegt
 
@@ -71,7 +71,7 @@ Een paar conclusies die vaak verrassend zijn:
 - **Een zware lader is niet automatisch beter.** Een 120 kW-lader die continu 120 kW trekt op een aansluiting waar 50 kW over is, is een probleem. Met een EMS is diezelfde lader nuttig: hij pakt wat er is.
 - **De gemiddelde laadsnelheid is wat telt**, niet de piek. 400 kWh over 10 uur is gemiddeld 40 kW.
 - **Uw eigen opwek helpt, maar niet altijd.** Zon levert overdag en zakt 's avonds weg — net wanneer de gebouwpiek komt. Reken zonneproductie niet mee als gegarandeerd vermogen.
-- **De meter is de bron van waarheid.** Elke berekening die niet op uw eigen kwartierdata is gebaseerd, is een schatting.
+- **De meter levert de meetgegevens.** Elke berekening die niet op uw eigen kwartierdata is gebaseerd, is een schatting.
 
 ## Verder lezen
 

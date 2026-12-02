@@ -9,7 +9,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Uw eerste laadsessie
 
-Of u vlootbeheerder bent die alles inricht of chauffeur die voor het eerst bij de lader staat: hier staat wat er gebeurt.
+Of u nu als vlootbeheerder alles voorbereidt of als chauffeur voor het eerst bij de lader staat: hier leest u wat u kunt verwachten.
 
 <ArticleVisual topic="getting-started/first-session" locale="nl" />
 
@@ -18,8 +18,8 @@ Of u vlootbeheerder bent die alles inricht of chauffeur die voor het eerst bij d
 ### Als vlootbeheerder
 
 1. **Registreer uw organisatie** — via [stroomlijnen.nl](https://stroomlijnen.nl) of uw accountmanager. U krijgt toegang tot het [Klantportaal](/docs/klantportaal/overview).
-2. **Regel de voertuigaanmelding** voor automatische herkenning: met een accountgebonden pas op het laadscherm wordt de EVCCID (het MAC-adres van de voertuigcommunicatiecontroller) uitgelezen. Laat de accounthouder daarna afzonderlijk goedkeuren. Een VIN invoeren is geen activering. Zie [Instellen](/docs/plug-and-charge/setup-guide).
-3. **Kies hoe er geauthenticeerd wordt:**
+2. **Regel de voertuigaanmelding** voor automatische herkenning: met een accountgebonden pas op het laadscherm wordt de EVCCID (het MAC-adres van de voertuigcommunicatiecontroller) uitgelezen. Laat de accounthouder de registratie daarna afzonderlijk goedkeuren. Een VIN invoeren is geen activering. Zie [Instellen](/docs/plug-and-charge/setup-guide).
+3. **Kies hoe de chauffeur zich identificeert:**
    - **Automatische voertuigherkenning** — bij ondersteunde voertuigen met een geldige, goedgekeurde registratie kan herkenning bij het inpluggen de pas vervangen (zie [Plug & Charge](/docs/plug-and-charge/what-is-pnc))
    - **RFID-pas** — zie [RFID-passen](/docs/getting-started/rfid-cards)
    - **QR-code in de app** — voor incidenteel gebruik
@@ -43,7 +43,7 @@ Deze stappen zijn voor een gewone laadsessie. **Een nieuw voertuig aanmelden?** 
 
 ### Stap 2 — Authenticeren
 
-**Automatische herkenning:** wacht op de displaymelding. De lader controleert de EVCCID en toestemming; alleen een bekende registratie garandeert geen start. Bij wachten op goedkeuring, weigering of verlopen toestemming moet de accounthouder dit controleren.
+**Automatische herkenning:** wacht op de displaymelding. De lader controleert de EVCCID en toestemming; een registratie alleen is niet voldoende om te kunnen starten. Bij wachten op goedkeuring, weigering of verlopen toestemming moet de accounthouder dit controleren.
 
 **RFID-pas:** pas tegen de lezer houden en wachten op bevestiging op het display.
 
@@ -53,27 +53,27 @@ Deze stappen zijn voor een gewone laadsessie. **Een nieuw voertuig aanmelden?** 
 
 Het display toont het actuele vermogen (kW) en de geleverde energie (kWh). U ziet dezelfde sessie terug in het Klantportaal.
 
-Hoe snel het gaat hangt af van vier dingen:
+Hoe snel het gaat, hangt af van vier dingen:
 
 1. het **vermogen van de lader** (bij ons 120 kW per unit, gedeeld als er twee voertuigen laden)
 2. wat het **voertuig** aankan
 3. de **accutemperatuur** en het **laadniveau** (boven ~80% loopt de snelheid sterk terug)
-4. het **vermogen dat op dat moment beschikbaar is** op de locatie — het EMS knijpt het laden terug als het gebouw het vermogen zelf nodig heeft
+4. het **vermogen dat op dat moment beschikbaar is** op de locatie — het EMS verlaagt het laadvermogen als het gebouw het vermogen zelf nodig heeft
 
 Dat laatste is geen storing. Zie [Waarom laadt mijn voertuig langzamer dan verwacht?](/docs/energie/ems#eerlijk-traag).
 
 ### Stap 4 — Ontkoppelen
 
-1. **Stop de sessie** — pas opnieuw tikken, of stoppen in de app, of de stopknop op de lader.
+1. **Stop de sessie** — houd uw pas opnieuw bij de lezer, stop via de app of gebruik de stopknop op de lader.
 2. **Wacht** tot de lader bevestigt dat de connector ontgrendeld is.
-3. Kabel eruit, terug in de houder, laadklep dicht.
+3. Verwijder de stekker, hang de kabel terug in de houder en sluit de laadklep.
 
 :::caution
 De connector is vergrendeld zolang de sessie loopt. Trek nooit aan de kabel tijdens het laden — stop eerst.
 :::
 
 :::note Sessie stopt, voertuig blijft staan
-Als een sessie eindigt terwijl de kabel nog aangesloten zit (accu vol, of op afstand gestopt), start er **niet** automatisch een nieuwe sessie. U moet de kabel eruit halen en opnieuw inpluggen, of expliciet starten met pas of QR. Zo voorkom je dat een auto urenlang opnieuw gaat laden zonder dat iemand het weet.
+Als een sessie eindigt terwijl de kabel nog aangesloten zit (accu vol, of op afstand gestopt), start er **niet** automatisch een nieuwe sessie. U moet de kabel eruit halen en opnieuw inpluggen, of expliciet starten met pas of QR. Zo voorkomt u dat een auto urenlang opnieuw gaat laden zonder dat iemand het weet.
 :::
 
 ## Wat als er iets misgaat?

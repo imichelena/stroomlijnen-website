@@ -21,7 +21,7 @@ Een praktische gids voor chauffeurs die met een elektrisch voertuig op tournee g
 
 Het rijbereik (range) van je voertuig bepaalt of je van A naar B kunt zonder tussenstop. Enkele vuistregels voor Nederland:
 
-- **Personenwagen met groot accupakket** (bijv. 77+ kWh): vanuit Utrecht kom je naar vrijwel alle theaters op en terug binnen één lading
+- **Personenwagen met groot accupakket** (bijv. 77+ kWh): vanuit Utrecht kom je naar vrijwel alle theaters en weer terug binnen één lading
 - **Bestelwagen**: dit is met de meeste modellen vrijwel onmogelijk op één lading — laden onderweg is onvermijdelijk
 - **Vrachtwagen**: afhankelijk van route en lading, maar laden in het theater is cruciaal
 
@@ -46,7 +46,7 @@ Temperatuur en wind verlagen de range verder. Reken altijd met een marge.
 
 De **OBC (On Board Charger)** is de ingebouwde lader van het voertuig. Deze bepaalt hoe snel je aan een gewone AC-laadpaal kunt laden. Het is het langzaamste onderdeel in de keten.
 
-| OBC-vermogen | Tijd om 60 kWh vol te laden |
+| OBC-vermogen | Laadtijd voor 60 kWh |
 |---|---|
 | 3 kW | ~20 uur |
 | 7 kW | ~8,5 uur |
@@ -69,7 +69,7 @@ AC-laders leveren wisselstroom aan het voertuig — de OBC zet dit om naar DC vo
 
 - **Vermogen:** 3,7–22 kW (afhankelijk van paal én OBC)
 - **Locaties:** openbare laadpalen op straat, bij bedrijven, in theaters
-- **Prijs:** relatief laag — reken indicatief op €0,30–€0,50/kWh, sterk afhankelijk van netwerk en betaalmethode
+- **Prijs:** relatief laag — reken indicatief op € 0,30–€ 0,50/kWh, sterk afhankelijk van netwerk en betaalmethode
 - **Nadeel:** langzaam, en steeds meer palen beperken het laadvermogen tijdens avondcongestie (16:00–22:00 uur) of leveren dan helemaal niets
 
 :::warning Avondpiek
@@ -85,7 +85,7 @@ Bij veel laadpalen gelden inmiddels boetes als je blijft staan nadat de accu vol
 DC-laders zetten de stroom zelf om en laden direct op de batterij — zonder OBC. Veel sneller.
 
 - **Vermogen:** 20–350+ kW
-- **Prijs:** fors hoger dan AC — publieke snelladers zitten indicatief tussen €0,50 en €0,90/kWh, afhankelijk van netwerk en of je met een pas van een derde partij betaalt
+- **Prijs:** fors hoger dan AC — publieke snelladers zitten indicatief tussen € 0,50 en € 0,90/kWh, afhankelijk van netwerk en of je met een pas van een derde partij betaalt
 - **Locaties voor personenwagens/bestelwagens:** Fastned, Shell Recharge, Allego, etc.
 - **Locaties voor vrachtwagens:** een groeiend aantal vrachtwagenlaadpleinen in Nederland — te vinden via [Chargemap](https://chargemap.com) of [de vrachtwagenlaadkaart van IRU](https://www.iru.org/intelligence/operational/hdv-charging-stations)
 
@@ -98,8 +98,8 @@ De meeste publieke snelladers zijn ontworpen voor personenauto's: krappe vakken,
 Een eigen lader meenemen (mobiele laadkabel of wallbox) is een slimme optie — je weet dan zeker dat je kunt laden als er een krachtstroompunt beschikbaar is.
 
 **Let op bij krachtstroomaansluitingen:**
-- Een 32A kabel/stekker kan dat vermogen alleen in de piek aan, maar slechts **25A continu** (netto ~15 kW continu laden)
-- Een 63A kabel geeft de dubbele capaciteit (~30 kW continu)
+- Een kabel/stekker van 32 A kan dat vermogen alleen in de piek aan, maar slechts **25 A continu** (netto ~15 kW continu laden)
+- Een kabel van 63 A geeft de dubbele capaciteit (~30 kW continu)
 - Kabellengte en dikte bepalen of je het volle vermogen kunt halen — zware kabels over grote afstand verliezen vermogen
 
 Niet alle laad- en losgebieden bij theaters hebben krachtstroom in de buurt. Controleer dit vooraf.
@@ -113,16 +113,16 @@ Niet alle laad- en losgebieden bij theaters hebben krachtstroom in de buurt. Con
 De meeste elektrische voertuigen kunnen energie terugwinnen bij het remmen (regeneratief remmen). De motor werkt als dynamo en laadt de accu bij het afremmen.
 
 - Je kunt **niet meer uitrollen** — het voertuig remt zodra je gas loslaat
-- Dit is even wennen, maar levert significant rijbereik op bij elke afrit of snelheidsvermindering
+- Dit is even wennen, maar levert extra rijbereik op bij elke afrit of snelheidsvermindering
 - Je remmen slijten nauwelijks
 
-**Tip:** Leer rijden met één pedaal. Bij elke afrit of file win je gratis range.
+**Tip:** Leer rijden met één pedaal. Bij elke afrit of file win je energie terug.
 
 ---
 
 ## Laadstrategie onderweg
 
-De ideale strategie voor een tourende chauffeur:
+De ideale strategie voor een chauffeur op tournee:
 
 ```
 Thuisbasis       → Volle accu vertrekken
@@ -143,7 +143,7 @@ Als de range voor de enkele reis niet toereikend is:
 
 Voor vrachtwagens gelden extra beperkingen:
 
-- **Rijdenwet:** combineren van laden met technikerwerk is wettelijk problematisch als de chauffeur moet wachten bij de lader. Bij theaters die niet kunnen laden is een **dedicated chauffeur** nodig.
+- **Rijtijdenwet:** combineren van laden met werk als technicus is wettelijk problematisch als de chauffeur moet wachten bij de lader. Bij theaters die niet kunnen laden is een **aparte chauffeur** nodig.
 - **Reguliere snelladers zijn fysiek meestal onbruikbaar** — zoek vrachtwagenlaadpleinen
 - **Laden in het theater**: niet altijd mogelijk en niet overal is er een aansluiting in de buurt van het laaddok
 
@@ -158,4 +158,4 @@ Voor vrachtwagens gelden extra beperkingen:
 - **Eigen lader meenemen** is slim — onafhankelijk van beschikbare infrastructuur
 - **Snelladers zijn duur** — gebruik ze alleen als het echt nodig is
 - **Vrachtwagens**: zoek laadpleinen, niet reguliere snelladers
-- **Vrachtwagen + geen theater-lader** = dedicated chauffeur nodig (rijdenwet)
+- **Vrachtwagen + geen laadmogelijkheid bij het theater** = aparte chauffeur nodig (rijtijdenwet)

@@ -25,11 +25,11 @@ Begin hieronder met het geheel. De [architectuur en beveiligingsgrenzen](/docs/s
 
 ## Waar we vandaan komen
 
-Stroomlijnen is in 2025 begonnen als pilot in de **culturele sector**. De aanleiding was praktisch: tournende producties rijden met een vrachtwagen vol licht, geluid en decor van theater naar theater. Vanaf 2030 mogen dieseltrucks veel binnensteden niet meer in. Elektrische trucks bestaan al — maar zonder laadmogelijkheid bij de zaal is touren elektrisch niet te doen.
+Stroomlijnen is in 2025 begonnen als pilot in de **culturele sector**. De aanleiding was praktisch: tourende producties rijden met een vrachtwagen vol licht, geluid en decor van theater naar theater. Vanaf 2030 mogen dieseltrucks veel binnensteden niet meer in. Elektrische trucks bestaan al — maar zonder laadmogelijkheid bij de zaal is elektrisch touren niet haalbaar.
 
 De conclusie was simpel: **iedere zaal een laadpaal**. Laden in de tijd dat de productie er toch staat, tegen een vooraf duidelijk tarief.
 
-Diezelfde logica werkt buiten de cultuur: een hotel dat gasten wil laten laden, of een bedrijf dat zijn wagenpark elektrisch maakt, heeft meestal niet te weinig ambitie maar **te weinig bruikbaar vermogen** op de meter.
+Diezelfde logica werkt buiten de cultuur: een hotel dat gasten wil laten laden, of een bedrijf dat zijn wagenpark elektrisch maakt, heeft meestal niet te weinig ambitie maar **te weinig bruikbaar vermogen** binnen de netaansluiting.
 
 ## Drie lagen, één systeem
 
@@ -37,8 +37,8 @@ Wat we leveren is geen losse laadpaal maar een systeem van drie lagen:
 
 | Laag | Wat het is | Wat het voor u doet |
 |---|---|---|
-| **Opslag** | Een batterij (ESS) die vermogen buffert wanneer het rustig is en afgeeft wanneer het druk is | Maakt laden mogelijk zonder dat u uw aansluiting hoeft te verzwaren |
-| **Intelligentie** | Een energiebeheersysteem (EMS) dat het hele pand in realtime aanstuurt | U blijft automatisch onder uw aansluiting, zonder onverwachte pieken |
+| **Opslag** | Een batterij (ESS) die energie opslaat wanneer het rustig is en afgeeft wanneer het druk is | Maakt laden mogelijk zonder dat u uw aansluiting hoeft te verzwaren |
+| **Intelligentie** | Een energiebeheersysteem (EMS) dat het hele pand in realtime aanstuurt | De regeling houdt de afname binnen de grenzen van uw aansluiting, zonder onverwachte pieken |
 | **Laden** | De laadpunten zelf, met automatische voertuigherkenning | Voertuigen laden met het vermogen dat er op dat moment écht is |
 
 Die middelste laag is waar het echte werk zit. Zie [Netcongestie en vermogen](/docs/energie/netcongestie) en [Wat doet een EMS?](/docs/energie/ems).
