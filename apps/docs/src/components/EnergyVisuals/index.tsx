@@ -5,6 +5,7 @@ import styles from './styles.module.css';
 import {useDiscovery, DiscoveryCue} from '../Discovery';
 import {strings, type Locale} from './strings';
 import {capacityLimits, compareChargingDemand, daySnapshots, calculateDayFlow} from './powerModel.mjs';
+import Icon from '../ArticleVisual/Icon';
 
 export type EnergyVisualProps = {locale?: Locale | string};
 
@@ -18,6 +19,24 @@ function useVisual(locale?: string) {
 function FigureHeader({eyebrow, model}: {eyebrow:string; model:string}) {
  return <div className={styles.header}><span className={styles.eyebrow}><i aria-hidden="true"/>{eyebrow}</span><span className={styles.model}>{model}</span></div>;
 }
+
+// Reframe the approved product pixels; do not redraw or regenerate the hardware.
+function EnergyArtwork({kind}: {kind:string}) {
+ const image = useBaseUrl(kind === 'bastion' ? '/img/products/ems-edge-e410.webp' : '/img/products/dc-120.webp');
+ return <span className={styles.objectArtwork} data-product={kind === 'bastion' || kind === 'charger' || undefined} aria-hidden="true">
+  {kind === 'bastion' || kind === 'charger'
+   ? <svg viewBox={kind === 'bastion' ? '432 110 696 800' : '235 0 510 640'} aria-hidden="true" focusable="false">
+      <image href={image} width={kind === 'bastion' ? 1536 : 960} height={kind === 'bastion' ? 1024 : 640}/>
+     </svg>
+   : <Icon name={kind}/>}
+ </span>;
+}
+
+const layerArtwork = [
+ ['meter', 'distribution', 'charger'],
+ ['meter', 'bastion', 'charger'],
+ ['invoice', 'shield', 'cloud'],
+];
 
 const capacityPreview = [20, 75, capacityLimits.maxBuildingKw, 45];
 const architecturePreview = [1, 2, 0];
@@ -73,9 +92,9 @@ export function CapacityExplorer({locale}: EnergyVisualProps = {}) {
           <div className={styles.rangeEnds}><span>{c.quiet}</span><span>{c.busy}</span></div>
           <p id={`${id}-help`} className={styles.controlHelp}>{c.help}</p>
           <div className={styles.equation} aria-hidden="true">
-            <span>{capacityLimits.siteKw}<small>{c.connection}</small></span><b>−</b>
-            <span>{buildingKw}<small>{c.building}</small></span><b>=</b>
-            <span>{allocation.availableKw}<small>{c.available}</small></span>
+            <span><EnergyArtwork kind="grid"/>{capacityLimits.siteKw}<small>{c.connection}</small></span><b>−</b>
+            <span><EnergyArtwork kind="building"/>{buildingKw}<small>{c.building}</small></span><b>=</b>
+            <span><EnergyArtwork kind="charger"/>{allocation.availableKw}<small>{c.available}</small></span>
           </div>
         </div>
         <div className={styles.capacityChart}>
@@ -236,7 +255,10 @@ export function ControlArchitecture({locale}: EnergyVisualProps = {}) {
     <div className={styles.layerFlow}>
      {c.nodes[layer].map(([label,note],index)=><React.Fragment key={label}>
       {index>0 && <span className={styles.layerArrow} aria-hidden="true">→</span>}
-      <div className={`${styles.layerNode}${layer===1&&index===1?` ${styles.emsNode}`:''}`}><strong>{label}</strong><small>{note}</small></div>
+      <div className={`${styles.layerNode}${layer===1&&index===1?` ${styles.emsNode}`:''}`}>
+       <EnergyArtwork kind={layerArtwork[layer][index]}/>
+       <strong>{label}</strong><small>{note}</small>
+      </div>
      </React.Fragment>)}
     </div>
    </section>)}

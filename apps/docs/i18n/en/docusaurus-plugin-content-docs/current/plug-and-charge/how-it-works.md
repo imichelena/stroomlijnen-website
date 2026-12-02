@@ -5,6 +5,8 @@ description: The path from cable to kWh — CCS communication, ISO 15118, identi
 keywords: [how Plug and Charge works, ISO 15118, CCS, PLC, identification, authorisation, EMAID]
 ---
 
+import '@site/src/components/ConceptDiagram/styles.css';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # How Plug & Charge works technically
@@ -20,6 +22,8 @@ A CCS plug has two auxiliary contacts in addition to the power pins. Via the **C
 That data layer is what makes Plug & Charge possible. Without PLC there is no conversation, and therefore no automatic identification.
 
 ## The sequence
+
+<div className="concept-sequence">
 
 ```mermaid
 sequenceDiagram
@@ -37,6 +41,8 @@ sequenceDiagram
     DC->>EV: Agree charging parameters
     Note over EV,DC: Energy flows only when permission and charging conditions allow it
 ```
+
+</div>
 
 This simplified sequence shows an online session on our own DC charger. It is not certificate-based Plug & Charge. Local authorisation policy determines whether a new session may start during a platform interruption.
 

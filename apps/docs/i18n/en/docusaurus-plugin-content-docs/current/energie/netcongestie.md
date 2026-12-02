@@ -5,6 +5,8 @@ description: What grid congestion is, what contracted transmission capacity (GTV
 keywords: [grid congestion, GTV, contracted capacity, connection capacity, upgrading, waiting time, capacity]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import { CapacityExplorer } from '@site/src/components/EnergyVisuals';
 
 # Grid congestion — why power is the real problem
@@ -37,11 +39,7 @@ That does not mean nothing can be done. It means you have to work with the power
 
 The crux: your GTV is dimensioned for your **peak**, not your average. At a theatre that peak is in the evening — audience inside, air conditioning on, performance running. During the day, consumption is often a fraction of that.
 
-```
-GTV                270 kW
-Evening consumption 220 kW   →  50 kW headroom
-Daytime              40 kW   →  230 kW headroom
-```
+<ConceptDiagram kind="capacity-example" locale="en" />
 
 Exactly that daytime gap is where a truck standing at the loading dock for 8–10 hours fits. So you do not need to buy extra power; you need to make it available **at the right moment**.
 

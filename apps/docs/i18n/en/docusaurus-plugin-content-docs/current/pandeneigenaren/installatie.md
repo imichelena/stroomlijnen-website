@@ -5,6 +5,8 @@ description: The real process when installing charging infrastructure — what h
 keywords: [installation, process, lead time, SPRILA, permit, commissioning, production time]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # From decision to first charging session
@@ -15,15 +17,7 @@ Installing a charging point is not an installation of a few days; it is a proces
 
 ## The process
 
-```
-1. Intake and data analysis      1–2 weeks
-2. Proposal and agreement        1–3 weeks
-3. Subsidy application           before ordering (required above € 25,000)
-4. Order and production          6–8 weeks
-5. Transport                     approx. 4 weeks (sea freight to Rotterdam)
-6. Installation and connection   1–3 days (by your own electrician)
-7. Commissioning and testing     1–3 days
-```
+<ConceptDiagram kind="installation" locale="en" />
 
 Steps 3 to 5 partly run in parallel, but the delivery time from Asia is the hard limit: nothing can be gained there.
 

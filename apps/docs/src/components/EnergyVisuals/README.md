@@ -18,4 +18,6 @@ Images live at `static/images/scenes/campus-{morning,midday,evening}-{640,960,15
 
 Validate both locales and light/dark themes in the parent documentation build. The associated article remains the source for installation-specific boundaries.
 
+The December visual treatment adds shared dimensional concept icons, soft material highlights and restrained shadows. Capacity calculations retain a flat, comparable numeric scale; the dimensional treatment never changes bar lengths or implies extra capacity. The architecture nodes use the existing DC and EMS product pixels from `static/img/products/`, framed through SVG viewports rather than regenerated. The main approved EMS ecosystem render is displayed at article width so its labels and equipment remain readable. Narrow-screen node cards use horizontal image/copy layouts, and print removes decorative shadows. All power-model values, language, discovery controls and reduced-motion behavior remain unchanged.
+
 Run `node --test tests/energy-visuals.test.mjs` to check conservation across all six storage scenarios and the full charging-demand slider range.

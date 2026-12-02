@@ -5,6 +5,8 @@ description: Aansluitvermogen, gecontracteerd vermogen, vermogensgrenzen per fas
 keywords: [aansluitvermogen, GTV, gecontracteerd vermogen, peakshaving, loadmanagement, verzwaring, kVA]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import {CapacityExplorer} from '@site/src/components/EnergyVisuals';
 
 # Vermogensbeheer en netaansluiting
@@ -37,11 +39,7 @@ Daarom werkt een goede sturing met een **vermogensgrens per fase**: de krapste f
 
 De enige betrouwbare manier: kijken naar uw **kwartierwaarden** over een langere periode.
 
-```
-GTV                270 kW
-Gemeten avondpiek  220 kW   →  50 kW ruimte
-Gemeten overdag     40 kW   →  230 kW ruimte
-```
+<ConceptDiagram kind="capacity-example" locale="nl" measured />
 
 Let op wat hier staat: de ruimte is er **op bepaalde momenten**, niet altijd. Een laadpunt dat continu 150 kW vraagt op deze aansluiting vormt 's avonds een probleem. Een laadpunt dat gestuurd wordt, laadt overdag snel en 's avonds langzaam — en dan kan het wel.
 

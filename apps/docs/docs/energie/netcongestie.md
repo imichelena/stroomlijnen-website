@@ -5,6 +5,8 @@ description: Wat netcongestie is, wat gecontracteerd transportvermogen (GTV) bet
 keywords: [netcongestie, GTV, gecontracteerd vermogen, aansluitvermogen, verzwaren, wachttijd, capaciteit]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import { CapacityExplorer } from '@site/src/components/EnergyVisuals';
 
 # Netcongestie — waarom vermogen het echte probleem is
@@ -37,11 +39,7 @@ Dat betekent niet dat er niets kan. Het betekent dat u moet werken met het vermo
 
 De crux: uw GTV is gedimensioneerd op uw **piek**, niet op uw gemiddelde. Bij een theater is die piek 's avonds — publiek binnen, airco aan, voorstelling draait. Overdag is het verbruik vaak een fractie daarvan.
 
-```
-GTV                270 kW
-Avondverbruik      220 kW   →  50 kW ruimte
-Overdag             40 kW   →  230 kW ruimte
-```
+<ConceptDiagram kind="capacity-example" locale="nl" />
 
 Precies in die beschikbare ruimte overdag past een vrachtwagen die 8–10 uur bij het laaddok staat. U hoeft dus geen vermogen bij te kopen; u moet het **op het juiste moment** beschikbaar maken.
 

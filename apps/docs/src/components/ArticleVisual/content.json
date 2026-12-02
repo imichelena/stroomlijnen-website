@@ -1217,14 +1217,16 @@
             "label": {
               "nl": "Eigen DC-APK",
               "en": "Custom DC APK"
-            }
+            },
+            "asset": "dc"
           },
           {
             "icon": "shield",
             "label": {
               "nl": "Bastion\nDirecte API · mTLS",
               "en": "Bastion\nDirect API · mTLS"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "network",
@@ -1258,14 +1260,16 @@
             "label": {
               "nl": "OEM AC\nLokale OCPP",
               "en": "OEM AC\nLocal OCPP"
-            }
+            },
+            "asset": "ac"
           },
           {
             "icon": "shield",
             "label": {
               "nl": "Bastion\nProtocolbeëindiging",
               "en": "Bastion\nProtocol termination"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "network",
@@ -1306,7 +1310,8 @@
             "label": {
               "nl": "Bastion\nFirewall",
               "en": "Bastion\nFirewall"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "stop",
@@ -1346,14 +1351,16 @@
             "label": {
               "nl": "Eigen DC-APK",
               "en": "Custom DC APK"
-            }
+            },
+            "asset": "dc"
           },
           {
             "icon": "shield",
             "label": {
               "nl": "Bastion\nDirecte API · mTLS",
               "en": "Bastion\nDirect API · mTLS"
-            }
+            },
+            "asset": "ems"
           }
         ]
       },
@@ -1373,7 +1380,8 @@
             "label": {
               "nl": "Bastion",
               "en": "Bastion"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "network",
@@ -1467,7 +1475,8 @@
             "label": {
               "nl": "Bastion",
               "en": "Bastion"
-            }
+            },
+            "asset": "ems"
           }
         ]
       },
@@ -1487,7 +1496,8 @@
             "label": {
               "nl": "Bastion",
               "en": "Bastion"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "network",
@@ -1567,14 +1577,16 @@
             "label": {
               "nl": "OEM AC\nLokale OCPP",
               "en": "OEM AC\nLocal OCPP"
-            }
+            },
+            "asset": "ac"
           },
           {
             "icon": "shield",
             "label": {
               "nl": "Bastion\nProtocolbeëindiging",
               "en": "Bastion\nProtocol termination"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "network",
@@ -1615,7 +1627,8 @@
             "label": {
               "nl": "Lokaal bastion",
               "en": "Local bastion"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "cloud",
@@ -1642,14 +1655,16 @@
             "label": {
               "nl": "Eigen DC-APK",
               "en": "Custom DC APK"
-            }
+            },
+            "asset": "dc"
           },
           {
             "icon": "shield",
             "label": {
               "nl": "Bastion\nDirecte API · mTLS",
               "en": "Bastion\nDirect API · mTLS"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "network",
@@ -1796,7 +1811,8 @@
             "label": {
               "nl": "Registratie op lader",
               "en": "Enrol at charger"
-            }
+            },
+            "asset": "dc"
           },
           {
             "icon": "account",
@@ -1876,7 +1892,8 @@
             "label": {
               "nl": "Registratie op lader",
               "en": "Enrol at charger"
-            }
+            },
+            "asset": "dc"
           },
           {
             "icon": "account",
@@ -1956,7 +1973,8 @@
             "label": {
               "nl": "Bastion",
               "en": "Bastion"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "cloud",

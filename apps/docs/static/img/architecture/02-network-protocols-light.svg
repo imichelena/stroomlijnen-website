@@ -1,1 +1,171 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1060" viewBox="0 0 1400 1060" role="img"><title>Network overlay &amp; protocol boundaries</title><desc>Logical communication paths · Public-safe topology · Connection initiators shown by arrowheads</desc><defs><marker id="blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#00779b"/></marker><marker id="green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#00745f"/></marker><marker id="amber" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#8b5300"/></marker></defs><rect width="1400" height="1060" fill="#f7fafc"/><text x="56" y="48" fill="#00779b" font-family="Arial, sans-serif" font-size="16" font-weight="700">STROOMLIJNEN  /  SECURE ENERGY INFRASTRUCTURE</text><text x="56" y="104" fill="#0c2340" font-family="Arial, sans-serif" font-size="40" font-weight="700">Network overlay &amp; protocol boundaries</text><text x="56" y="145" fill="#405a70" font-family="Arial, sans-serif" font-size="20" font-weight="400">Logical communication paths · Public-safe topology · Connection initiators shown by arrowheads</text><rect x="56" y="206" width="1289" height="250" rx="22" fill="none" stroke="#00745f" stroke-width="2" stroke-dasharray="9 7"/><text x="80" y="240" fill="#00745f" font-family="Arial, sans-serif" font-size="17" font-weight="700">WIREGUARD OVERLAY  /  CLOUD ↔ SITE TRANSPORT</text><rect x="85" y="267" width="375" height="145" rx="18" fill="#ffffff" stroke="#00745f" stroke-width="1.5"/><text x="109" y="307" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Cloud platform API</text><text x="109" y="345" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Bastion-originated API traffic</text><text x="109" y="374" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">No cloud OCPP termination</text><rect x="910" y="267" width="405" height="145" rx="18" fill="#ffffff" stroke="#00745f" stroke-width="1.5"/><text x="934" y="307" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Site bastion</text><text x="934" y="345" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Overlay endpoint + API mediation</text><text x="934" y="374" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Local device protocol termination</text><path d="M903,337 L470,337" fill="none" stroke="#00745f" stroke-width="3" marker-end="url(#green)"/><text x="518" y="313" fill="#00745f" font-family="Arial, sans-serif" font-size="20" font-weight="700">API traffic over the overlay</text><text x="516" y="377" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Bastion initiates the connection</text><text x="56" y="503" fill="#00779b" font-family="Arial, sans-serif" font-size="17" font-weight="700">SITE INSIDE LAN  /  SEPARATE PROTOCOL PATHS</text><rect x="56" y="540" width="420" height="170" rx="18" fill="#ffffff" stroke="#00779b" stroke-width="1.5"/><text x="80" y="580" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Custom DC charger / APK</text><text x="80" y="618" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Auth + session lifecycle</text><text x="80" y="647" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Direct API client → bastion</text><text x="80" y="676" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">HTTPS with client certificate</text><rect x="56" y="751" width="420" height="160" rx="18" fill="#ffffff" stroke="#8b5300" stroke-width="1.5"/><text x="80" y="791" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">OEM AC charger</text><text x="80" y="829" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">OCPP client → local bastion</text><text x="80" y="858" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Fleet-dependent WS / WSS</text><text x="80" y="887" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">No blanket mTLS requirement</text><rect x="922" y="540" width="423" height="170" rx="18" fill="#ffffff" stroke="#00779b" stroke-width="1.5"/><text x="946" y="580" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Bastion direct API</text><text x="946" y="618" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Accepts the APK connection</text><text x="946" y="647" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">mTLS required for own APK</text><text x="946" y="676" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Scoped to this endpoint</text><rect x="922" y="751" width="423" height="160" rx="18" fill="#ffffff" stroke="#8b5300" stroke-width="1.5"/><text x="946" y="791" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Bastion OCPP terminator</text><text x="946" y="829" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Terminates the local AC link</text><text x="946" y="858" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Translates to platform API</text><text x="946" y="887" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Does not relay OCPP to cloud</text><path d="M483,624 L914,624" fill="none" stroke="#00779b" stroke-width="3" marker-end="url(#blue)"/><text x="530" y="596" fill="#00779b" font-family="Arial, sans-serif" font-size="21" font-weight="700">HTTPS + mutual TLS</text><path d="M483,832 L914,832" fill="none" stroke="#8b5300" stroke-width="3" marker-end="url(#amber)"/><text x="542" y="803" fill="#8b5300" font-family="Arial, sans-serif" font-size="21" font-weight="700">Local OCPP 1.6</text><text x="506" y="870" fill="#8b5300" font-family="Arial, sans-serif" font-size="18" font-weight="400">Legacy WS is not encrypted</text><text x="56" y="949" fill="#405a70" font-family="Arial, sans-serif" font-size="18" font-weight="400">Scope: auth/session uplink. Local Modbus telemetry and device-control paths require a separate diagram.</text><text x="56" y="992" fill="#8b5300" font-family="Arial, sans-serif" font-size="17" font-weight="700">DOCUMENTED ARCHITECTURE · Verify the configuration of each deployed site</text><text x="56" y="1025" fill="#405a70" font-family="Arial, sans-serif" font-size="16" font-weight="400">Stroomlijnen · Security architecture · November 2026</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1060" viewBox="0 0 1400 1060" role="img">
+  <title>Network overlay &amp; protocol boundaries</title>
+  <desc>Logical communication paths · Public-safe topology · Connection initiators shown by arrowheads</desc>
+  <defs>
+    <marker id="blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#00779b" />
+    </marker>
+    <marker id="green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#00745f" />
+    </marker>
+    <marker id="amber" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8b5300" />
+    </marker>
+    <linearGradient id="archPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fcfbf7" />
+      <stop offset="1" stop-color="#edf1e7" />
+    </linearGradient>
+    <linearGradient id="archCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf2e9" />
+    </linearGradient>
+    <linearGradient id="archMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#315b72" />
+      <stop offset="1" stop-color="#102c44" />
+    </linearGradient>
+    <linearGradient id="archSage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6f0d7" />
+      <stop offset="1" stop-color="#b3cc91" />
+    </linearGradient>
+    <linearGradient id="archIvory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffefa" />
+      <stop offset="1" stop-color="#d9e3dd" />
+    </linearGradient>
+    <filter id="archShadow" x="-15%" y="-25%" width="140%" height="165%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#071f2e" flood-opacity=".13" />
+    </filter>
+    <filter id="archIconShadow" x="-35%" y="-35%" width="180%" height="200%">
+      <feDropShadow dx="1" dy="4" stdDeviation="2" flood-color="#071f2e" flood-opacity=".18" />
+    </filter>
+    <g id="arch-cloud">
+      <path d="M8 48 20 55H51L59 48V39L48 32H16L8 39Z" fill="#082238" />
+      <path d="M14 43c-12 0-14-18-3-22 3-17 25-22 35-8 16-4 23 10 16 21 5 10-3 15-10 15H20Z" fill="url(#archMetal)" stroke="#6794a7" />
+      <path d="M13 24c4-13 22-18 31-7" fill="none" stroke="#bde8ed" stroke-width="2" />
+      <rect x="27" y="27" width="19" height="15" rx="4" fill="#eef7e7" />
+      <path d="M31 27v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#b2cf9d" stroke-width="3" />
+      <path d="M36 32v5" stroke="#31593e" stroke-width="2" />
+    </g>
+    <g id="arch-controller">
+      <path d="M7 22 17 15H57V43L47 50H7Z" fill="#092338" />
+      <path d="M7 22 17 15H57L47 22Z" fill="#51758a" />
+      <rect x="7" y="22" width="40" height="28" rx="2" fill="url(#archMetal)" stroke="#7895a3" />
+      <path d="M8 29h38M8 43h38" stroke="#537e94" />
+      <path d="M15 14h25v8H15zM17 49h22v6H17z" fill="#202f39" />
+      <path d="M17 14v4m5-4v4m5-4v4m5-4v4m5-4v4M20 51v4m5-4v4m5-4v4m5-4v4" stroke="#df9954" stroke-width="3" />
+      <circle cx="14" cy="26" r="1.3" fill="#a1d36d" />
+      <circle cx="19" cy="26" r="1.3" fill="#a1d36d" />
+      <text x="27" y="39" fill="#f2f7f5" font-size="8" font-family="Arial" font-weight="700" text-anchor="middle">EMS</text>
+    </g>
+    <g id="arch-shield">
+      <path d="m30 7 21 8 5-4 1 21c-1 13-11 24-23 30l-5-4Z" fill="#527943" />
+      <path d="m29 6 22 8v18c0 12-10 22-22 28C17 54 7 44 7 32V14Z" fill="url(#archSage)" stroke="#9db38c" />
+      <path d="m13 18 16-6 16 6" fill="none" stroke="#f3fae8" stroke-width="2" />
+      <rect x="20" y="29" width="18" height="14" rx="3" fill="#183f4e" />
+      <path d="M24 29v-5a5 5 0 0 1 10 0v5" fill="none" stroke="#183f4e" stroke-width="3" />
+      <path d="M29 34v4" stroke="#d5e7be" stroke-width="2" />
+    </g>
+    <g id="arch-certificate">
+      <path d="M15 8 44 5 51 12V53L22 59 15 53Z" fill="#718d97" />
+      <path d="M15 8h29v45H15Z" fill="url(#archIvory)" stroke="#adc0bd" />
+      <path d="M21 17h17M21 23h17M21 29h12" stroke="#66818a" stroke-width="2" />
+      <circle cx="33" cy="42" r="10" fill="url(#archSage)" stroke="#6e8d55" />
+      <path d="m28 42 3 3 6-7" fill="none" stroke="#23483e" stroke-width="2" />
+      <path d="m27 49-1 11 7-5 7 4-2-10" fill="#779a5b" />
+    </g>
+    <g id="arch-charger">
+      <path d="M18 10 29 5 47 10V54L36 60 18 54Z" fill="#7c949a" />
+      <path d="M18 10 36 16V60L18 54Z" fill="#f2f5ee" />
+      <path d="M36 16 47 10V54L36 60Z" fill="#b2c2c4" />
+      <path d="M12 5 27 1 54 7V14L39 19 12 12Z" fill="#34434a" />
+      <path d="M12 5 27 1 54 7 39 12Z" fill="#77878b" />
+      <path d="M17 7 27 4 48 9 39 12Z" fill="#c7d2ce" />
+      <path d="m23 22 9 3v10l-9-3Z" fill="#143b4f" />
+      <path d="m24 24 7 2v3l-7-2Z" fill="#63b5c6" />
+      <path d="m21 38 4 1v6l-4-1Zm9 3 4 1v6l-4-1Z" fill="#213c46" />
+      <path d="M22 44c-11 0-13 13-5 13m15-10c-1 16 14 17 17-3l1-23" fill="none" stroke="#233942" stroke-width="2.5" />
+      <path d="M49 21c7-8 11 8 4 12" fill="none" stroke="#233942" stroke-width="2.5" />
+    </g>
+    <g id="arch-ac">
+      <path d="M23 6 36 2 47 7V56L34 62 23 57Z" fill="#0d293e" stroke="#8aaebd" stroke-width=".8" />
+      <path d="M23 6 36 2 47 7 34 12Z" fill="#617b89" />
+      <path d="M23 6 34 12V62L23 57Z" fill="url(#archMetal)" />
+      <path d="M34 12 47 7V56L34 62Z" fill="#15374d" />
+      <path d="m25 14 7 3v10l-7-3Z" fill="#061c28" stroke="#4badc3" stroke-width=".7" />
+      <path d="m27 17 4 1" stroke="#a4cb6d" stroke-width="1.5" />
+      <ellipse cx="41" cy="30" rx="3" ry="5" fill="#081c28" stroke="#66818a" />
+      <path d="m26 34 5 2v5l-5-2Z" fill="#243f4c" />
+      <path d="m25 10 7 3" stroke="#e1e9e3" stroke-width="1.3" />
+    </g>
+  </defs>
+  <rect width="1400" height="1060" fill="url(#archPaper)" />
+  <text x="56" y="48" fill="#00779b" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.4">STROOMLIJNEN  /  SECURE ENERGY INFRASTRUCTURE</text>
+  <text x="56" y="104" fill="#0c2340" font-family="Arial, sans-serif" font-size="40" font-weight="700">Network overlay &amp; protocol boundaries</text>
+  <text x="56" y="145" fill="#4c635f" font-family="Arial, sans-serif" font-size="20" font-weight="400">Logical communication paths · Public-safe topology · Connection initiators shown by arrowheads</text>
+  <path d="M56 172H1345" stroke="#c5d3c4" stroke-width="1" />
+  <rect x="56" y="206" width="1289" height="250" rx="22" fill="#e7eee0" stroke="#00745f" stroke-width="2" stroke-dasharray="5 7" fill-opacity=".48" />
+  <text x="80" y="240" fill="#00745f" font-family="Arial, sans-serif" font-size="17" font-weight="700">WIREGUARD OVERLAY  /  CLOUD ↔ SITE TRANSPORT</text>
+  <rect x="88.0" y="273.0" width="375" height="145" rx="18" fill="#d5dfd1" />
+  <rect x="85" y="267" width="375" height="145" rx="18" fill="url(#archCard)" stroke="#00745f" stroke-width="1.5" filter="url(#archShadow)" stroke-opacity=".55" />
+  <text x="109" y="307" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Cloud platform API</text>
+  <text x="109" y="345" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Bastion-originated API traffic</text>
+  <text x="109" y="374" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">No cloud OCPP termination</text>
+  <rect x="913.0" y="273.0" width="405" height="145" rx="18" fill="#d5dfd1" />
+  <rect x="910" y="267" width="405" height="145" rx="18" fill="url(#archCard)" stroke="#00745f" stroke-width="1.5" filter="url(#archShadow)" stroke-opacity=".55" />
+  <text x="934" y="307" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Site bastion</text>
+  <text x="934" y="345" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Overlay endpoint + API mediation</text>
+  <text x="934" y="374" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Local device protocol termination</text>
+  <path d="M903,337 L470,337" fill="none" stroke="#00745f" stroke-width="3" marker-end="url(#green)" />
+  <text x="518" y="313" fill="#00745f" font-family="Arial, sans-serif" font-size="20" font-weight="700">API traffic over the overlay</text>
+  <text x="516" y="377" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Bastion initiates the connection</text>
+  <text x="56" y="503" fill="#00779b" font-family="Arial, sans-serif" font-size="17" font-weight="700">SITE INSIDE LAN  /  SEPARATE PROTOCOL PATHS</text>
+  <rect x="59.0" y="546.0" width="420" height="170" rx="18" fill="#d5dfd1" />
+  <rect x="56" y="540" width="420" height="170" rx="18" fill="url(#archCard)" stroke="#00779b" stroke-width="1.5" filter="url(#archShadow)" stroke-opacity=".55" />
+  <text x="80" y="580" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Custom DC charger / APK</text>
+  <text x="80" y="618" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Auth + session lifecycle</text>
+  <text x="80" y="647" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Direct API client → bastion</text>
+  <text x="80" y="676" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">HTTPS with client certificate</text>
+  <rect x="59.0" y="757.0" width="420" height="160" rx="18" fill="#d5dfd1" />
+  <rect x="56" y="751" width="420" height="160" rx="18" fill="url(#archCard)" stroke="#8b5300" stroke-width="1.5" filter="url(#archShadow)" stroke-opacity=".55" />
+  <text x="80" y="791" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">OEM AC charger</text>
+  <text x="80" y="829" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">OCPP client → local bastion</text>
+  <text x="80" y="858" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">New equipment: OCPP 2.0.1</text>
+  <text x="80" y="887" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Legacy WS is not encrypted</text>
+  <rect x="925.0" y="546.0" width="423" height="170" rx="18" fill="#d5dfd1" />
+  <rect x="922" y="540" width="423" height="170" rx="18" fill="url(#archCard)" stroke="#00779b" stroke-width="1.5" filter="url(#archShadow)" stroke-opacity=".55" />
+  <text x="946" y="580" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Bastion direct API</text>
+  <text x="946" y="618" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Accepts the APK connection</text>
+  <text x="946" y="647" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">mTLS required for own APK</text>
+  <text x="946" y="676" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Scoped to this endpoint</text>
+  <rect x="925.0" y="757.0" width="423" height="160" rx="18" fill="#d5dfd1" />
+  <rect x="922" y="751" width="423" height="160" rx="18" fill="url(#archCard)" stroke="#8b5300" stroke-width="1.5" filter="url(#archShadow)" stroke-opacity=".55" />
+  <text x="946" y="791" fill="#0c2340" font-family="Arial, sans-serif" font-size="25" font-weight="700">Bastion OCPP terminator</text>
+  <text x="946" y="829" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Terminates the local AC link</text>
+  <text x="946" y="858" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Translates to platform API</text>
+  <text x="946" y="887" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Does not relay OCPP to cloud</text>
+  <path d="M483,624 L914,624" fill="none" stroke="#00779b" stroke-width="3" marker-end="url(#blue)" />
+  <text x="530" y="596" fill="#00779b" font-family="Arial, sans-serif" font-size="21" font-weight="700">HTTPS + mutual TLS</text>
+  <path d="M483,832 L914,832" fill="none" stroke="#8b5300" stroke-width="3" marker-end="url(#amber)" />
+  <text x="527" y="803" fill="#8b5300" font-family="Arial, sans-serif" font-size="21" font-weight="700">Local OCPP 2.0.1</text>
+  <text x="494" y="870" fill="#8b5300" font-family="Arial, sans-serif" font-size="17" font-weight="400">Existing AC: legacy 1.6J by exception</text>
+  <text x="56" y="949" fill="#4c635f" font-family="Arial, sans-serif" font-size="18" font-weight="400">Scope: auth/session uplink. Local Modbus telemetry and device-control paths require a separate diagram.</text>
+  <text x="56" y="992" fill="#8b5300" font-family="Arial, sans-serif" font-size="17" font-weight="700">DOCUMENTED ARCHITECTURE · Verify the configuration of each deployed site</text>
+  <text x="56" y="1025" fill="#4c635f" font-family="Arial, sans-serif" font-size="16" font-weight="400">Stroomlijnen · Security architecture · December 2026</text>
+  <g transform="translate(391 280) scale(0.84375)" filter="url(#archIconShadow)">
+    <use href="#arch-cloud" />
+  </g>
+  <g transform="translate(1243 275) scale(0.90625)" filter="url(#archIconShadow)">
+    <use href="#arch-controller" />
+  </g>
+  <g transform="translate(405 642) scale(0.859375)" filter="url(#archIconShadow)">
+    <use href="#arch-charger" />
+  </g>
+  <g transform="translate(405 763) scale(0.859375)" filter="url(#archIconShadow)">
+    <use href="#arch-ac" />
+  </g>
+  <g transform="translate(1267 550) scale(0.890625)" filter="url(#archIconShadow)">
+    <use href="#arch-certificate" />
+  </g>
+  <g transform="translate(1266 835) scale(0.90625)" filter="url(#archIconShadow)">
+    <use href="#arch-controller" />
+  </g>
+</svg>

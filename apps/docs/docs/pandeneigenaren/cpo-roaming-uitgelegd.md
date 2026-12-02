@@ -5,6 +5,8 @@ description: De rollen in de laadsector, het verschil tussen OCPP en OCPI, hoe r
 keywords: [CPO, eMSP, roaming, OCPI, OCPP, hub, Gireve, Hubject, IDRO, AFIR]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # CPO, eMSP en roaming uitgelegd
@@ -49,15 +51,7 @@ OCPP gaat over "hoe bestuur ik deze lader". OCPI gaat over "hoe verreken ik een 
 
 ## Hoe roaming werkt
 
-```
-Chauffeur met pas van eMSP A
-        ↓
-Laadpunt van CPO B
-        ↓  OCPI-koppeling
-Backend CPO B  →  Backend eMSP A
-        ↓
-Factuur van eMSP A aan de chauffeur
-```
+<ConceptDiagram kind="roaming" locale="nl" />
 
 De CPO factureert de eMSP, de eMSP factureert de chauffeur. Beide kanten rekenen iets bovenop: de hub of de directe koppeling kost geld, en ook de eMSP moet zijn kosten dekken.
 

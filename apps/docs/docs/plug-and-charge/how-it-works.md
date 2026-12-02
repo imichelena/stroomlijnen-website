@@ -5,6 +5,8 @@ description: De weg van kabel naar kWh — CCS-communicatie, ISO 15118, identifi
 keywords: [Plug and Charge werking, ISO 15118, CCS, PLC, identificatie, autorisatie, EMAID]
 ---
 
+import '@site/src/components/ConceptDiagram/styles.css';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Hoe Plug & Charge technisch werkt
@@ -20,6 +22,8 @@ Een CCS-stekker heeft naast de stroompennen twee hulpcontacten. Via de **Control
 Die datalaag is wat Plug & Charge mogelijk maakt. Zonder PLC geen gesprek, en dus geen automatische identificatie.
 
 ## De volgorde
+
+<div className="concept-sequence">
 
 ```mermaid
 sequenceDiagram
@@ -37,6 +41,8 @@ sequenceDiagram
     DC->>EV: Laadparameters afspreken
     Note over EV,DC: Energie stroomt alleen bij toestemming en geschikte laadvoorwaarden
 ```
+
+</div>
 
 Dit vereenvoudigde schema toont een online sessie op onze eigen DC-lader. Het is geen certificaatgebaseerde Plug & Charge. Het lokale autorisatiebeleid bepaalt of een nieuwe sessie mag starten bij een platformonderbreking.
 

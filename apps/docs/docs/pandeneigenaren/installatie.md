@@ -5,6 +5,8 @@ description: Het echte traject bij het plaatsen van laadinfrastructuur — wat e
 keywords: [installatie, traject, doorlooptijd, SPRILA, vergunning, inbedrijfname, productietijd]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Van beslissing tot eerste laadsessie
@@ -15,15 +17,7 @@ Een laadpunt plaatsen is geen installatie van een paar dagen; het is een traject
 
 ## Het traject
 
-```
-1. Intake en data-analyse        1–2 weken
-2. Voorstel en overeenkomst      1–3 weken
-3. Subsidieaanvraag              vóór de bestelling (verplicht bij > € 25.000)
-4. Bestelling en productie       6–8 weken
-5. Transport                     ca. 4 weken (zeetransport naar Rotterdam)
-6. Installatie en aansluiting    1–3 dagen (door uw installateur)
-7. Inbedrijfname en test         1–3 dagen
-```
+<ConceptDiagram kind="installation" locale="nl" />
 
 Stappen 3 tot en met 5 lopen deels parallel, maar de productie- en transporttijd blijven bepalend voor de planning.
 

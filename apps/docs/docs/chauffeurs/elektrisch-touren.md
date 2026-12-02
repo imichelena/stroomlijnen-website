@@ -5,6 +5,8 @@ description: Praktische gids voor chauffeurs die met een elektrisch voertuig op 
 keywords: [elektrisch touren, chauffeur, range, OBC, laadstrategie, snellader, vrachtwagen, bestelwagen]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Elektrisch touren — wat je moet weten
@@ -124,13 +126,7 @@ De meeste elektrische voertuigen kunnen energie terugwinnen bij het remmen (rege
 
 De ideale strategie voor een chauffeur op tournee:
 
-```
-Thuisbasis       → Volle accu vertrekken
-        ↓
-Theater/locatie  → Laden tijdens opbouw/voorstelling/afbouw
-        ↓
-Thuisbasis       → Eventueel bijladen thuis
-```
+<ConceptDiagram kind="tour" locale="nl" />
 
 Als de range voor de enkele reis niet toereikend is:
 

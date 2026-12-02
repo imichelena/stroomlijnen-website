@@ -5,6 +5,8 @@ description: Connection capacity, contracted capacity, per-phase ceilings, peak 
 keywords: [connection capacity, GTV, contracted capacity, peak shaving, load management, upgrade, kVA]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import {CapacityExplorer} from '@site/src/components/EnergyVisuals';
 
 # Capacity management and grid connection
@@ -37,11 +39,7 @@ That is why good control works with a **per-phase ceiling**: the tightest phase 
 
 The only reliable way: looking at your **quarter-hour values** over a longer period.
 
-```
-GTV                270 kW
-Gemeten avondpiek  220 kW   →  50 kW ruimte
-Gemeten overdag     40 kW   →  230 kW ruimte
-```
+<ConceptDiagram kind="capacity-example" locale="en" measured />
 
 Note what this says: the room is there **at certain moments**, not always. A charging point that continuously demands 150 kW on this connection is a problem in the evening. A charging point that is controlled charges quickly during the day and slowly in the evening — and then it works.
 

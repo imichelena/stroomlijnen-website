@@ -1,26 +1,45 @@
-import React from 'react';
+import React, {useId} from 'react';
 
-// Small, consistent technical illustrations; no external icon or image requests.
+// Editable dimensional illustrations. Materials, edges and contact shadows stay
+// crisp at every size; no raster regeneration or external asset dependency.
 export default function Icon({name}: {name:string}) {
- const drawings: Record<string, React.ReactNode> = {
-  charger:<><rect x="19" y="7" width="26" height="50" rx="4"/><path d="M25 14h14v12H25zM26 50h12M45 25h5q6 0 6 7v12q0 7-6 7t-5-7V33M49 18l6 5v9h-5V23"/><path d="m33 31-5 8h7l-4 8"/></>,
-  car:<><path d="m10 33 7-14h28l9 14v18H10zM15 33h34M21 19l-4 14M42 19l6 14M16 40h8M40 40h8M17 51v5M47 51v5"/><path d="m32 35-5 7h8l-4 7"/></>,
-  battery:<><rect x="13" y="6" width="38" height="52" rx="4"/><path d="M19 16h26M19 24h26M19 44h26M19 51h26"/><path d="m34 27-9 10h10l-4 8"/></>,
-  grid:<><path d="m24 7-9 50M40 7l9 50M24 7h16M12 20h40M8 32h48M21 20l22 12-25 12h28L24 57M43 20 21 32l25 12M12 20v8M52 20v8M8 32v8M56 32v8"/></>,
-  solar:<><path d="m13 24-7 25h50l-7-25zM10 36h43M25 24l-3 25M39 24l3 25M26 49l-3 8M38 49l3 8M18 57h28"/><circle cx="43" cy="10" r="5"/><path d="M43 1v2M52 10h3M35 10h-3M49 4l2-2"/></>,
-  building:<><path d="M12 57V13l25-6v50M37 24h15v33M7 57h50M20 20h9M20 29h9M20 38h9M20 47h9M43 32h4M43 41h4M43 50h4"/></>,
-  shield:<><path d="m32 6 22 9v17c0 12-12 21-22 26C22 53 10 44 10 32V15z"/><rect x="23" y="28" width="18" height="15" rx="3"/><path d="M27 28v-5a5 5 0 0 1 10 0v5M32 34v4"/></>,
-  cloud:<><path d="M17 48a12 12 0 1 1 1-24 16 16 0 0 1 31-1 13 13 0 1 1 1 25zM24 34h16M28 29l-5 5 5 5M36 40l5-6-5-5"/></>,
-  card:<><rect x="7" y="17" width="43" height="30" rx="5"/><path d="M14 37h15M14 42h9M36 26q6 6 0 12M40 23q9 9 0 18M47 11q12 12 12 23"/><rect x="14" y="24" width="10" height="8" rx="2"/></>,
-  account:<><circle cx="25" cy="19" r="10"/><path d="M6 52v-7c0-15 33-15 33 0v7z"/><path d="m43 23 14 6v11q0 12-14 18-5-2-8-5M43 38l4 4 8-9"/></>,
-  invoice:<><path d="M14 6h25l11 11v41H14zM39 6v12h11M21 27h22M21 35h22M21 43h13M21 51h22"/></>,
-  clock:<><circle cx="32" cy="32" r="24"/><path d="M32 16v17l12 7M32 8v4M56 32h-4M32 56v-4M8 32h4"/></>,
-  meter:<><rect x="12" y="7" width="40" height="50" rx="5"/><path d="M19 17h26v15H19zM21 47v-6M29 47V37M37 47v-9M45 47V35"/></>,
-  network:<><rect x="23" y="7" width="18" height="15" rx="2"/><rect x="5" y="41" width="18" height="15" rx="2"/><rect x="41" y="41" width="18" height="15" rx="2"/><path d="M32 22v10H14v9M32 32h18v9"/></>,
-  plug:<><path d="m24 7 9 9M14 17l9 9M22 18l15-4 14 14-4 15-9 9-19-19zM39 51l-9 9M17 36 7 46M30 23l10 10"/></>,
-  check:<><circle cx="32" cy="32" r="24"/><path d="m19 32 9 10 18-21"/></>,
-  stop:<><path d="m21 7 22 0 14 14v22L43 57H21L7 43V21zM23 23l18 18M41 23 23 41"/></>,
-  tools:<><path d="M42 7a14 14 0 0 0-17 17L9 40a8 8 0 0 0 12 12l16-16A14 14 0 0 0 55 18L43 30l-9-9z"/><circle cx="16" cy="46" r="2"/></>,
+ const id='di'+useId().replace(/[^a-zA-Z0-9]/g,'');
+ const fill=(material:string)=>`url(#${id}-${material})`;
+ const line={fill:'none',stroke:'#dce9e9',strokeWidth:2,strokeLinecap:'round' as const,strokeLinejoin:'round' as const};
+ const dark={...line,stroke:'#45616a'};
+ const drawings:Record<string,React.ReactNode>={
+  plug:<><path d="M53 62c19 12 7 28-14 23" {...dark} strokeWidth="7"/><path d="m25 35 14-13 30 11 8 12-17 23-22-9z" fill={fill('side')}/><path d="m18 31 16-14 31 11 8 13-18 22-25-10z" fill={fill('body')}/><path d="m33 22 17 6-7 11-16-6z" fill="#d5e7e8"/><path d="m21 34-9 13 12 8 10-13" fill={fill('steel')}/><path d="m50 40 14 4M43 49l14 5" {...line}/></>,
+  card:<><path d="m17 26 53-11 13 11v48L30 86 17 76z" fill={fill('side')}/><path d="m12 21 55-11 13 11v49L25 82 12 71z" fill={fill('body')}/><path d="m12 35 68-14v12L12 47z" fill="#b2d0cb"/><path d="m23 59 20-4m-20 12 12-3" {...line}/><path d="M57 44q8 6 0 15m6-20q14 11 0 24" {...line}/></>,
+  invoice:<><path d="M29 12h36l13 13v59H29z" fill={fill('side')}/><path d="M21 7h36l14 15v58H21z" fill={fill('paper')}/><path d="M57 7v16h14" fill="#bdd0cc"/><path d="M31 34h29M31 43h29M31 52h18M31 65h29" {...dark}/><circle cx="58" cy="66" r="13" fill={fill('sage')}/><path d="m52 66 4 4 8-9" {...line}/></>,
+  clock:<><circle cx="52" cy="47" r="34" fill={fill('side')}/><circle cx="45" cy="41" r="33" fill={fill('steel')}/><circle cx="45" cy="41" r="27" fill={fill('paper')}/><path d="M45 22v20l13 9M45 17v4M69 41h-4M45 65v-4M21 41h4" {...dark} strokeWidth="3"/><circle cx="45" cy="41" r="4" fill="#00a2b9"/></>,
+  distribution:<><path d="m23 12 44-6 13 10v65l-45 8-12-10z" fill={fill('side')}/><path d="m17 8 45-6v74l-45 8z" fill={fill('paper')}/><path d="m25 21 29-4v18l-29 4zm0 28 29-4v18l-29 4z" fill={fill('body')}/><path d="M32 26v7m9-8v7m9-8v7M32 54v7m9-8v7m9-8v7" stroke="#b5d68f" strokeWidth="4"/></>,
+  meter:<><path d="m24 13 14-6 39 7v66l-14 7-39-8z" fill={fill('side')}/><path d="m18 9 44 5v67l-44-5z" fill={fill('paper')}/><path d="m26 20 29 3v23l-29-3z" fill={fill('body')}/><path d="m31 37 4-6 6 4 8-7" fill="none" stroke="#b2d89a" strokeWidth="3"/><path d="M28 66v-9m10 10V53m10 15V58" {...dark} strokeWidth="4"/><circle cx="53" cy="52" r="2" fill="#7fa75e"/></>,
+  battery:<><path d="m26 18 42-7 12 10v54l-42 9-12-10z" fill={fill('side')}/><path d="m20 13 42-7 11 10v53l-42 9-11-9z" fill={fill('body')}/><path d="m34 7 16-3 6 5-17 3z" fill={fill('steel')}/><path d="m31 32 30-6v10l-30 6zm0 17 30-6v10l-30 6z" fill={fill('sage')}/><path d="m31 66 30-6" {...line}/></>,
+  shield:<><path d="m53 13 29 10v22c0 20-16 36-29 44C38 81 24 65 24 45V23z" fill={fill('side')}/><path d="m45 6 29 10v23c0 20-16 36-29 44C30 75 16 59 16 39V16z" fill={fill('body')}/><path d="m45 14 21 8v17c0 14-11 27-21 34-11-7-21-20-21-34V22z" fill="none" stroke="#88b3b0"/><rect x="33" y="36" width="24" height="22" rx="4" fill={fill('steel')}/><path d="M38 36v-7a7 7 0 0 1 14 0v7" {...line} strokeWidth="4"/><path d="M45 44v7" {...dark} strokeWidth="3"/></>,
+  account:<><circle cx="48" cy="28" r="16" fill={fill('steel')}/><path d="M20 78v-9c0-32 58-32 58 0v9z" fill={fill('side')}/><circle cx="42" cy="23" r="16" fill={fill('paper')}/><path d="M14 72v-9c0-30 56-30 56 0v9z" fill={fill('body')}/><circle cx="70" cy="64" r="17" fill={fill('sage')}/><path d="m62 64 6 6 11-13" {...line} strokeWidth="3"/></>,
+  check:<><circle cx="52" cy="48" r="33" fill="#456744"/><circle cx="45" cy="41" r="33" fill={fill('sage')}/><circle cx="45" cy="41" r="27" fill="none" stroke="#e1edcc"/><path d="m29 41 11 12 23-27" {...line} strokeWidth="6"/></>,
+  stop:<><path d="m32 14 28 0 20 20v28L60 82H32L12 62V34z" fill="#804f40"/><path d="m27 8 28 0 20 20v28L55 76H27L7 56V28z" fill={fill('clay')}/><path d="m29 30 24 24m0-24L29 54" {...line} strokeWidth="6"/></>,
+  cloud:<><path d="M24 71c-25-1-24-32-3-36 3-25 34-33 48-12 26-2 35 34 14 44-5 3-13 4-20 4z" fill={fill('side')}/><path d="M19 63C-3 62-3 34 17 29 21 6 49-2 64 20c25-3 33 30 14 40-6 3-12 3-20 3z" fill={fill('steel')}/><path d="M21 53h38M31 43l-10 10 10 9M60 26l10 10-10 9M70 36H42" {...dark}/></>,
+  network:<><path d="M46 30v22H20v17m26-17h28v17" fill="none" stroke="#5d8a91" strokeWidth="4"/><path d="m34 10 28-4 9 8v22l-28 5-9-8zM6 62l22-4 9 8v17l-22 5-9-8zm55 0 22-4 9 8v17l-22 5-9-8z" fill={fill('side')}/><path d="m30 7 28-4 9 8v20l-28 5-9-8zM3 58l22-4 9 8v16l-22 5-9-8zm55 0 22-4 9 8v16l-22 5-9-8z" fill={fill('body')}/><path d="M40 23h17M12 69h12m43 0h12" stroke="#b9d690" strokeWidth="3"/></>,
+  solar:<><path d="m44 57-3 26m17-29 5 25M31 85l36-5" {...dark} strokeWidth="4"/><path d="m17 31 59-14 15 43-59 15z" fill={fill('side')}/><path d="m12 25 59-14 15 43-59 15z" fill={fill('body')}/><path d="m16 37 59-14M22 51l58-14M32 20l15 43M52 15l15 43" fill="none" stroke="#7aa6b2" strokeWidth="1.5"/><path d="m12 25 59-14 15 43-59 15z" fill="none" stroke="#d6e5e6" strokeWidth="2"/></>,
+  grid:<><path d="m40 11-19 72m30-74 25 69M39 11l14-2M28 35l34-5M18 56l55-7M32 34l33 23-43 25m39-51L29 59l47 19M17 33l54-9M9 55l70-10" fill="none" stroke="#233e4b" strokeWidth="5" strokeLinejoin="round"/><path d="m37 8-19 72m30-74 25 69M14 30l54-9M6 52l70-10" fill="none" stroke="#94aeb5" strokeWidth="2"/><path d="M16 32v10m52-19v11M7 54v10m69-20v11" stroke="#7fa064" strokeWidth="4"/></>,
+  building:<><path d="m21 20 40-9 24 14v56l-40 9-24-14z" fill={fill('side')}/><path d="m13 14 40-9 25 14-40 10z" fill={fill('steel')}/><path d="m13 14 25 15v55L13 69z" fill="#6c878b"/><path d="m38 29 40-10v55l-40 10z" fill={fill('paper')}/><path d="m46 36 23-6v9l-23 6zm0 18 23-6v9l-23 6z" fill={fill('body')}/><path d="m19 29 12 7v9l-12-7zm0 18 12 7v9l-12-7z" fill="#284957"/></>,
+  crate:<><path d="m9 32 48-18 30 16v41L39 89 9 73z" fill={fill('side')}/><path d="m9 27 48-18 30 16-48 18z" fill={fill('steel')}/><path d="m9 27 30 16v41L9 68z" fill={fill('body')}/><path d="m39 43 48-18v41L39 84z" fill={fill('paper')}/><path d="m46 47 0 29m9-32v29m9-32v29m9-32v29m8-32v29" stroke="#8da8a9" strokeWidth="2.5"/><path d="M24 39v35M16 48v13m15-5v12" stroke="#b8cdd0" strokeWidth="2"/><path d="m17 25 30 16m1-28 30 16" stroke="#dce9e9" strokeWidth="2"/><path d="m9 27 30 16 48-18M39 43v41" fill="none" stroke="#c5d9d8" strokeWidth="1.5"/></>,
+  car:<><ellipse cx="28" cy="68" rx="9" ry="13" fill="#203744"/><ellipse cx="73" cy="57" rx="9" ry="13" fill="#203744"/><path d="m9 47 11-23 36-8 22 17 11 7v20L31 79 9 64z" fill={fill('side')}/><path d="m8 42 13-24 34-7 23 18 11 8-59 19z" fill={fill('steel')}/><path d="m24 22 28-6 15 13-35 9z" fill={fill('body')}/><path d="m8 42 22 14v19L8 62z" fill="#a4b9ba"/><path d="m30 56 59-19v21L30 77z" fill={fill('paper')}/><ellipse cx="43" cy="68" rx="8" ry="11" fill="#203744"/><ellipse cx="43" cy="68" rx="4" ry="6" fill="#a5b8bf"/><ellipse cx="79" cy="56" rx="7" ry="10" fill="#203744"/><ellipse cx="79" cy="56" rx="3" ry="5" fill="#a5b8bf"/><path d="m13 49 10 6m15 4 10-3" stroke="#eaf5e9" strokeWidth="4"/></>,
+  charger:<><path d="m31 12 30-6 12 8v66l-30 7-12-9z" fill={fill('side')}/><path d="m24 8 31-6 13 9-31 6z" fill={fill('steel')}/><path d="m24 8 13 9v65l-13-9z" fill="#729093"/><path d="m37 17 31-6v65l-31 6z" fill={fill('paper')}/><path d="m43 26 19-4v19l-19 4z" fill={fill('body')}/><path d="m48 32 8-2" stroke="#a8d776" strokeWidth="3"/><path d="M68 41c21-3 18 40 5 41-13 1-10-24-2-26" {...dark} strokeWidth="4"/><path d="m45 60 14-3" {...dark}/></>,
+  tools:<><path d="M66 14c-22-8-35 9-29 24L12 63c-12 12 5 29 17 17l25-25c17 5 32-9 25-28L65 41 53 29z" fill={fill('side')}/><path d="M61 8C39 0 26 17 32 32L7 57c-12 12 5 29 17 17l25-25c17 5 32-9 25-28L60 35 48 23z" fill={fill('steel')}/><circle cx="17" cy="65" r="5" fill="#3a5761"/></>,
  };
- return <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{drawings[name] || drawings.network}</svg>;
+ return <svg className="doc-dimensional-icon" viewBox="0 0 96 100" fill="none" aria-hidden="true">
+  <defs>
+   <linearGradient id={`${id}-body`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#426576"/><stop offset=".55" stopColor="#183b50"/><stop offset="1" stopColor="#0c2340"/></linearGradient>
+   <linearGradient id={`${id}-side`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#617d86"/><stop offset="1" stopColor="#203746"/></linearGradient>
+   <linearGradient id={`${id}-steel`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#f3faf8"/><stop offset=".45" stopColor="#bcd1d2"/><stop offset="1" stopColor="#7c9a9f"/></linearGradient>
+   <linearGradient id={`${id}-paper`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#fffef8"/><stop offset="1" stopColor="#dce7df"/></linearGradient>
+   <linearGradient id={`${id}-sage`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#c7dda5"/><stop offset=".5" stopColor="#91b16c"/><stop offset="1" stopColor="#57794e"/></linearGradient>
+   <linearGradient id={`${id}-clay`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#d7a88f"/><stop offset="1" stopColor="#9b5243"/></linearGradient>
+   <filter id={`${id}-shadow`} x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <ellipse cx="49" cy="89" rx="29" ry="5" fill="#142e3c" opacity=".18" filter={fill('shadow')}/>
+  <g strokeLinejoin="round">{drawings[name] || drawings.network}</g>
+ </svg>;
 }

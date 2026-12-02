@@ -5,6 +5,8 @@ description: Practical guide for drivers going on tour with an electric vehicle.
 keywords: [electric touring, driver, range, OBC, charging strategy, fast charger, truck, van]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # Electric touring — what you need to know
@@ -124,13 +126,7 @@ Most electric vehicles can recover energy when braking (regenerative braking). T
 
 The ideal strategy for a touring driver:
 
-```
-Home base         → Leave with a full battery
-        ↓
-Theatre/venue     → Charging during get-in / show / get-out
-        ↓
-Home base         → Top up at home if needed
-```
+<ConceptDiagram kind="tour" locale="en" />
 
 If the range is not sufficient for the single journey:
 

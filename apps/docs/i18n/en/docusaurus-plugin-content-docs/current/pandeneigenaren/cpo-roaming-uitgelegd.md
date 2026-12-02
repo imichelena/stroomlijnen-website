@@ -5,6 +5,8 @@ description: The roles in the charging sector, the difference between OCPP and O
 keywords: [CPO, eMSP, roaming, OCPI, OCPP, hub, Gireve, Hubject, IDRO, AFIR]
 ---
 
+import ConceptDiagram from '@site/src/components/ConceptDiagram';
+
 import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # CPO, eMSP and roaming explained
@@ -49,15 +51,7 @@ OCPP is about "how do I control this charger". OCPI is about "how do I settle a 
 
 ## How roaming works
 
-```
-Driver with a card from eMSP A
-        ↓
-Charging point operated by CPO B
-        ↓  OCPI link
-Backend CPO B  →  Backend eMSP A
-        ↓
-Invoice from eMSP A to the driver
-```
+<ConceptDiagram kind="roaming" locale="en" />
 
 The CPO invoices the eMSP, the eMSP invoices the driver. Both sides add something on top: the hub or the direct connection costs money, and the eMSP has to exist too.
 
