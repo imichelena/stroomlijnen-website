@@ -1,0 +1,70 @@
+---
+import SecureNetworkScene from './SecureNetworkScene.astro';
+interface Props { lang: 'nl' | 'en'; }
+const {lang} = Astro.props;
+const en = lang === 'en';
+const copy = en ? {
+ title:'Connected, with clear boundaries.',
+ hint:'Choose a step to explore the network.', preview:'A short tour of your protected network', stop:'Pause animation', stopped:'Animation paused', done:'Choose a step to explore again.',
+ caption:'The VPN uses an internet connection. Your chargers and battery remain on the private site network, with no direct access from the public internet.',
+ steps:[
+  {id:'site',label:'Your site network',title:'Chargers and storage connect to the bastion.',text:'AC chargers, DC fast chargers and the ESS battery communicate locally with the bastion. It is the controlled gateway between your equipment and Stroomlijnen.'},
+  {id:'tunnel',label:'Private VPN tunnel',title:'One protected route to the platform.',text:'The bastion opens an encrypted VPN tunnel into the secure cloud overlay: a private network linking your site to Stroomlijnen for authorised communication.'},
+  {id:'blocked',label:'Public access blocked',title:'The public internet has no direct route in.',text:'Incoming public traffic cannot reach the chargers or the battery. The bastion separates the local network from the internet; communication with the platform follows the private tunnel.'},
+ ]
+} : {
+ title:'Verbonden, met duidelijke grenzen.',
+ hint:'Kies een stap en bekijk hoe het netwerk werkt.',preview:'Een korte rondleiding door uw beveiligde netwerk',stop:'Animatie pauzeren',stopped:'Animatie gepauzeerd',done:'Kies een stap om verder te kijken.',
+ caption:'De VPN-tunnel gebruikt een internetverbinding. Uw laders en batterij blijven op het besloten locatienetwerk en zijn niet rechtstreeks bereikbaar vanaf het openbare internet.',
+ steps:[
+  {id:'site',label:'Uw locatienetwerk',title:'Laders en opslag verbinden met het bastion.',text:'AC-laders, DC-snelladers en de ESS-batterij communiceren lokaal met het bastion. Het vormt de gecontroleerde toegangspoort tussen uw apparatuur en Stroomlijnen.'},
+  {id:'tunnel',label:'Private VPN-tunnel',title:'Eén beveiligde route naar het platform.',text:'Het bastion opent een versleutelde VPN-tunnel naar de beveiligde cloudoverlay: een besloten netwerk dat uw locatie met Stroomlijnen verbindt voor toegestane communicatie.'},
+  {id:'blocked',label:'Publieke toegang geblokkeerd',title:'Vanaf internet loopt er geen directe route naar binnen.',text:'Verkeer vanaf het openbare internet kan de laders en de batterij niet bereiken. Het bastion scheidt het locatienetwerk van internet; de communicatie met het platform loopt via de private tunnel.'},
+ ]
+};
+---
+<figure class="secure-overlay" data-network-overlay data-stage="site" data-preview={copy.preview} data-hint={copy.hint} data-stopped={copy.stopped} data-done={copy.done} aria-labelledby="secure-overlay-title">
+ <div class="overlay-heading">
+  <h3 id="secure-overlay-title">{copy.title}</h3>
+  <div class="preview-control" data-overlay-controls hidden><span data-overlay-cue>{copy.hint}</span><button type="button" data-overlay-pause aria-label={copy.stop}><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg><span>{copy.stop}</span></button></div>
+ </div>
+ <div class="overlay-canvas"><SecureNetworkScene {lang}/><SecureNetworkScene {lang} mobile/></div>
+ <div class="overlay-steps" data-overlay-controls hidden role="group" aria-label={en ? 'Explore the secure network' : 'Bekijk het beveiligde netwerk'}>
+  {copy.steps.map((step,i)=><button type="button" data-overlay-step={step.id} aria-pressed={i===0 ? 'true':'false'} aria-controls={`overlay-panel-${step.id}`}><span class="step-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><span>{step.label}</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16" aria-hidden="true"><path d="m5 3 5 5-5 5"/></svg></button>)}
+ </div>
+ <div class="overlay-explanation" aria-live="polite" aria-atomic="true">
+  {copy.steps.map((step,i)=><div id={`overlay-panel-${step.id}`} data-overlay-panel={step.id} hidden={i!==0}><strong>{step.title}</strong><p>{step.text}</p></div>)}
+ </div>
+ <figcaption>{copy.caption}</figcaption>
+</figure>
+<script>
+ import {initSecureNetwork} from '../scripts/secure-network.mjs';
+ document.querySelectorAll<HTMLElement>('[data-network-overlay]').forEach(initSecureNetwork);
+</script>
+<style>
+ .secure-overlay{grid-column:1/-1;min-width:0;background:#f8f8f2;border:1px solid #bdc9b5;border-radius:20px;padding:clamp(1rem,3vw,2.5rem);box-shadow:0 12px 30px -23px #152f3944;overflow:hidden}
+ .overlay-heading{display:flex;align-items:start;justify-content:space-between;gap:1.5rem}
+ .overlay-heading h3{max-width:24ch;color:#203e40}
+ .preview-control{min-height:4rem;display:flex;align-items:flex-end;flex-direction:column;gap:.45rem;max-width:26rem;text-align:right;font-size:.8rem;color:#596e61}
+ .preview-control button{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;background:transparent;border:0;border-bottom:1px solid #9aab92;padding:.35rem 0;color:#315247;font-size:.85rem}
+ .preview-control button:disabled{cursor:default;border-color:transparent}
+ .preview-control button:disabled svg{display:none}
+ .overlay-canvas{margin:1rem -1rem .25rem}
+ .overlay-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;border-top:1px solid #ced7c7;padding-top:1rem}
+ .overlay-steps button{position:relative;display:flex;align-items:center;gap:.65rem;background:transparent;border:1px solid #bdc9b5;border-radius:7px;padding:1rem .85rem;color:#476044;text-align:left;min-height:56px;font-size:.9rem;line-height:1.4;transition:background 240ms ease-in-out,color 240ms ease-in-out}
+ .overlay-steps button svg{flex-shrink:0;margin-left:auto}
+ .step-number{font-variant-numeric:tabular-nums;font-size:.75rem;opacity:.7}
+ .overlay-steps button[aria-pressed="true"]{background:#1d403b;color:#f8f8f2;border-color:#1d403b}
+ .overlay-steps button:hover{border-color:#58754a}
+ .overlay-steps button:focus-visible,.preview-control button:focus-visible{outline:3px solid #0084ac;outline-offset:3px}
+ .overlay-explanation{padding-block:1.4rem 1rem;min-height:8.7rem}
+ .overlay-explanation>div{display:grid;grid-template-columns:1fr 1.65fr;gap:2rem}
+ .overlay-explanation strong{font-size:1.12rem;font-weight:550;line-height:1.45;letter-spacing:-.025em;color:#1c3e3b}
+ .overlay-explanation p{font-size:1rem;line-height:1.65;color:#405651;max-width:67ch}
+ .secure-overlay figcaption{font-size:.82rem;line-height:1.6;color:#627360;padding-top:1rem;border-top:1px solid #d5dccf;max-width:none}
+ @media(max-width:1000px){.overlay-heading{display:block}.preview-control{min-height:44px;align-items:center;flex-direction:row;justify-content:space-between;text-align:left;max-width:none;margin-top:1rem}.overlay-steps button{font-size:.85rem;padding:.75rem}.overlay-explanation>div{grid-template-columns:1fr 1.5fr;gap:1.5rem}}
+ @media(min-width:701px) and (max-width:1100px){.overlay-canvas{max-width:520px;margin-inline:auto}}
+ @media(max-width:700px){.secure-overlay{border-radius:16px;padding:1rem}.overlay-heading h3{max-width:none}.preview-control{align-items:start;gap:.5rem;font-size:.75rem}.preview-control>span{max-width:22ch;padding-top:.45rem}.preview-control button{font-size:.8rem;flex-shrink:0}.overlay-canvas{margin:.5rem -.65rem}.overlay-steps{grid-template-columns:1fr;gap:.45rem;padding-top:.75rem}.overlay-steps button{padding:.75rem;font-size:.9rem;min-height:48px}.overlay-explanation{min-height:13rem;padding:1.1rem 0}.overlay-explanation>div{grid-template-columns:1fr;gap:.7rem}.overlay-explanation strong{font-size:1.07rem}.overlay-explanation p{font-size:.95rem;line-height:1.65}.secure-overlay figcaption{font-size:.8rem}}
+ @media(prefers-reduced-motion:reduce){.overlay-steps button{transition:none}}
+ @media print{.overlay-steps,.preview-control{display:none!important}.overlay-explanation [hidden]{display:block!important}.overlay-explanation>div{display:block;margin-bottom:1rem}.secure-overlay{break-inside:avoid;box-shadow:none}}
+</style>

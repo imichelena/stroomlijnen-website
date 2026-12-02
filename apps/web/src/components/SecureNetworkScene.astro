@@ -1,0 +1,174 @@
+---
+interface Props { lang: 'nl' | 'en'; mobile?: boolean; }
+const { lang, mobile = false } = Astro.props;
+const en = lang === 'en';
+const id = mobile ? 'overlay-mobile' : 'overlay-wide';
+const pos = mobile ? {
+  view: '0 0 480 1045', site: [16,16,448,630], cloud: [16,846,448,180],
+  ac: [40,82,170,235], dc: [270,82,170,235], ess: [40,365,170,235], bastion: [270,424,170,154],
+  platform: [240,921], tunnel: 'M355 588V663Q355 679 339 679H256Q240 679 240 695V846', tunnelLabel: [264,755],
+  acRoute: 'M125 317V331Q125 343 137 343H228Q240 343 240 355V489Q240 501 252 501H270',
+  dcRoute: 'M355 317V331Q355 343 343 343H252Q240 343 240 355V489Q240 501 252 501H270',
+  essRoute: 'M210 483H228Q240 483 240 495V501H270',
+  public: [97,746], blocked: 'M97 718V682Q97 670 105 670V656', stop: [105,656],
+  local: [240,345], siteLabel: [40,49], cloudLabel: [40,879],
+} : {
+  view: '0 0 1440 580', site: [24,24,870,420], cloud: [1124,24,292,420],
+  ac: [54,108,170,235], dc: [248,108,170,235], ess: [442,108,170,235], bastion: [660,176,190,154],
+  platform: [1270,243], tunnel: 'M850 253H1146', tunnelLabel: [997,210],
+  acRoute: 'M139 343V364Q139 378 153 378H621Q636 378 636 363V268Q636 253 651 253H660',
+  dcRoute: 'M333 343V364Q333 378 347 378H621Q636 378 636 363V268Q636 253 651 253H660',
+  essRoute: 'M527 343V364Q527 378 541 378H621Q636 378 636 363V268Q636 253 651 253H660',
+  public: [1003,499], blocked: 'M968 499H940Q924 499 924 483V427Q924 412 910 412H899', stop: [899,412],
+  local: [365,413], siteLabel: [54,63], cloudLabel: [1151,63],
+};
+const [sx,sy,sw,sh] = pos.site;
+const [cx,cy,cw,ch] = pos.cloud;
+const [ax,ay,aw,ah] = pos.ac;
+const [dx,dy,dw,dh] = pos.dc;
+const [ex,ey,ew,eh] = pos.ess;
+const [bx,by,bw,bh] = pos.bastion;
+const [px,py] = pos.platform;
+const logo = '/stroomlijnen-logo-transparent-OFFICIAL.png';
+---
+<svg class:list={['overlay-scene', mobile ? 'scene-mobile' : 'scene-wide']} viewBox={pos.view} xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby={`${id}-title ${id}-desc`}>
+  <title id={`${id}-title`}>{en ? 'AC chargers, DC chargers and the ESS battery connect to the bastion, then through a private VPN tunnel to the secure cloud overlay.' : 'AC-laders, DC-laders en de ESS-batterij verbinden met het bastion, dat via een private VPN-tunnel verbinding maakt met de beveiligde cloudomgeving.'}</title>
+  <desc id={`${id}-desc`}>{en ? 'The chargers and battery are inside an isolated site network. The bastion initiates an encrypted VPN tunnel to Stroomlijnen. A separate public-internet path ends at a blocked boundary; it never reaches the chargers. The private overlay uses an internet uplink.' : 'De laders en batterij staan in een geïsoleerd locatienetwerk. Het bastion opent een versleutelde VPN-tunnel naar Stroomlijnen. Verkeer vanaf het openbare internet stopt bij de netwerkgrens en bereikt de laders niet. De besloten overlay gebruikt wel een internetverbinding.'}</desc>
+  <defs>
+    <linearGradient id={`${id}-site`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9faf5"/><stop offset="1" stop-color="#e8ecdf"/></linearGradient>
+    <linearGradient id={`${id}-cloud`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d3d51"/><stop offset="1" stop-color="#0c2340"/></linearGradient>
+    <linearGradient id={`${id}-tunnel`} x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00b0e4" stop-opacity=".04"/><stop offset=".5" stop-color="#00b0e4" stop-opacity=".19"/><stop offset="1" stop-color="#00b0e4" stop-opacity=".04"/></linearGradient>
+    <linearGradient id={`${id}-steel`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2e5168"/><stop offset=".45" stop-color="#17374d"/><stop offset="1" stop-color="#0c2340"/></linearGradient>
+    <filter id={`${id}-shadow`} x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0c2340" flood-opacity=".12"/></filter>
+    <clipPath id={`${id}-dc-clip`}><rect x={dx+8} y={dy+8} width={dw-16} height="187" rx="9"/></clipPath>
+    <g id={`${id}-lock`} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-1" width="16" height="13" rx="3"/><path d="M-5-1v-5a5 5 0 0 1 10 0v5M0 4v3"/></g>
+    <g id={`${id}-shield`} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0-15 13-10v12c0 10-13 17-13 17S-13 12-13 2v-12z"/><path d="m-6 2 4 4 9-10"/></g>
+  </defs>
+
+  <rect x={sx} y={sy} width={sw} height={sh} rx="22" fill={`url(#${id}-site)`} stroke="#abbda7"/>
+  <rect x={sx+7} y={sy+7} width={sw-14} height={sh-14} rx="17" fill="none" stroke="#fff" stroke-opacity=".8"/>
+  <text class="zone-label" x={pos.siteLabel[0]} y={pos.siteLabel[1]}>{en ? 'PRIVATE SITE NETWORK' : 'BESLOTEN LOCATIENETWERK'}</text>
+  <g class="boundary-emphasis" fill="none" stroke="#56774a" stroke-width="2"><rect x={sx} y={sy} width={sw} height={sh} rx="22"/></g>
+
+  <rect x={cx} y={cy} width={cw} height={ch} rx="22" fill={`url(#${id}-cloud)`}/>
+  <rect x={cx+8} y={cy+8} width={cw-16} height={ch-16} rx="16" fill="none" stroke="#6b94a8" stroke-opacity=".35"/>
+  <text class="zone-label cloud-label" x={pos.cloudLabel[0]} y={pos.cloudLabel[1]}>{en ? 'SECURE CLOUD OVERLAY' : 'BEVEILIGDE CLOUDOVERLAY'}</text>
+
+  <g class="local-route" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    {[pos.acRoute,pos.dcRoute,pos.essRoute].map(d=><><path d={d} stroke="#b0c1ba" stroke-width="3"/><path class="route-packet local-packet" d={d} pathLength="1000" stroke="#267875" stroke-width="4" stroke-dasharray="65 935"/></>)}
+  </g>
+  <text class="route-label local-label" x={pos.local[0]} y={pos.local[1]} text-anchor="middle">{en ? 'Local communication' : 'Lokale communicatie'}</text>
+
+  <g class="vpn-route" fill="none" stroke-linecap="round">
+    <path d={pos.tunnel} stroke="#78b9ca" stroke-opacity=".25" stroke-width="38"/>
+    <path d={pos.tunnel} stroke={`url(#${id}-tunnel)`} stroke-width="34"/>
+    <path d={pos.tunnel} stroke="#4e8d9f" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <path class="route-packet vpn-packet" d={pos.tunnel} pathLength="1000" stroke="#00a2ce" stroke-width="4" stroke-dasharray="70 930"/>
+  </g>
+  <g class="tunnel-label" transform={`translate(${pos.tunnelLabel.join(' ')})`}>
+    <text class="route-label" text-anchor={mobile ? 'start' : 'middle'}>{mobile ? (en ? 'Encrypted' : 'Versleutelde') : (en ? 'Encrypted VPN tunnel' : 'Versleutelde VPN-tunnel')}</text>
+    {mobile && <text class="route-label" y="24">VPN-tunnel</text>}
+    <text class="secondary-label" y={mobile ? 48 : 23} text-anchor={mobile ? 'start' : 'middle'}>{en ? 'Opened by the bastion' : 'Opgezet door het bastion'}</text>
+  </g>
+  <g class="tunnel-lock" transform={mobile ? 'translate(240 708)' : 'translate(999 253)'}>
+    <circle r="20" fill="#eff8f9" stroke="#4b93a5"/><use href={`#${id}-lock`} transform="translate(0 -3)" color="#18546a"/>
+  </g>
+
+  <g class="charger-card ac-card">
+    <rect x={ax} y={ay} width={aw} height={ah} rx="13" fill="#f7f6f2" stroke="#d5ddd1" filter={`url(#${id}-shadow)`}/>
+    <image href="/images/hardware/ac-stroomlijnen.webp" x={ax+30} y={ay+9} width={aw-60} height="181" preserveAspectRatio="xMidYMid meet"/>
+    <path d={`M${ax+17} ${ay+198}h${aw-34}`} stroke="#d6dcd2"/>
+    <text class="device-label" x={ax+aw/2} y={ay+222} text-anchor="middle">{en ? 'AC charger' : 'AC-lader'}</text>
+  </g>
+  <g class="charger-card dc-card">
+    <rect x={dx} y={dy} width={dw} height={dh} rx="13" fill="#f7f6f2" stroke="#d5ddd1" filter={`url(#${id}-shadow)`}/>
+    <image href="/images/hardware/dc-120.webp" x={dx-50} y={dy+4} width={dw+100} height="191" preserveAspectRatio="xMidYMid meet" clip-path={`url(#${id}-dc-clip)`} style="mix-blend-mode:multiply"/>
+    <path d={`M${dx+17} ${dy+198}h${dw-34}`} stroke="#d6dcd2"/>
+    <text class="device-label" x={dx+dw/2} y={dy+222} text-anchor="middle">{en ? 'DC fast charger' : 'DC-snellader'}</text>
+  </g>
+
+  <g class="charger-card ess-card">
+    <rect x={ex} y={ey} width={ew} height={eh} rx="13" fill="#f7f6f2" stroke="#d5ddd1" filter={`url(#${id}-shadow)`}/>
+    <image href="/images/hardware/ess-261.webp" x={ex+5} y={ey+7} width={ew-10} height="187" preserveAspectRatio="xMidYMid meet" style="mix-blend-mode:multiply"/>
+    <path d={`M${ex+17} ${ey+198}h${ew-34}`} stroke="#d6dcd2"/>
+    <text class="device-label" x={ex+ew/2} y={ey+222} text-anchor="middle">{en ? 'ESS battery' : 'ESS-batterij'}</text>
+  </g>
+
+  <g class="bastion-node" transform={`translate(${bx} ${by})`}>
+    <rect x="-6" y="-8" width={bw+12} height={bh+16} rx="17" fill="#f7f8f3" stroke="#b8c5b0" filter={`url(#${id}-shadow)`}/>
+    <g transform={`translate(${mobile ? 10 : 20} 9)`}>
+      <rect x="17" y="-4" width="44" height="9" rx="1" fill="#202b32"/>
+      {[20,27,34,41,48,55].map(x=><rect x={x} y="-7" width="4" height="4" fill="#c5843f"/>)}
+      <path d="M122 4V-9h23" fill="none" stroke="#202b32" stroke-width="5" stroke-linecap="round"/>
+      <path d="m0 8 8-5h142v87l-8 7H0z" fill="#162c3a"/>
+      <rect x="0" y="8" width="142" height="89" rx="4" fill={`url(#${id}-steel)`} stroke="#436478"/>
+      <path d="M0 29h142M0 77h142" stroke="#58778b" stroke-opacity=".6"/>
+      <image href={logo} x="14" y="43" width="113" height="19" preserveAspectRatio="xMidYMid meet"/>
+      {[18,28,38,76,86,96].map(x=><rect x={x} y="18" width="4" height="3" fill="#a4cb6b"/>)}
+      {[18,28,38].map(x=><rect x={x} y="84" width="4" height="3" fill="#a4cb6b"/>)}
+      <path d="M90 84h11v7H90zm16 0h11v7h-11z" fill="#0a1628" stroke="#8ba7b6" stroke-width=".7"/>
+      <circle cx="7" cy="13" r="1.5" fill="#9daeb7"/><circle cx="135" cy="91" r="1.5" fill="#9daeb7"/>
+    </g>
+    <circle cx={bw-23} cy="102" r="22" fill="#dbe8cd" stroke="#8ea980"/>
+    <use href={`#${id}-shield`} transform={`translate(${bw-23} 100) scale(.8)`} color="#30573d"/>
+    <text class="device-label" x={bw/2} y="135" text-anchor="middle">Bastion · EMS</text>
+    <text class="secondary-label" x={bw/2} y="155" text-anchor="middle">{mobile ? (en ? 'Security gateway' : 'Beveiligde toegang') : (en ? 'Your site’s security gateway' : 'De beveiligde toegangspoort')}</text>
+  </g>
+
+  <g class="cloud-platform" transform={`translate(${px} ${py})`}>
+    <g transform={mobile ? 'translate(-110 11)' : 'translate(0 -53)'}>
+      <path d="M-52 15c-20 0-27-32-7-43 7-24 39-30 55-10 27-9 49 12 47 33 26 5 25 36 2 38h-97" fill="#21475b" stroke="#7197aa" stroke-width="1.5"/>
+      <path d="M-52 15c-20 0-27-32-7-43" fill="none" stroke="#9bc0cf" stroke-width="2"/>
+      <circle cx="0" cy="-4" r="25" fill="#132f46" stroke="#4d8c9f"/>
+      <use href={`#${id}-lock`} transform="translate(0 -7) scale(1.05)" color="#b4e4ee"/>
+    </g>
+    <g transform={mobile ? 'translate(27 0)' : 'translate(0 26)'}>
+      <text class="device-label cloud-label" x="0" y="0" text-anchor="middle">Stroomlijnen</text>
+      <text class="secondary-label cloud-muted" x="0" y="24" text-anchor="middle">{en ? 'Private platform connection' : 'Besloten platformverbinding'}</text>
+      <g transform="translate(0 51)" stroke="#6c9aad" fill="#17384d">
+        <rect x="-54" y="-9" width="27" height="18" rx="4"/><rect x="-14" y="-9" width="27" height="18" rx="4"/><rect x="26" y="-9" width="27" height="18" rx="4"/>
+        <path d="M-27 0h13M13 0h13"/><circle class="cloud-status" cx="-40" cy="0" r="2.5" fill="#84bd00" stroke="none"/><circle cx="0" cy="0" r="2.5" fill="#00b0e4" stroke="none"/><circle cx="40" cy="0" r="2.5" fill="#00b0e4" stroke="none"/>
+      </g>
+    </g>
+  </g>
+
+  <g class="public-route" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d={pos.blocked} stroke="#b6907d" stroke-width="2" stroke-dasharray="4 6"/>
+    <path class="route-packet blocked-packet" d={pos.blocked} pathLength="1000" stroke="#a54c3a" stroke-width="4" stroke-dasharray="75 925"/>
+  </g>
+  <g class="blocked-stop" transform={`translate(${pos.stop.join(' ')})`}>
+    <circle r="14" fill="#f5f4ef" stroke="#a85c49" stroke-width="1.5"/>
+    <path d="m-4-4 8 8m0-8-8 8" fill="none" stroke="#a54c3a" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform={`translate(${pos.public.join(' ')})`}>
+    <circle r="30" fill="#efeee8" stroke="#b9c1b6"/>
+    <g fill="none" stroke="#607168" stroke-width="1.5"><circle r="16"/><ellipse rx="7" ry="16"/><path d="M-16 0h32M-13-9h26M-13 9h26"/></g>
+    <text class="device-label" x={mobile ? 0 : 48} y={mobile ? 54 : -4} text-anchor={mobile ? 'middle' : 'start'}>{en ? 'Public internet' : 'Openbaar internet'}</text>
+    <text class="blocked-label" x={mobile ? 0 : 48} y={mobile ? 77 : 21} text-anchor={mobile ? 'middle' : 'start'}>{en ? 'No direct access' : 'Geen directe toegang'}</text>
+  </g>
+</svg>
+<style>
+  .overlay-scene {display:block;width:100%;height:auto;overflow:visible;font-family:Inter,Arial,sans-serif}
+  .scene-mobile{display:none}
+  text {fill:#213f42}
+  .zone-label{font-size:13px;font-weight:600;letter-spacing:1px}
+  .device-label{font-size:17px;font-weight:550;letter-spacing:-.3px}
+  .secondary-label{font-size:13px;fill:#536a65}
+  .route-label{font-size:15px;fill:#365b62}
+  .blocked-label{font-size:14px;fill:#8a493b}
+  .cloud-label{fill:#f4f6ed}
+  .cloud-muted{fill:#c5d6dc;font-size:13px}
+  .route-packet {opacity:0}
+  .boundary-emphasis{opacity:0}
+  :global([data-stage="site"]) .local-packet,
+  :global([data-stage="tunnel"]) .vpn-packet,
+  :global([data-stage="blocked"]) .blocked-packet {opacity:1}
+  :global([data-stage="blocked"]) .boundary-emphasis{opacity:1}
+  :global([data-network-overlay]) .route-packet{animation:network-flow 2.8s linear infinite;animation-play-state:paused}
+  :global([data-network-overlay][data-discovery="running"][data-visible="true"][data-page-visible="true"]) .route-packet{animation-play-state:running}
+  .charger-card,.bastion-node,.vpn-route,.cloud-platform,.blocked-stop {transition:opacity 240ms ease-in-out}
+  @keyframes network-flow {from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+  @media(max-width:1100px){.scene-wide{display:none}.scene-mobile{display:block}.zone-label{font-size:16px;letter-spacing:.7px}.device-label{font-size:20px}.secondary-label{font-size:16px}.route-label{font-size:20px}.blocked-label{font-size:16px}.local-label{display:none}.cloud-muted{font-size:15px}}
+  @media(prefers-reduced-motion:reduce){.route-packet{animation:none!important}.charger-card,.bastion-node,.vpn-route,.cloud-platform,.blocked-stop{transition:none}}
+  @media print{.route-packet{animation:none!important;opacity:0}.scene-mobile{display:none}.scene-wide{display:block}}
+</style>
