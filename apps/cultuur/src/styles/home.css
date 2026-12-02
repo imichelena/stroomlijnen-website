@@ -28,7 +28,7 @@ main .claim-banner { padding-block: clamp(1.65rem, 3.1vw, 3.4rem); border-block:
 .story-grid { display: grid; grid-template-columns: 1.04fr 1fr; align-items: center; gap: var(--gap); }
 .story-caption, .hero-figure figcaption { padding-block: .65rem; border-bottom: 1px solid var(--rule); color: var(--muted); font-size: .8rem; line-height: 1.5; }
 .story-text p { max-width: 62ch; color: var(--muted); }
-.story-text .story-kicker { display: block; margin-bottom: .85rem; color: var(--muted); font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.story-text .story-title { margin-bottom: 1.1rem; }
 .story-summary {
   display: grid;
   grid-template-columns: 1.04fr 1fr;
