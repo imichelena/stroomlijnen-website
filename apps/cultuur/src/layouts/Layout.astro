@@ -45,7 +45,7 @@ const closeLabel = en ? 'Close menu' : 'Menu sluiten';
     <a class="skip-link" href="#content">{en ? 'Skip to content' : 'Naar de inhoud'}</a>
     <header class="site-header">
       <div class="container nav-inner">
-        <a href={gatewayOrigin + (en ? '/en/' : '/')} class="nav-logo" aria-label={en ? 'Stroomlijnen homepage' : 'Stroomlijnen startpagina'}>
+        <a href={gatewayOrigin + (en ? '/en/' : '/')} class="nav-logo sl-header-brand" aria-label={en ? 'Stroomlijnen homepage' : 'Stroomlijnen startpagina'}>
           <img src="/stroomlijnen-logo-transparent-OFFICIAL.png" alt="Stroomlijnen" width="216" height="36" /><span>Cultuur</span>
         </a>
         <nav class="primary-nav" aria-label={en ? 'Main navigation' : 'Hoofdnavigatie'}>
@@ -58,7 +58,7 @@ const closeLabel = en ? 'Close menu' : 'Menu sluiten';
             <li><a href={sharedFormPage(lang)}><span class="nav-cta">Contact</span></a></li>
           </ul>
         </nav>
-        <nav class="language-links" aria-label={en ? 'Language' : 'Taal'}>
+        <nav class="language-links sl-languages" aria-label={en ? 'Language' : 'Taal'}>
           <a href={page.nl} hreflang="nl" lang="nl" aria-label="Nederlands" aria-current={!en ? 'page' : undefined}>NL</a>
           <span aria-hidden="true">/</span>
           <a href={page.en} hreflang="en" lang="en" aria-label="English" aria-current={en ? 'page' : undefined}>EN</a>

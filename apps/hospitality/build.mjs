@@ -3,6 +3,7 @@ import {readFile, mkdir, writeFile, cp, rm} from 'node:fs/promises';
 import {resolve, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {copy} from './src/copy.mjs';
+import {aboutContent} from '../shared/about.mjs';
 import {emsSection} from './src/ems.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
@@ -12,7 +13,7 @@ const output = resolve(root, preview ? 'dist' : 'dist-production');
 const canonical = 'https://hospitality.stroomlijnen.nl';
 const gateway = preview ? 'https://stroomlijnen-in-beweging.frizzyjasmine.chatgpt.site' : 'https://stroomlijnen.nl';
 const docs = preview ? 'https://stroomlijnen-kennis-in-beeld.frizzyjasmine.chatgpt.site' : 'https://docs.stroomlijnen.nl';
-const routes = {nl:{home:'/', safety:'/batterijveiligheid/'}, en:{home:'/en/', safety:'/en/battery-safety/'}};
+const routes = {nl:{home:'/', safety:'/batterijveiligheid/', about:'/over-ons/'}, en:{home:'/en/', safety:'/en/battery-safety/', about:'/en/about/'}};
 const arrow = '<span aria-hidden="true">↗</span>';
 const heading = words => words[0]+' <em>'+words[1]+'</em>';
 const contact = lang => 'https://lemnion.nl' + (lang === 'en' ? '/en/' : '/');
@@ -20,9 +21,9 @@ const contact = lang => 'https://lemnion.nl' + (lang === 'en' ? '/en/' : '/');
 function header(lang, page) {
   const t=copy[lang], here=routes[lang], other=lang==='nl'?'en':'nl';
   return `<a class="skip" href="#main">${t.skip}</a><header class="mast"><div class="frame mast-inner">
-    <a href="${gateway + here.home}" class="brand" aria-label="Stroomlijnen home"><img src="/assets/wordmark.png" alt="Stroomlijnen" width="480" height="73"><span>Hospitality</span></a>
+    <a href="${gateway + here.home}" class="brand sl-header-brand" aria-label="Stroomlijnen home"><img src="/assets/wordmark.png" alt="Stroomlijnen" width="1094" height="182"><span>Hospitality</span></a>
     <nav class="topnav" aria-label="${t.nav}"><a href="${here.home}#laden">${t.charge}</a><a href="${here.home}#ems">${t.ems}</a><a href="${here.safety}" ${page==='safety'?'aria-current="page"':''}>${t.safety}</a></nav>
-    <div class="mast-right"><nav class="langs" aria-label="${t.language}">${['nl','en'].map(l=>`<a lang="${l}" hreflang="${l}" aria-label="${l==='nl'?'Nederlands':'English'}" href="${routes[l][page]}" ${l===lang?'aria-current="page"':''} ${l===other?'data-language-switch':''}>${l.toUpperCase()}</a>`).join('<i aria-hidden="true">/</i>')}</nav><a class="top-contact" href="${contact(lang)}">${t.contact} ${arrow}</a></div>
+    <div class="mast-right"><a class="top-contact" href="${contact(lang)}">${t.contact} ${arrow}</a><nav class="langs sl-languages" aria-label="${t.language}">${['nl','en'].map(l=>`<a lang="${l}" hreflang="${l}" aria-label="${l==='nl'?'Nederlands':'English'}" href="${routes[l][page]}" ${l===lang?'aria-current="page"':''} ${l===other?'data-language-switch':''}>${l.toUpperCase()}</a>`).join('<i aria-hidden="true">/</i>')}</nav></div>
     </div></header>
     <aside class="partner-notice" aria-label="${t.partnerLabel}">
       <div class="frame partner-inner">
@@ -35,14 +36,14 @@ function header(lang, page) {
 function footer(lang) {
   const t=copy[lang], base=lang==='en'?'/en/':'/';
   return `<footer id="contact"><div class="frame"><div class="contact-flex"><div><h2>${t.ctaTitle}</h2><p>${t.ctaText}</p></div><a class="btn light" href="${contact(lang)}">${t.partnerCta} ${arrow}</a></div>
-  <div class="foot-end"><div><strong>Stroomlijnen</strong> Hospitality</div><nav><a href="${gateway+base}">${t.gateway}</a><a target="_blank" rel="noopener noreferrer" href="${docs+base}">${t.docs}</a><a href="https://cultuur.stroomlijnen.nl${lang==='en'?'/en/about/':'/over-ons/'}">${lang==='en'?'About us':'Over ons'}</a></nav><a href="${contact(lang)}">${t.partner}</a></div></div></footer>`;
+  <div class="foot-end"><div><strong>Stroomlijnen</strong> Hospitality</div><nav><a href="${gateway+base}">${t.gateway}</a><a target="_blank" rel="noopener noreferrer" href="${docs+base}">${t.docs}</a><a href="${routes[lang].about}">${lang==='en'?'About us':'Over ons'}</a></nav><a href="${contact(lang)}">${t.partner}</a></div></div></footer>`;
 }
 
 function home(lang) {
   const t=copy[lang], s=safetyCopy[lang], info=lang==='en'?'/en':'';
   return `<section class="hero frame"><div class="hero-text">
     <h1>${heading(t.title)}</h1><p class="deck">${t.lead}</p><div class="actions"><a class="btn mainbtn" href="#business">${t.tour} <span aria-hidden="true">↓</span></a><a class="inline" href="${contact(lang)}">${t.consult} ${arrow}</a></div>
-  </div><figure class="hotel-view"><img src="/assets/hotel-960.webp" srcset="/assets/hotel-640.webp 640w, /assets/hotel-960.webp 960w, /assets/hotel-1536.webp 1536w" sizes="(min-width: 840px) 54vw, 100vw" width="1536" height="1024" alt="${t.illustrated}" fetchpriority="high"></figure></section>
+  </div><figure class="hotel-view"><img src="/assets/hotel-960.webp?v=grass-side-20261202" srcset="/assets/hotel-640.webp?v=grass-side-20261202 640w, /assets/hotel-960.webp?v=grass-side-20261202 960w, /assets/hotel-1536.webp?v=grass-side-20261202 1536w" sizes="(min-width: 840px) 54vw, 100vw" width="1536" height="1024" alt="${t.illustrated}" fetchpriority="high"></figure></section>
   <div class="chapter-nav"><nav class="frame" aria-label="${lang==='en'?'Explore the hotel site':'Onderwerpen voor hotels'}"><a href="#business">${t.businessNav} <span>↓</span></a><a href="#laden">${t.charge} <span>↓</span></a><a href="#ems">${t.ems} <span>↓</span></a><a href="#opslag">${t.storage} <span>↓</span></a><a href="#roadmap">Roadmap 2027–2028 <span>↓</span></a></nav></div>
   <section id="business" class="section hotel-business" aria-labelledby="business-heading">
     <div class="frame two-columns">
@@ -79,19 +80,20 @@ function safety(lang) {
 }
 
 function render(lang,page) {
-  const t=copy[lang], title=(page==='home'?t.mainTitle:t.safetyTitle)+' | Stroomlijnen Hospitality';
-  const desc=page==='home'?t.description:t.safetyIntro;
+  const t=copy[lang], title=(page==='about'?(lang==='en'?'About us':'Over ons'):page==='home'?t.mainTitle:t.safetyTitle)+' | Stroomlijnen Hospitality';
+  const desc=page==='about'?(lang==='en'?'Meet the team behind Stroomlijnen.':'Maak kennis met het team van Stroomlijnen.'):page==='home'?t.description:t.safetyIntro;
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${canonical+routes[lang][page]}">
   ${['nl','en','x-default'].map(l=>`<link rel="alternate" hreflang="${l}" href="${canonical+routes[l==='en'?'en':'nl'][page]}">`).join('')}
-  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${canonical}/assets/${page==='home'?'hotel-1536':'ess-detail'}.webp"><meta property="og:url" content="${canonical+routes[lang][page]}"><meta name="theme-color" content="#f5f4ef"><link rel="icon" href="/assets/favicon-hospitality.svg"><link rel="stylesheet" href="/assets/site.css">${page==='home'?'<link rel="stylesheet" href="/assets/ems.css"><script src="/assets/ems.js" defer></script>':''}<script src="/assets/nav.js" defer></script><link rel="stylesheet" href="/assets/visual.css"><script src="/assets/visual.js" defer></script></head>
-  <body>${header(lang,page)}<main id="main">${page==='home'?home(lang):safety(lang)}</main>${footer(lang)}</body></html>`;
+  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${canonical}/assets/${page==='home'?'hotel-1536':'ess-detail'}.webp"><meta property="og:url" content="${canonical+routes[lang][page]}"><meta name="theme-color" content="#f5f4ef"><link rel="icon" href="/assets/favicon-hospitality.svg"><link rel="stylesheet" href="/assets/site.css">${page==='home'?'<link rel="stylesheet" href="/assets/ems.css"><script src="/assets/ems.js" defer></script>':''}<script src="/assets/nav.js" defer></script><link rel="stylesheet" href="/assets/visual.css">${page==='about'?'<link rel="stylesheet" href="/assets/about.css">':''}<script src="/assets/visual.js" defer></script></head>
+  <body>${header(lang,page)}<main id="main">${page==='about'?'<div class="sl-about">'+aboutContent(lang,{assetOrigin:'https://cultuur.stroomlijnen.nl',contactHref:contact(lang)})+'</div>':page==='home'?home(lang):safety(lang)}</main>${footer(lang)}</body></html>`;
 }
 await rm(output,{recursive:true,force:true});
 await mkdir(output,{recursive:true});
 await cp(join(root,'assets'), join(output,'assets'), {recursive:true});
 await cp(join(root,'../shared/visual.css'), join(output,'assets/visual.css'));
 await cp(join(root,'../shared/visual.js'), join(output,'assets/visual.js'));
-for(const lang of ['nl','en']) for(const page of ['home','safety']){
+await cp(join(root,'../shared/about.css'), join(output,'assets/about.css'));
+for(const lang of ['nl','en']) for(const page of ['home','safety','about']){
   const dir=join(output,routes[lang][page]);
   await mkdir(dir,{recursive:true});
   await writeFile(join(dir,'index.html'),render(lang,page));

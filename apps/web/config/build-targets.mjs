@@ -47,11 +47,11 @@ export function buildTargetFiles(audience) {
           const old = legacyPaths[lang];
           const commercial = audience === 'preview' ? '' : commercialOrigin;
           const home = audience === 'preview' ? previewCommercialHomes[lang] : paths.home;
-          const about = cultureOrigin + (en ? '/en/about/' : '/over-ons/');
+          const about = audience === 'gateway' ? cultureOrigin + (en ? '/en/about/' : '/over-ons/') : commercial + paths.about;
           for (const [from, to] of [
             [paths.technology, commercial + paths.hardware],
             [paths.applications, commercial + home + (en ? '#industries' : '#sectoren')],
-            [paths.about, about], [old.story, about],
+            ...(audience === 'gateway' ? [[paths.about, about]] : []), [old.story, about],
             [old.theatres, cultureOrigin + (en ? '/en/venues/' : '/podia/')],
             [old.touring, cultureOrigin + (en ? '/en/companies/' : '/gezelschappen/')]
           ]) {
@@ -84,7 +84,7 @@ export function buildTargetFiles(audience) {
           urls.push(...bilingualUrls(origin, '/', '/en/'));
           urls.push(...bilingualUrls(origin, commercialPaths.nl.contact, commercialPaths.en.contact));
         } else {
-          for (const page of ['home', 'hardware', 'security']) {
+          for (const page of ['home', 'hardware', 'security', 'about']) {
             urls.push(...bilingualUrls(origin, commercialPaths.nl[page], commercialPaths.en[page]));
           }
         }

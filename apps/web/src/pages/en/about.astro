@@ -1,0 +1,8 @@
+---
+import StoryLayout from '../../layouts/StoryLayout.astro';
+import { aboutContent } from '../../../../shared/about.mjs';
+import '../../../../shared/about.css';
+---
+<StoryLayout lang="en" page="about" description="Meet the team behind Stroomlijnen: our origins, experience and approach." title="About us">
+  <div class="sl-about"><Fragment set:html={aboutContent('en', { assetOrigin: 'https://cultuur.stroomlijnen.nl' })} /></div>
+</StoryLayout>

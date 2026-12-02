@@ -187,7 +187,7 @@ export const storyRoutes = {
   "nl": {
     "home": commercialHome('nl'),
     "contact": contactEntry('nl'),
-    "about": "https://cultuur.stroomlijnen.nl/over-ons/",
+    "about": "/over-stroomlijnen/",
     "hardware": "/hardware/",
     "security": "/veiligheid/",
     "knowledge": docsEntry('nl'),
@@ -196,7 +196,7 @@ export const storyRoutes = {
   "en": {
     "home": commercialHome('en'),
     "contact": contactEntry('en'),
-    "about": "https://cultuur.stroomlijnen.nl/en/about/",
+    "about": "/en/about/",
     "hardware": "/en/hardware/",
     "security": "/en/security/",
     "knowledge": docsEntry('en'),

@@ -16,7 +16,7 @@ const parts = en ? [
 ---
 <figure class="rendered-campus" data-rendered-campus>
   <div class="campus-image">
-    <img src="/images/scenes/campus-1536.webp" srcset="/images/scenes/campus-640.webp 640w, /images/scenes/campus-960.webp 960w, /images/scenes/campus-1536.webp 1536w" sizes="(max-width:800px) 100vw, 60vw" width="1536" height="1024" fetchpriority="high" alt={en ? 'Architectural illustration of a business site: rooftop solar, two ESS 261 battery cabinets, a truck connected to a large DC fast charger, and a car and van connected to compact AC chargers.' : 'Architectonische illustratie van een bedrijfslocatie: zonnepanelen, twee ESS 261-batterijkasten, een truck aan een grote DC-snellader en een auto en bestelbus aan compacte AC-laders.'}/>
+    <img src="/images/scenes/campus-1536.webp?v=grass-side-20261202" srcset="/images/scenes/campus-640.webp?v=grass-side-20261202 640w, /images/scenes/campus-960.webp?v=grass-side-20261202 960w, /images/scenes/campus-1536.webp?v=grass-side-20261202 1536w" sizes="(max-width:800px) 100vw, 60vw" width="1536" height="1024" fetchpriority="high" alt={en ? 'Architectural illustration of a business site: rooftop solar, two ESS 261 battery cabinets, a truck connected to a large DC fast charger, and a car and van connected to compact AC chargers.' : 'Architectonische illustratie van een bedrijfslocatie: zonnepanelen, twee ESS 261-batterijkasten, een truck aan een grote DC-snellader en een auto en bestelbus aan compacte AC-laders.'}/>
     {parts.map((part, i) => <span class:list={['campus-point', { 'is-active': i === 0 }]} style={`left:${part.x}%;top:${part.y}%`} data-campus-point={i} aria-hidden="true">0{i + 1}</span>)}
   </div>
   <figcaption class="campus-explorer">

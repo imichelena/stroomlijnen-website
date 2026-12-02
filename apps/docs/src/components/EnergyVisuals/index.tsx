@@ -175,8 +175,8 @@ export function DayFlow({locale}: EnergyVisualProps = {}) {
         <div className={styles.campusFrame}>
           {daySnapshots.map((item, index) => (
             <img key={item.image} className={styles.campusImage} data-active={period === index}
-              src={`${scenes}campus-${item.image}-960.webp`}
-              srcSet={`${scenes}campus-${item.image}-640.webp 640w, ${scenes}campus-${item.image}-960.webp 960w, ${scenes}campus-${item.image}-1536.webp 1536w`}
+              src={`${scenes}campus-${item.image}-960.webp?v=grass-side-20261202`}
+              srcSet={`${scenes}campus-${item.image}-640.webp?v=grass-side-20261202 640w, ${scenes}campus-${item.image}-960.webp?v=grass-side-20261202 960w, ${scenes}campus-${item.image}-1536.webp?v=grass-side-20261202 1536w`}
               sizes="(max-width: 700px) 100vw, 800px" alt={period === index ? `${c.imageAlt} ${item.time}.` : ''}
               aria-hidden={period !== index} loading="lazy" decoding="async" width={1536} height={1024} />
           ))}

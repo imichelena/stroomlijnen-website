@@ -231,6 +231,21 @@ for (const host of hosts) {
   }
 }
 
+// Company pages keep their sector shell; an old cross-sector redirect must not return.
+for (const [host, paths, shell] of [
+  ['commercieel.stroomlijnen.nl', ['/over-stroomlijnen/', '/en/about/'], 'story-nav'],
+  ['hospitality.stroomlijnen.nl', ['/over-ons/', '/en/about/'], 'topnav'],
+]) {
+  for (const path of paths) {
+    const url = new URL(pageKey(host, path));
+    const page = resolvePage(url);
+    if (!page || page.redirect) { report(url, 'About page must stay on its sector'); continue; }
+    if (!page.tags.some(t => t.name === 'nav' && (t.attrs.id === shell || (t.attrs.class ?? '').split(/\s+/).includes(shell)))) {
+      report(url, 'About page lost its sector navigation');
+    }
+  }
+}
+
 if (errors.size) {
   for (const message of errors) console.error(message);
   console.error('Release verification failed with ' + errors.size + ' issue(s).');

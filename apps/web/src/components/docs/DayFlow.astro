@@ -22,8 +22,8 @@ const initial = periods[1];
   <figure class="rendered-day-scene">
    <div class="rendered-day-images">
     {periods.map(period => <picture data-day-picture={period.key} aria-hidden={period.key !== 'midday' ? 'true' : 'false'}>
-     <source srcset={`/images/scenes/campus-${period.key}-960.webp 960w, /images/scenes/campus-${period.key}-1536.webp 1536w`} sizes="(max-width:800px) calc(100vw - 44px), (max-width:1100px) calc(100vw - 274px), 850px"/>
-     <img src={`/images/scenes/campus-${period.key}-960.webp`} width="1536" height="1024" alt={period.alt} loading="lazy" decoding="async"/>
+     <source srcset={`/images/scenes/campus-${period.key}-960.webp?v=grass-side-20261202 960w, /images/scenes/campus-${period.key}-1536.webp?v=grass-side-20261202 1536w`} sizes="(max-width:800px) calc(100vw - 44px), (max-width:1100px) calc(100vw - 274px), 850px"/>
+     <img src={`/images/scenes/campus-${period.key}-960.webp?v=grass-side-20261202`} width="1536" height="1024" alt={period.alt} loading="lazy" decoding="async"/>
     </picture>)}
    </div>
    <figcaption>{en ? 'Illustrative site · the same equipment, at different times of day' : 'Illustratieve locatie · dezelfde installatie, op verschillende momenten'}</figcaption>

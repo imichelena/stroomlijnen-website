@@ -5,7 +5,7 @@ import '../styles/story.css';
 import { storyRoutes, type StoryLanguage } from '../data/home-story';
 import { commercialPaths } from '../../config/public-sites.mjs';
 import { commercialCanonical, gatewayHome, siteAudience } from '../data/site-target';
-interface Props { lang?: StoryLanguage; page?: 'home' | 'hardware' | 'security'; title?: string; description?: string; }
+interface Props { lang?: StoryLanguage; page?: 'home' | 'hardware' | 'security' | 'about'; title?: string; description?: string; }
 const { lang = 'nl', page = 'home' } = Astro.props;
 const en = lang === 'en';
 const title = Astro.props.title ?? (en ? 'Room to move forward' : 'Ruimte om vooruit te gaan');
@@ -44,16 +44,18 @@ const canonical = commercialCanonical(commercialPaths[lang][page]);
   <a class="skip-link" href="#main">{en ? 'Skip to content' : 'Naar de inhoud'}</a>
   <div class="reading-progress" aria-hidden="true"></div>
   <header class="site-header">
-   <a class="wordmark" href={gatewayHome(lang)} aria-label={en ? 'Stroomlijnen home' : 'Stroomlijnen startpagina'}><img src="/stroomlijnen-logo-docs.png" alt="Stroomlijnen" width="219" height="37"/></a>
+   <a class="wordmark sl-header-brand" href={gatewayHome(lang)} aria-label={en ? 'Stroomlijnen home' : 'Stroomlijnen startpagina'}><img src="/stroomlijnen-logo-docs.png" alt="Stroomlijnen" width="219" height="37"/></a>
    <nav id="story-nav" aria-label={en ? 'Main navigation' : 'Hoofdnavigatie'}>
     <a href={routes.home} aria-current={page === 'home' ? 'page' : undefined}>{en ? 'Overview' : 'Overzicht'}</a>
     <a href={routes.hardware} aria-current={page === 'hardware' ? 'page' : undefined}>Hardware</a>
     <a href={routes.security} aria-current={page === 'security' ? 'page' : undefined}>Cybersecurity</a>
-    <a href={routes.about}>{en ? 'About us' : 'Over ons'}</a>
+    <a href={routes.about} aria-current={page === 'about' ? 'page' : undefined}>{en ? 'About us' : 'Over ons'}</a>
     <a href={routes.knowledge} target="_blank" rel="noopener noreferrer">{en ? 'Knowledge base' : 'Kennisbank'} <span aria-hidden="true">↗</span></a>
     <a class="nav-cta" href={routes.contact}>{en ? 'Let’s talk' : 'Laten we praten'} <span aria-hidden="true">↗</span></a>
    </nav>
-   <a class="language-switch" data-language-switch href={otherRoute} lang={otherLanguage} hreflang={otherLanguage} aria-label={en ? 'Naar de Nederlandse website' : 'Switch to English'}>{en ? 'NL' : 'EN'} <span aria-hidden="true">↗</span></a>
+   <nav class="sl-languages" aria-label={en ? 'Language' : 'Taal'}>
+    <a data-language-switch={en || undefined} href={commercialPaths.nl[page]} lang="nl" hreflang="nl" aria-label="Nederlands" aria-current={!en ? 'page' : undefined}>NL</a><span aria-hidden="true">/</span><a data-language-switch={!en || undefined} href={commercialPaths.en[page]} lang="en" hreflang="en" aria-label="English" aria-current={en ? 'page' : undefined}>EN</a>
+   </nav>
   </header>
   <main id="main"><slot/></main>
   <footer class="story-footer wrap">
