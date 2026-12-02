@@ -5,9 +5,13 @@ description: Het verschil tussen wisselstroom en gelijkstroom laden, wat het bet
 keywords: [AC lader, DC lader, wisselstroom, gelijkstroom, CCS2, Type 2, laadvermogen, MCS]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # AC- en DC-laders uitgelegd
 
 Er zijn twee manieren om een elektrisch voertuig te laden, en het verschil zit op één plek: **waar de omzetting van wisselstroom naar gelijkstroom gebeurt.**
+
+<ArticleVisual topic="pandeneigenaren/ac-vs-dc-laders" locale="nl" />
 
 ## Het principe
 

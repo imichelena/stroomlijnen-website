@@ -5,9 +5,13 @@ description: Waarom locaties met een grote aansluiting interessant zijn voor lad
 keywords: [laadpaal plaatsen, theater, hotel, pandeigenaar, CPO, netaansluiting]
 ---
 
+import {CapacityExplorer} from '@site/src/components/EnergyVisuals';
+
 # Laadpunten plaatsen bij uw locatie
 
 U heeft ruimte, een grote elektriciteitsaansluiting en een parkeerterrein dat een deel van de dag leeg staat. Wij zorgen dat daar geladen kan worden — en dat het gebouw er geen last van heeft.
+
+<CapacityExplorer locale="nl" />
 
 ## Waarom uw locatie interessant is
 

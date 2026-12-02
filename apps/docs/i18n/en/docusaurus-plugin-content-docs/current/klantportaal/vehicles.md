@@ -5,9 +5,13 @@ description: Vehicle administration, EVCCID enrolment at the charger, separate a
 keywords: [vehicles, VIN, registration number, charge card, RFID, cost centre, vehicle group]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Vehicles and charge cards
 
 Automatic recognition requires a recorded vehicle identifier and valid permission. Administrative vehicle details alone are not enough.
+
+<ArticleVisual topic="klantportaal/vehicles" locale="en" />
 
 ## Enrolling a vehicle for automatic recognition
 

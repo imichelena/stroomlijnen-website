@@ -5,9 +5,13 @@ description: Best practices for shared charging locations — be a good neighbou
 keywords: [charging etiquette, shared charging, EV courtesy, parking rules, fleet charging]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Charging etiquette
 
 Stroomlijnen chargers are shared facilities. By observing a few simple conventions, the experience stays good for everyone.
+
+<ArticleVisual topic="locations/etiquette" locale="en" />
 
 ## The Golden Rules
 

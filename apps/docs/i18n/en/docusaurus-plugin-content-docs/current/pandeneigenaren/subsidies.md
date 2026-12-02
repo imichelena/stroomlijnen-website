@@ -5,6 +5,8 @@ description: SPRILA in 2026 — amounts, conditions, calculation method and the 
 keywords: [SPRILA, subsidy, RVO, charging infrastructure, battery, KIA, EIA, eHerkenning, AGVV]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Subsidies for charging infrastructure
 
 For charging infrastructure at businesses there is one scheme in the Netherlands that really matters: **SPRILA**. In addition, there are tax schemes (KIA, EIA) that ease the investment.
@@ -12,6 +14,8 @@ For charging infrastructure at businesses there is one scheme in the Netherlands
 :::warning Always check the current version
 Subsidy amounts and conditions change annually. The figures below reflect the position in **2026** and have been verified against the RVO sources listed at the bottom. Before an application, always check the current RVO page — and submit the application **before** you place the order.
 :::
+
+<ArticleVisual topic="pandeneigenaren/subsidies" locale="en" />
 
 ## SPRILA
 

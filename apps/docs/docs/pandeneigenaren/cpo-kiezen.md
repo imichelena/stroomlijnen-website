@@ -5,11 +5,15 @@ description: Waar u op moet letten bij het kiezen van een Charge Point Operator 
 keywords: [CPO kiezen, OCPP, vendor lock-in, SLA, contractvorm, aanbesteding]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Een CPO kiezen
 
 Een **CPO (Charge Point Operator)** beheert uw laadinfrastructuur operationeel: autorisatie, meting, facturering, monitoring en storingsdienst. U sluit vaak een contract voor meerdere jaren, dus de keuze is niet omkeerbaar zonder kosten.
 
 Deze pagina is bewust niet "waarom wij de beste zijn". Het is een checklist waarmee u elke aanbieder kunt beoordelen.
+
+<ArticleVisual topic="pandeneigenaren/cpo-kiezen" locale="nl" />
 
 ## De zeven vragen die het verschil maken
 

@@ -5,9 +5,13 @@ description: What you will find at a Stroomlijnen charging site — arrival, equ
 keywords: [charging site, CCS2, charge point operation, safety, emergency stop, reporting a fault]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Site guide
 
 What you will find at a typical Stroomlijnen site, and how to charge there without problems.
+
+<ArticleVisual topic="locations/site-guide" locale="en" />
 
 ## Arrival
 

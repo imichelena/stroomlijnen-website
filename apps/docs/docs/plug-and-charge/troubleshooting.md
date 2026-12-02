@@ -5,9 +5,13 @@ description: Wat te doen als een sessie niet automatisch start of direct stopt â
 keywords: [probleemoplossing, laadsessie start niet, foutmelding, storing, diagnose]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Probleemoplossing
 
 Maak onderscheid tussen **aanmelden**, **goedkeuring** en **laden**. Een vastgelegde EVCCID (het MAC-adres van de voertuigcommunicatiecontroller) betekent niet dat de accounthouder al toestemming heeft gegeven of dat laden onder alle omstandigheden mogelijk is. Een VIN invoeren lost dit niet op.
+
+<ArticleVisual topic="plug-and-charge/troubleshooting" locale="nl" />
 
 ## Aanmelden lukt niet
 

@@ -5,9 +5,13 @@ description: Viewing, filtering, understanding and exporting charging sessions â
 keywords: [charging sessions, session history, export, CSV, power curve, energy per session]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Sessions
 
 Every charging session is recorded: when, where, how much energy, at which tariff and how authentication took place.
+
+<ArticleVisual topic="klantportaal/sessions" locale="en" />
 
 ## Active sessions
 

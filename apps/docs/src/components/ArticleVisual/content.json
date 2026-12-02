@@ -1,0 +1,2100 @@
+{
+  "getting-started/first-session": {
+    "title": {
+      "nl": "Van aansluiten tot vertrekken",
+      "en": "From plugging in to driving away"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Aansluiten",
+          "en": "Connect"
+        },
+        "text": {
+          "nl": "Parkeer binnen het vak en sluit de kabel zonder te forceren aan. Een nieuw voertuig aanmelden? Sluit dan pas aan wanneer die procedure erom vraagt.",
+          "en": "Park within the bay and connect without forcing the cable. Enrolling a new vehicle? Connect only when that procedure asks you to."
+        }
+      },
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Toestemming",
+          "en": "Permission"
+        },
+        "text": {
+          "nl": "Volg het scherm: goedgekeurde voertuigherkenning, een actieve laadpas of de aangeboden QR-optie. Bekend zijn is niet hetzelfde als toestemming hebben.",
+          "en": "Follow the screen: approved vehicle recognition, an active card or the offered QR option. Being recognised is not the same as having permission."
+        }
+      },
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Laden volgen",
+          "en": "Follow charging"
+        },
+        "text": {
+          "nl": "kW is het vermogen op dit moment; kWh is de geleverde energie. Voertuig, batterij en beschikbare locatieruimte bepalen samen het laadtempo.",
+          "en": "kW is power at this moment; kWh is energy delivered. The vehicle, battery and available site capacity together determine charging speed."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Stoppen en los",
+          "en": "Stop and disconnect"
+        },
+        "text": {
+          "nl": "Stop de sessie en wacht op bevestiging en ontgrendeling. Hang de kabel terug voordat u vertrekt.",
+          "en": "Stop the session and wait for confirmation and unlocking. Return the cable before leaving."
+        }
+      }
+    ]
+  },
+  "getting-started/rfid-cards": {
+    "title": {
+      "nl": "Een pas koppelt de sessie aan uw account",
+      "en": "A card connects the session to your account"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "card",
+        "label": {
+          "nl": "Pas aanbieden",
+          "en": "Present card"
+        },
+        "text": {
+          "nl": "De lezer leest de kaartidentiteit. De pas moet bekend zijn en aan uw organisatie gekoppeld zijn.",
+          "en": "The reader reads the card identifier. The card must be known and linked to your organisation."
+        }
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "nl": "Autorisatie",
+          "en": "Authorisation"
+        },
+        "text": {
+          "nl": "Het autorisatieverzoek loopt via het lokale bastion. Een geldige kaart en toestemming zijn nodig om te starten.",
+          "en": "The authorisation request passes through the local bastion. A valid card and permission are needed to start."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Registratie",
+          "en": "Record keeping"
+        },
+        "text": {
+          "nl": "De geleverde energie wordt aan het gekoppelde account toegeschreven. Blokkeer een verloren pas en controleer gekoppelde voertuigen of personen.",
+          "en": "Delivered energy is attributed to the linked account. Block a lost card and check its vehicle or person assignment."
+        }
+      }
+    ]
+  },
+  "energie/energiebudget": {
+    "title": {
+      "nl": "Energie, tijd en prioriteit horen bij elkaar",
+      "en": "Energy, time and priority belong together"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "battery",
+        "label": {
+          "nl": "Energie",
+          "en": "Energy"
+        },
+        "text": {
+          "nl": "Spreek af hoeveel energie nodig is, in kWh. Dat is iets anders dan het momentane laadvermogen in kW.",
+          "en": "Agree how much energy is needed, in kWh. This differs from instantaneous charging power in kW."
+        }
+      },
+      {
+        "icon": "clock",
+        "label": {
+          "nl": "Vertrektijd",
+          "en": "Departure time"
+        },
+        "text": {
+          "nl": "Bij een gecontracteerde sessie hoort een tijdstip. Een reservering houdt capaciteit vrij en wordt op haalbaarheid beoordeeld.",
+          "en": "A contracted session includes a deadline. A reservation holds capacity and is checked for feasibility."
+        }
+      },
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Beschikbare ruimte",
+          "en": "Available capacity"
+        },
+        "text": {
+          "nl": "Het EMS verdeelt het beschikbare vermogen. Operationeel kritieke en gecontracteerde sessies gaan volgens het locatiebeleid voor opportunistisch laden.",
+          "en": "The EMS allocates available power. Operationally critical and contracted sessions take priority over opportunistic charging under site policy."
+        }
+      }
+    ]
+  },
+  "klantportaal/overview": {
+    "title": {
+      "nl": "Van locatie-inzicht naar administratie",
+      "en": "From site insight to administration"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Locatie",
+          "en": "Site"
+        },
+        "text": {
+          "nl": "Bekijk status, energie en sessies voor de geselecteerde locatie. Dit overzicht vervangt de lokale EMS-regeling niet.",
+          "en": "View status, energy and sessions for the selected site. This overview does not replace local EMS control."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Wagenpark",
+          "en": "Fleet"
+        },
+        "text": {
+          "nl": "Beheer voertuiggegevens en gekoppelde passen. Voertuigherkenning vraagt daarnaast registratie op de lader en afzonderlijke toestemming.",
+          "en": "Manage vehicle details and linked cards. Vehicle recognition also requires enrolment at the charger and separate approval."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Administratie",
+          "en": "Administration"
+        },
+        "text": {
+          "nl": "Controleer tarieven, facturen en exports binnen uw rechten. Welke secties beschikbaar zijn hangt af van uw account.",
+          "en": "Check tariffs, invoices and exports within your permissions. Available sections depend on your account."
+        }
+      }
+    ]
+  },
+  "klantportaal/vehicles": {
+    "title": {
+      "nl": "Voertuiggegevens zijn nog geen laadrecht",
+      "en": "Vehicle details are not charging permission"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Gegevens",
+          "en": "Details"
+        },
+        "text": {
+          "nl": "Kenteken, VIN en voertuiggroep helpen bij administratie. Ze activeren automatische herkenning niet.",
+          "en": "Registration number, VIN and vehicle group help administration. They do not activate automatic recognition."
+        }
+      },
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "EVCCID vastleggen",
+          "en": "Capture EVCCID"
+        },
+        "text": {
+          "nl": "Gebruik een accountgebonden pas in de aanmeldprocedure op de lader. Sluit pas aan wanneer het scherm dit vraagt.",
+          "en": "Use an account-linked card in the charger enrolment flow. Connect only when the screen asks you to."
+        }
+      },
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Apart goedkeuren",
+          "en": "Approve separately"
+        },
+        "text": {
+          "nl": "De accounteigenaar geeft afzonderlijk toestemming. Controleer bij verkoop zowel die toestemming als gekoppelde laadpassen.",
+          "en": "The account owner gives separate approval. On sale, check both that permission and linked charge cards."
+        }
+      }
+    ]
+  },
+  "klantportaal/sessions": {
+    "title": {
+      "nl": "Lees het verloop, niet alleen de piek",
+      "en": "Read the curve, not just the peak"
+    },
+    "note": {
+      "nl": "Illustratieve curve, geen gemeten sessie of voorspelling. De oppervlakte onder een vermogenscurve staat voor energie.",
+      "en": "Illustrative curve, not a measured session or prediction. The area under a power curve represents energy."
+    },
+    "steps": [
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Opbouw",
+          "en": "Ramp-up"
+        },
+        "text": {
+          "nl": "Voertuig en lader spreken laadparameters af; het vermogen loopt op.",
+          "en": "The vehicle and charger agree charging parameters; power rises."
+        }
+      },
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Plateau",
+          "en": "Plateau"
+        },
+        "text": {
+          "nl": "Het vermogen wordt begrensd door voertuig, lader en beschikbare locatieruimte. Een lagere waarde is niet automatisch een storing.",
+          "en": "Power is limited by the vehicle, charger and available site capacity. A lower value is not automatically a fault."
+        }
+      },
+      {
+        "icon": "battery",
+        "label": {
+          "nl": "Afbouw",
+          "en": "Taper"
+        },
+        "text": {
+          "nl": "Naarmate de batterij voller wordt, kan het voertuig het laadvermogen terugnemen. De vorm verschilt per voertuig en omstandigheden.",
+          "en": "As the battery fills, the vehicle may reduce charging power. The shape varies by vehicle and conditions."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Einde",
+          "en": "End"
+        },
+        "text": {
+          "nl": "Na stoppen zijn de totale kWh en de sessieduur beschikbaar voor controle en export.",
+          "en": "After stopping, total kWh and session duration are available for checking and export."
+        }
+      }
+    ],
+    "kind": "curve"
+  },
+  "klantportaal/tarieven": {
+    "title": {
+      "nl": "Waaruit bestaat een kWh-tarief?",
+      "en": "What makes up a per-kWh tariff?"
+    },
+    "note": {
+      "nl": "Conceptuele opbouw; de onderdelen zijn niet op schaal. Uw actuele tarief staat in uw overeenkomst en portaal.",
+      "en": "Conceptual breakdown; components are not to scale. Your current tariff is in your agreement and portal."
+    },
+    "steps": [
+      {
+        "icon": "grid",
+        "label": {
+          "nl": "Energie en net",
+          "en": "Energy and grid"
+        },
+        "text": {
+          "nl": "Inkoop, energiebelasting en netkosten maken deel uit van het tarief.",
+          "en": "Energy procurement, energy tax and grid costs contribute to the tariff."
+        }
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Exploitatie",
+          "en": "Operation"
+        },
+        "text": {
+          "nl": "Onderhoud, beheer, platform en hardware brengen kosten met zich mee.",
+          "en": "Maintenance, management, the platform and hardware have costs."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Afgesproken tarief",
+          "en": "Agreed tariff"
+        },
+        "text": {
+          "nl": "Samen met de marge vormen deze onderdelen het tarief voor uw locatie en contract. Controleer of bedragen inclusief of exclusief btw zijn.",
+          "en": "Together with margin, these components make up your site and contract tariff. Check whether quoted amounts include VAT."
+        }
+      }
+    ]
+  },
+  "klantportaal/invoicing": {
+    "title": {
+      "nl": "Van meterstand naar factuurcontrole",
+      "en": "From metering to invoice checks"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Geleverde kWh",
+          "en": "Delivered kWh"
+        },
+        "text": {
+          "nl": "Controleer de geregistreerde energie per sessie, locatie en voertuig.",
+          "en": "Check the recorded energy per session, site and vehicle."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "kWh × tarief",
+          "en": "kWh × tariff"
+        },
+        "text": {
+          "nl": "Vermenigvuldig de geleverde energie met het afgesproken locatietarief. Controleer de btw afzonderlijk.",
+          "en": "Multiply delivered energy by the agreed site tariff. Check VAT separately."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Vergelijken",
+          "en": "Reconcile"
+        },
+        "text": {
+          "nl": "Vergelijk sessiedetails met de maandfactuur. Meld een afwijking met factuurnummer en betrokken sessies.",
+          "en": "Compare session details with the monthly invoice. Report a discrepancy with the invoice number and affected sessions."
+        }
+      }
+    ]
+  },
+  "klantportaal/team": {
+    "title": {
+      "nl": "Rechten beheren gedurende het dienstverband",
+      "en": "Manage access throughout employment"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Passende rechten",
+          "en": "Appropriate access"
+        },
+        "text": {
+          "nl": "Geef alleen de rechten die iemand voor het werk nodig heeft. Stem alleen-lezen toegang en beheerrechten af op het account.",
+          "en": "Grant only the access needed for the job. Agree read-only and management permissions for the account."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Periodiek controleren",
+          "en": "Review periodically"
+        },
+        "text": {
+          "nl": "Controleer wie nog toegang nodig heeft. Gebruik persoonlijke accounts zodat handelingen herleidbaar blijven.",
+          "en": "Review who still needs access. Use individual accounts so actions remain attributable."
+        }
+      },
+      {
+        "icon": "card",
+        "label": {
+          "nl": "Vertrek afhandelen",
+          "en": "Handle departure"
+        },
+        "text": {
+          "nl": "Trek portaaltoegang in, blokkeer gekoppelde laadpassen en controleer factuuradressen. Alleen een gebruiker verwijderen is niet genoeg.",
+          "en": "Revoke portal access, block linked charge cards and check invoice email addresses. Removing a user alone is not enough."
+        }
+      }
+    ]
+  },
+  "locations/finding-charger": {
+    "title": {
+      "nl": "Controleer de locatie vóór vertrek",
+      "en": "Check the site before leaving"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "building",
+        "label": {
+          "nl": "Locatie vinden",
+          "en": "Find the site"
+        },
+        "text": {
+          "nl": "Gebruik de beschikbare locatie-informatie, het portaal of uw accountmanager. Niet iedere locatie is openbaar.",
+          "en": "Use available site information, the portal or your account manager. Not every site is public."
+        }
+      },
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Toegang regelen",
+          "en": "Arrange access"
+        },
+        "text": {
+          "nl": "Controleer opening, afspraak of toegangscode en of u er mag laden. Een pas van een andere aanbieder is niet vanzelf geldig.",
+          "en": "Check opening hours, appointment or entry code and charging permission. Another provider’s card is not automatically accepted."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Voertuig past",
+          "en": "Vehicle fits"
+        },
+        "text": {
+          "nl": "Controleer connector, hoogte, manoeuvreerruimte en kabelbereik. Een laadplek voor personenauto’s is niet automatisch geschikt voor trucks.",
+          "en": "Check connector, height, manoeuvring space and cable reach. A car charging bay is not automatically suitable for a truck."
+        }
+      }
+    ]
+  },
+  "locations/site-guide": {
+    "title": {
+      "nl": "Een veilige, vrije laadplek",
+      "en": "A safe, accessible charging bay"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Goed parkeren",
+          "en": "Park correctly"
+        },
+        "text": {
+          "nl": "Kijk naar kabelbereik en vrije ruimte. Parkeer één voertuig per laadplek zonder de rijroute te blokkeren.",
+          "en": "Check cable reach and clearance. Park one vehicle per bay without blocking the traffic route."
+        }
+      },
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Scherm volgen",
+          "en": "Follow the display"
+        },
+        "text": {
+          "nl": "Sluit aan en volg de aangeboden autorisatiemethode. Controleer op het scherm of het laden daadwerkelijk begint.",
+          "en": "Connect and follow the offered authorisation method. Check the display to confirm charging actually starts."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Netjes afronden",
+          "en": "Finish properly"
+        },
+        "text": {
+          "nl": "Stop, wacht op ontgrendeling en hang de kabel terug. Noteer bij een storing locatie, laadpaalnummer, tijd en schermmelding.",
+          "en": "Stop, wait for unlocking and return the cable. For a fault, record site, charger number, time and screen message."
+        }
+      }
+    ]
+  },
+  "locations/etiquette": {
+    "title": {
+      "nl": "Maak ruimte voor de volgende bestuurder",
+      "en": "Make room for the next driver"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "clock",
+        "label": {
+          "nl": "Laden afronden",
+          "en": "Finish charging"
+        },
+        "text": {
+          "nl": "Verplaats het voertuig zodra de afgesproken laadtijd voorbij is of voldoende geladen is, volgens de locatieafspraken.",
+          "en": "Move the vehicle when the agreed charging time ends or enough energy has been delivered, following site rules."
+        }
+      },
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Kabel terughangen",
+          "en": "Return the cable"
+        },
+        "text": {
+          "nl": "Stop eerst, wacht op ontgrendeling en leg de kabel terug in de houder. Koppel nooit een ander voertuig los.",
+          "en": "Stop first, wait for unlocking and return the cable to its holder. Never disconnect someone else’s vehicle."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Vak vrijmaken",
+          "en": "Free the bay"
+        },
+        "text": {
+          "nl": "Laat de laadplek schoon en bereikbaar achter. Meld schade of gevaar aan de locatiebeheerder.",
+          "en": "Leave the bay clean and accessible. Report damage or hazards to the site manager."
+        }
+      }
+    ]
+  },
+  "chauffeurs/elektrisch-touren": {
+    "title": {
+      "nl": "Plan energie rond de tournee",
+      "en": "Plan energy around the tour"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Route en voertuig",
+          "en": "Route and vehicle"
+        },
+        "text": {
+          "nl": "Plan met de werkelijke actieradius, belading en omstandigheden. Controleer ook het laadvermogen dat het voertuig aankan.",
+          "en": "Plan using realistic range, load and conditions. Check the charging power the vehicle can accept."
+        }
+      },
+      {
+        "icon": "building",
+        "label": {
+          "nl": "Laden bij de zaal",
+          "en": "Charge at the venue"
+        },
+        "text": {
+          "nl": "Bevestig vooraf toegang, laadmogelijkheid en beschikbare tijd op de speelplek. Benut het verblijf als laadmoment.",
+          "en": "Confirm access, charging availability and time at the venue beforehand. Use the stay as a charging opportunity."
+        }
+      },
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Alternatief onderweg",
+          "en": "En-route alternative"
+        },
+        "text": {
+          "nl": "Plan een geschikte uitwijklocatie. Voor trucks tellen ook doorrijruimte, hoogte en bereik van de kabel.",
+          "en": "Plan a suitable fallback site. For trucks, drive-through space, height and cable reach matter too."
+        }
+      }
+    ]
+  },
+  "pandeneigenaren/installatie": {
+    "title": {
+      "nl": "Van locatieonderzoek naar ingebruikname",
+      "en": "From site survey to commissioning"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Meten",
+          "en": "Measure"
+        },
+        "text": {
+          "nl": "Breng aansluiting, verbruik, voertuigvraag en beschikbare ruimte in kaart.",
+          "en": "Map the connection, consumption, vehicle demand and available space."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Ontwerpen en afspreken",
+          "en": "Design and agree"
+        },
+        "text": {
+          "nl": "Leg configuratie, verantwoordelijkheden, kosten en eventuele subsidievoorwaarden vast vóór de opdracht.",
+          "en": "Agree the configuration, responsibilities, costs and any funding conditions before commissioning the work."
+        }
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Installeren",
+          "en": "Install"
+        },
+        "text": {
+          "nl": "Laat de elektrische en netwerkvoorzieningen volgens het overeengekomen ontwerp aanleggen.",
+          "en": "Have the electrical and network provisions installed to the agreed design."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Testen en overdragen",
+          "en": "Test and hand over"
+        },
+        "text": {
+          "nl": "Test laden, vermogensregeling en toegang. Draag documentatie en instructies over aan beheerder en chauffeurs.",
+          "en": "Test charging, power management and access. Hand over documentation and instructions to the manager and drivers."
+        }
+      }
+    ]
+  },
+  "pandeneigenaren/cpo-kiezen": {
+    "title": {
+      "nl": "Vergelijk het hele exploitatiemodel",
+      "en": "Compare the complete operating model"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Techniek",
+          "en": "Technology"
+        },
+        "text": {
+          "nl": "Vraag welke apparatuur, protocollen en beveiliging worden geleverd en welke integratietests plaatsvinden.",
+          "en": "Ask which equipment, protocols and security controls are supplied and what integration tests take place."
+        }
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Beheer",
+          "en": "Operations"
+        },
+        "text": {
+          "nl": "Maak responstijden, onderhoud, onderdelen en verantwoordelijkheden concreet in de afspraken.",
+          "en": "Make response times, maintenance, parts and responsibilities explicit in the agreement."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Contract en vertrek",
+          "en": "Contract and exit"
+        },
+        "text": {
+          "nl": "Vergelijk alle kosten, eigendom, data-export en wat er gebeurt als u van beheerder wisselt.",
+          "en": "Compare all costs, ownership, data export and what happens when you change operator."
+        }
+      }
+    ]
+  },
+  "pandeneigenaren/gemeente-verzekeraar": {
+    "title": {
+      "nl": "Breng locatie, veiligheid en bewijs samen",
+      "en": "Bring site, safety and evidence together"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "building",
+        "label": {
+          "nl": "Locatieplan",
+          "en": "Site plan"
+        },
+        "text": {
+          "nl": "Beschrijf de plaatsing, toegang, kabelroute en relatie tot het gebouw. Bespreek de concrete locatie met de betrokken partijen.",
+          "en": "Describe positioning, access, cable routing and the relationship to the building. Discuss the actual site with the parties involved."
+        }
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "nl": "Veiligheidsafspraken",
+          "en": "Safety arrangements"
+        },
+        "text": {
+          "nl": "Stem brandveiligheid, uitschakeling, onderhoud en verantwoordelijkheden af met de bevoegde deskundigen.",
+          "en": "Agree fire safety, shutdown, maintenance and responsibilities with qualified specialists."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Dossier",
+          "en": "Documentation"
+        },
+        "text": {
+          "nl": "Bewaar ontwerp, verklaringen, inspecties en afspraken. Een productcertificaat vervangt geen beoordeling van de complete installatie.",
+          "en": "Keep the design, declarations, inspections and agreements. A product certificate does not replace assessment of the complete installation."
+        }
+      }
+    ]
+  },
+  "pandeneigenaren/subsidies": {
+    "title": {
+      "nl": "Controleer de regeling vóór u bestelt",
+      "en": "Check the scheme before ordering"
+    },
+    "note": {
+      "nl": "Procesoverzicht, geen toezegging van subsidie. Gebruik de actuele officiële regeling voor bedragen en toelating.",
+      "en": "Process overview, not a promise of funding. Use the current official scheme for amounts and eligibility."
+    },
+    "steps": [
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Configuratie",
+          "en": "Configuration"
+        },
+        "text": {
+          "nl": "Bepaal eerst de werkelijke laadbehoefte en de combinatie van laders, besturing en eventuele opslag.",
+          "en": "First establish actual charging demand and the combination of chargers, control and any storage."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Actuele voorwaarden",
+          "en": "Current conditions"
+        },
+        "text": {
+          "nl": "Controleer de actuele regeling en aanvraagvolgorde bij RVO. Bedragen, openstelling en voorwaarden kunnen wijzigen.",
+          "en": "Check the current scheme and application sequence with RVO. Amounts, availability and conditions can change."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Aanvraag en bewijs",
+          "en": "Application and evidence"
+        },
+        "text": {
+          "nl": "Volg de vereiste volgorde vóór verplichtingen worden aangegaan. Bewaar offertes, besluiten, facturen en onderbouwing.",
+          "en": "Follow the required sequence before making commitments. Keep quotations, decisions, invoices and supporting evidence."
+        }
+      }
+    ]
+  },
+  "pandeneigenaren/verdienmodel": {
+    "title": {
+      "nl": "Opbrengst beoordelen over de hele looptijd",
+      "en": "Assess returns over the full lifetime"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Gebruik",
+          "en": "Usage"
+        },
+        "text": {
+          "nl": "De geleverde kWh en het afgesproken tarief bepalen de laadomzet. Bezetting en verbruik zijn bepalend.",
+          "en": "Delivered kWh and the agreed tariff determine charging revenue. Utilisation and consumption matter."
+        }
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Kosten",
+          "en": "Costs"
+        },
+        "text": {
+          "nl": "Neem energie, installatie, beheer, onderhoud en financiering mee. Omzet is niet hetzelfde als winst.",
+          "en": "Include energy, installation, management, maintenance and financing. Revenue is not profit."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Sectorafspraken",
+          "en": "Sector agreements"
+        },
+        "text": {
+          "nl": "ERE-afspraken en de culturele regeling hebben een eigen bestemming en voorwaarden. Controleer die naast de gewone laadexploitatie.",
+          "en": "ERE arrangements and the cultural scheme have their own allocation and conditions. Check them alongside ordinary charging operations."
+        }
+      }
+    ]
+  },
+  "pandeneigenaren/toekomst-transport": {
+    "title": {
+      "nl": "Een elektrisch voertuig heeft een laadplan nodig",
+      "en": "An electric vehicle needs a charging plan"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Voertuig en inzet",
+          "en": "Vehicle and duty"
+        },
+        "text": {
+          "nl": "Begin bij routes, belading, dagelijkse energiebehoefte en stilstandtijd.",
+          "en": "Start with routes, load, daily energy needs and dwell time."
+        }
+      },
+      {
+        "icon": "building",
+        "label": {
+          "nl": "Bestemming",
+          "en": "Destination"
+        },
+        "text": {
+          "nl": "Zoek laadmomenten bij depots en bestemmingen waar het voertuig toch al staat.",
+          "en": "Look for charging opportunities at depots and destinations where the vehicle already stands."
+        }
+      },
+      {
+        "icon": "grid",
+        "label": {
+          "nl": "Beschikbaar vermogen",
+          "en": "Available power"
+        },
+        "text": {
+          "nl": "Breng de aansluiting en gebouwvraag in beeld. Stem planning, EMS en eventuele opslag daarop af.",
+          "en": "Understand the grid connection and building demand. Align scheduling, EMS and any storage with them."
+        }
+      }
+    ]
+  },
+  "plug-and-charge/setup-guide": {
+    "title": {
+      "nl": "Vastleggen en toestemming zijn twee stappen",
+      "en": "Recording and permission are separate steps"
+    },
+    "note": {
+      "nl": "De totale aanmeldtijd is 5 minuten vanaf Begin; vastleggen duurt maximaal 3 minuten binnen die totale tijd.",
+      "en": "Total enrolment time is 5 minutes from Begin; capture takes up to 3 minutes within that total."
+    },
+    "steps": [
+      {
+        "icon": "card",
+        "label": {
+          "nl": "Account bevestigen",
+          "en": "Confirm account"
+        },
+        "text": {
+          "nl": "Kies aanmelden op de lader. Activeer de kaartlezer met de knop en bied daarna een accountgebonden pas aan.",
+          "en": "Choose enrolment on the charger. Activate the card reader with the button, then present an account-linked card."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Gegevens aanvullen",
+          "en": "Complete details"
+        },
+        "text": {
+          "nl": "Volg de eventuele huur- en kentekenstappen. Niet iedere configuratie toont dezelfde stappen.",
+          "en": "Follow any rental and registration-number steps. Not every configuration shows the same steps."
+        }
+      },
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Aansluiten op verzoek",
+          "en": "Connect when prompted"
+        },
+        "text": {
+          "nl": "Sluit pas aan bij de instructie om het voertuig te verbinden. Wacht tot het scherm bevestigt dat de EVCCID is vastgelegd.",
+          "en": "Connect only when instructed to connect the vehicle. Wait for the screen to confirm that the EVCCID has been recorded."
+        }
+      },
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Apart goedkeuren",
+          "en": "Approve separately"
+        },
+        "text": {
+          "nl": "De accounteigenaar moet afzonderlijk toestemming geven. Een succesvolle registratie of e-mail is geen laadgoedkeuring.",
+          "en": "The account owner must approve separately. Successful recording or an email is not charging approval."
+        }
+      }
+    ]
+  },
+  "plug-and-charge/compatible-vehicles": {
+    "title": {
+      "nl": "Controleer drie afzonderlijke voorwaarden",
+      "en": "Check three separate conditions"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Geschikte verbinding",
+          "en": "Suitable connection"
+        },
+        "text": {
+          "nl": "Controleer connector, elektrische specificaties en voertuigondersteuning. Alleen CCS hebben is geen bewijs van automatische herkenning.",
+          "en": "Check connector, electrical specifications and vehicle support. Having CCS alone does not prove automatic recognition."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Bruikbare EVCCID",
+          "en": "Usable EVCCID"
+        },
+        "text": {
+          "nl": "De voertuigidentiteit moet tijdens registratie kunnen worden gelezen en later herkenbaar blijven. Test de werkelijke combinatie.",
+          "en": "The vehicle identity must be readable during enrolment and recognisable later. Test the actual combination."
+        }
+      },
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Geldige toestemming",
+          "en": "Valid permission"
+        },
+        "text": {
+          "nl": "Registratie, aparte goedkeuring en geldige laadrechten moeten aanwezig zijn. VIN-invoer vervangt deze stappen niet.",
+          "en": "Enrolment, separate approval and valid charging permissions must all be in place. Entering a VIN does not replace these steps."
+        }
+      }
+    ]
+  },
+  "plug-and-charge/troubleshooting": {
+    "title": {
+      "nl": "Zoek uit bij welke stap het stopt",
+      "en": "Find the stage where it stops"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "card",
+        "label": {
+          "nl": "Aanmelden",
+          "en": "Enrolment"
+        },
+        "text": {
+          "nl": "Wordt de kaart niet gelezen? Activeer eerst de lezer. Controleer bij onbekende kaarten de accountkoppeling en volg de schermmelding.",
+          "en": "Card not read? Activate the reader first. For unknown cards, check the account link and follow the screen message."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Herkennen",
+          "en": "Recognition"
+        },
+        "text": {
+          "nl": "Geen voertuig gevonden? Sluit aan wanneer gevraagd en controleer de verbinding. Een voertuig moet een bruikbare EVCCID leveren.",
+          "en": "No vehicle found? Connect when prompted and check the connection. The vehicle must provide a usable EVCCID."
+        }
+      },
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Toestemming",
+          "en": "Permission"
+        },
+        "text": {
+          "nl": "Vraag de accounteigenaar naar registratie, goedkeuring en einddatum. Opnieuw aanmelden omzeilt een weigering niet.",
+          "en": "Ask the account owner about registration, approval and expiry. Enrolling again does not bypass a denial."
+        }
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Onderzoek",
+          "en": "Investigation"
+        },
+        "text": {
+          "nl": "Noteer locatie, lader, tijd, voertuig en exacte schermmelding. Volg de veilige controles in dit artikel.",
+          "en": "Record site, charger, time, vehicle and exact screen message. Follow the safe checks in this article."
+        }
+      }
+    ]
+  },
+  "plug-and-charge/how-it-works": {
+    "title": {
+      "nl": "Van kabel naar toegestane energie",
+      "en": "From cable to authorised energy"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Verbinden",
+          "en": "Connect"
+        },
+        "text": {
+          "nl": "De fysieke aansluiting maakt communicatie tussen voertuig en lader mogelijk. PLC gebruikt het Control Pilot-pad van de laadkabel.",
+          "en": "The physical connection enables vehicle–charger communication. PLC uses the charging cable’s Control Pilot path."
+        }
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Identificeren",
+          "en": "Identify"
+        },
+        "text": {
+          "nl": "Voertuig en lader onderhandelen over het protocol. De huidige Stroomlijnen-herkenning gebruikt EVCCID, geen contractcertificaat.",
+          "en": "The vehicle and charger negotiate the protocol. Current Stroomlijnen recognition uses EVCCID, not a contract certificate."
+        }
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "nl": "Autoriseren",
+          "en": "Authorise"
+        },
+        "text": {
+          "nl": "Het verzoek loopt via het lokale bastion. Registratie en geldige toestemming worden gecontroleerd; het EMS bepaalt de beschikbare vermogensruimte.",
+          "en": "The request passes through the local bastion. Registration and valid permission are checked; the EMS determines available power headroom."
+        }
+      },
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Laden",
+          "en": "Charge"
+        },
+        "text": {
+          "nl": "Na toestemming en overeenstemming over de laadparameters kan energie stromen binnen de toepasselijke limieten.",
+          "en": "After authorisation and agreement on charging parameters, energy can flow within the applicable limits."
+        }
+      }
+    ]
+  },
+  "about/elaadnl-partnership": {
+    "title": {
+      "nl": "Een standaard vraagt ook een praktijktest",
+      "en": "A standard also needs a practical test"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Specificatie",
+          "en": "Specification"
+        },
+        "text": {
+          "nl": "Open standaarden beschrijven interfaces en berichten tussen partijen.",
+          "en": "Open standards describe interfaces and messages between parties."
+        }
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "Integratie",
+          "en": "Integration"
+        },
+        "text": {
+          "nl": "Voertuig, firmware, lader en beheeromgeving moeten dezelfde mogelijkheden daadwerkelijk ondersteunen.",
+          "en": "Vehicle, firmware, charger and management environment must actually support compatible capabilities."
+        }
+      },
+      {
+        "icon": "check",
+        "label": {
+          "nl": "Testen",
+          "en": "Testing"
+        },
+        "text": {
+          "nl": "Test de combinatie en uitzonderingssituaties vóór ingebruikname. Het volgen van een standaard is op zichzelf geen partnerstatus of certificering.",
+          "en": "Test the combination and edge cases before commissioning. Following a standard alone does not confer partnership status or certification."
+        }
+      }
+    ]
+  },
+  "technical/integration": {
+    "title": {
+      "nl": "Houd rapportage buiten het laadnetwerk",
+      "en": "Keep reporting outside the charging network"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Sessies selecteren",
+          "en": "Select sessions"
+        },
+        "text": {
+          "nl": "Filter de gewenste periode, voertuigen en locaties in het portaal.",
+          "en": "Filter the required period, vehicles and sites in the portal."
+        }
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "CSV of PDF",
+          "en": "CSV or PDF"
+        },
+        "text": {
+          "nl": "Exporteer sessies als CSV en facturen als PDF voor uw eigen administratie.",
+          "en": "Export sessions as CSV and invoices as PDF for your records."
+        }
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "Afgesproken koppeling",
+          "en": "Agreed integration"
+        },
+        "text": {
+          "nl": "Structurele koppelingen worden afzonderlijk afgesproken. Ze vereisen geen directe toegang tot laders of een openbaar OCPP-eindpunt.",
+          "en": "Ongoing integrations are agreed separately. They do not require direct access to chargers or a public OCPP endpoint."
+        }
+      }
+    ]
+  },
+  "security-layers": {
+    "title": {
+      "nl": "Het bastion vormt de locatiegrens",
+      "en": "The bastion mediates the site boundary"
+    },
+    "note": {
+      "nl": "Functionele communicatiepaden, geen bekabelingsplan. Selecteer een pad; er is geen publiek OCPP-eindpunt.",
+      "en": "Functional communication paths, not a wiring plan. Select a path; there is no public OCPP endpoint."
+    },
+    "steps": [
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Eigen DC",
+          "en": "Custom DC"
+        },
+        "text": {
+          "nl": "Onze DC-APK maakt lokaal verbinding met de directe API van het bastion via HTTPS met wederzijdse TLS. Het bastion verzorgt het platformverkeer.",
+          "en": "Our DC APK connects locally to the bastion’s direct API using HTTPS with mutual TLS. The bastion handles platform traffic."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Eigen DC-APK",
+              "en": "Custom DC APK"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion\nDirecte API · mTLS",
+              "en": "Bastion\nDirect API · mTLS"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Private tunnel",
+              "en": "Private tunnel"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform-API",
+              "en": "Platform API"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "OEM AC",
+          "en": "OEM AC"
+        },
+        "text": {
+          "nl": "OCPP van OEM-AC-laders eindigt lokaal bij het bastion. Het cloudplatform ontvangt API-verkeer, geen rechtstreekse OCPP-verbinding van de lader.",
+          "en": "OEM AC OCPP terminates locally at the bastion. The cloud platform receives API traffic, not a direct charger OCPP connection."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "OEM AC\nLokale OCPP",
+              "en": "OEM AC\nLocal OCPP"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion\nProtocolbeëindiging",
+              "en": "Bastion\nProtocol termination"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Private tunnel",
+              "en": "Private tunnel"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform-API",
+              "en": "Platform API"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "nl": "Isolatie",
+          "en": "Isolation"
+        },
+        "text": {
+          "nl": "Het binnennetwerk heeft geen directe doorsturing naar internet. Het bastion bemiddelt toegestane communicatie; deze grens vervangt apparaatbeveiliging niet.",
+          "en": "The inside network has no direct forwarding to the Internet. The bastion mediates permitted communication; this boundary does not replace device security."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Apparaat op locatie",
+              "en": "On-site device"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion\nFirewall",
+              "en": "Bastion\nFirewall"
+            }
+          },
+          {
+            "icon": "stop",
+            "label": {
+              "nl": "Geen direct internetpad",
+              "en": "No direct Internet path"
+            }
+          }
+        ],
+        "blocked": true
+      }
+    ]
+  },
+  "security-protocols": {
+    "title": {
+      "nl": "Drie verschillende beveiligingsgrenzen",
+      "en": "Three distinct security boundaries"
+    },
+    "note": {
+      "nl": "Ondersteuning hangt af van apparaat en configuratie. Netwerkisolatie, transportversleuteling en autorisatie zijn afzonderlijke maatregelen.",
+      "en": "Support depends on equipment and configuration. Network isolation, transport encryption and authorisation are separate controls."
+    },
+    "steps": [
+      {
+        "icon": "account",
+        "label": {
+          "nl": "Apparaatidentiteit",
+          "en": "Device identity"
+        },
+        "text": {
+          "nl": "Wederzijdse TLS hoort bij de eigen APK-verbinding met de directe API. Dit label geldt niet automatisch voor andere lokale protocollen.",
+          "en": "Mutual TLS applies to the custom APK’s direct API connection. It does not automatically apply to other local protocols."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Eigen DC-APK",
+              "en": "Custom DC APK"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion\nDirecte API · mTLS",
+              "en": "Bastion\nDirect API · mTLS"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "Cloudtransport",
+          "en": "Cloud transport"
+        },
+        "text": {
+          "nl": "Het bastion initieert platform-API-verkeer via de private WireGuard-overlay. De tunnel gebruikt een onderliggende uplink; privé betekent niet fysiek losgekoppeld.",
+          "en": "The bastion initiates platform API traffic over the private WireGuard overlay. The tunnel uses an underlying uplink; private does not mean air-gapped."
+        },
+        "nodes": [
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion",
+              "en": "Bastion"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "WireGuard-overlay",
+              "en": "WireGuard overlay"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform-API",
+              "en": "Platform API"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Bestaande AC",
+          "en": "Existing AC"
+        },
+        "text": {
+          "nl": "OCPP 1.6J is alleen een uitzondering voor al aanwezige AC-laders van klanten. Een onversleutelde lokale verbinding wordt door isolatie niet alsnog end-to-end versleuteld.",
+          "en": "OCPP 1.6J is an exception only for existing customer-owned AC chargers. Isolation does not make an unencrypted local link end-to-end encrypted."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Bestaande AC\nOCPP 1.6J",
+              "en": "Existing AC\nOCPP 1.6J"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Lokale beëindiging",
+              "en": "Local termination"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform via API",
+              "en": "Platform via API"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "technical/network-requirements": {
+    "title": {
+      "nl": "Alle platformcommunicatie via het bastion",
+      "en": "Platform communication passes through the bastion"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Laadnetwerk",
+          "en": "Charging network"
+        },
+        "text": {
+          "nl": "Geef laders lokale verbinding met het bastion op het geïsoleerde laadnetwerk. Stel geen publieke OCPP-poort open.",
+          "en": "Provide local charger connectivity to the bastion on the isolated charging network. Do not expose a public OCPP port."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Laders",
+              "en": "Chargers"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Geïsoleerd locatienetwerk",
+              "en": "Isolated site network"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion",
+              "en": "Bastion"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "Uplink",
+          "en": "Uplink"
+        },
+        "text": {
+          "nl": "De uplink is voor de door het bastion geïnitieerde private verbinding. Gebruik de bij oplevering vastgelegde netwerkconfiguratie.",
+          "en": "The uplink supports the bastion-initiated private connection. Use the network configuration recorded at commissioning."
+        },
+        "nodes": [
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion",
+              "en": "Bastion"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Uitgaande private tunnel",
+              "en": "Outbound private tunnel"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform",
+              "en": "Platform"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Storing zoeken",
+          "en": "Investigate a fault"
+        },
+        "text": {
+          "nl": "Eén lader getroffen? Controleer de lokale verbinding. Hele locatie getroffen? Controleer de bastion-uplink. Houd de isolatie in stand.",
+          "en": "One charger affected? Check the local link. Entire site affected? Check the bastion uplink. Keep isolation in place."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Eén apparaat?",
+              "en": "One device?"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Locatiegrens",
+              "en": "Site boundary"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Uplink controleren",
+              "en": "Check uplink"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "technical/ocpp-overview": {
+    "title": {
+      "nl": "Nieuwe OCPP-laders, bestaande AC en eigen DC",
+      "en": "New OCPP chargers, existing AC and custom DC"
+    },
+    "note": {
+      "nl": "OCPP eindigt op locatie. Het cloudplatform heeft geen publiek OCPP-eindpunt voor laders.",
+      "en": "OCPP terminates on site. The cloud platform has no public charger OCPP endpoint."
+    },
+    "steps": [
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Nieuw: ≥ 2.0.1",
+          "en": "New: ≥ 2.0.1"
+        },
+        "text": {
+          "nl": "Voor elke OCPP-lader die we verkopen geldt minimaal OCPP 2.0.1. Nieuwe AC-modellen met 2.0.1 en Plug & Charge worden getest.",
+          "en": "Every OCPP charger we sell must support at least OCPP 2.0.1. New AC models with 2.0.1 and Plug & Charge are being tested."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "OEM AC\nLokale OCPP",
+              "en": "OEM AC\nLocal OCPP"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion\nProtocolbeëindiging",
+              "en": "Bastion\nProtocol termination"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Private tunnel",
+              "en": "Private tunnel"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform-API",
+              "en": "Platform API"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "tools",
+        "label": {
+          "nl": "Bestaand: 1.6J",
+          "en": "Existing: 1.6J"
+        },
+        "text": {
+          "nl": "Het bastion kan bestaande AC-laders van een klant via OCPP 1.6J integreren. Dit is een uitzondering voor bestaand bezit; we verkopen geen OCPP 1.6-laders.",
+          "en": "The bastion can integrate a customer’s existing AC chargers through OCPP 1.6J. This exception is for existing equipment; we do not sell OCPP 1.6 chargers."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Bestaande klant-AC\nOCPP 1.6J",
+              "en": "Existing customer AC\nOCPP 1.6J"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Lokaal bastion",
+              "en": "Local bastion"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform-API",
+              "en": "Platform API"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "Eigen DC: API",
+          "en": "Custom DC: API"
+        },
+        "text": {
+          "nl": "Onze eigen DC-laders gebruiken de directe API naar het bastion. Die route is geen OCPP 2.0.1-verbinding.",
+          "en": "Our custom DC chargers use the direct API to the bastion. That route is not an OCPP 2.0.1 connection."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Eigen DC-APK",
+              "en": "Custom DC APK"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion\nDirecte API · mTLS",
+              "en": "Bastion\nDirect API · mTLS"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "Private tunnel",
+              "en": "Private tunnel"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "Platform-API",
+              "en": "Platform API"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pandeneigenaren/ac-vs-dc-laders": {
+    "title": {
+      "nl": "Waar wordt AC omgezet naar DC?",
+      "en": "Where is AC converted to DC?"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "AC: in het voertuig",
+          "en": "AC: in the vehicle"
+        },
+        "text": {
+          "nl": "De AC-lader levert wisselstroom. De boordlader zet die om naar DC voor de voertuigbatterij; zijn capaciteit kan de snelheid begrenzen.",
+          "en": "The AC charger supplies alternating current. The on-board charger converts it to DC for the vehicle battery; its capacity can limit speed."
+        },
+        "nodes": [
+          {
+            "icon": "grid",
+            "label": {
+              "nl": "Net · AC",
+              "en": "Grid · AC"
+            }
+          },
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "AC-laadpunt",
+              "en": "AC charge point"
+            }
+          },
+          {
+            "icon": "car",
+            "label": {
+              "nl": "Boordlader\nAC → DC",
+              "en": "On-board charger\nAC → DC"
+            }
+          },
+          {
+            "icon": "battery",
+            "label": {
+              "nl": "Voertuigbatterij",
+              "en": "Vehicle battery"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "DC: in de lader",
+          "en": "DC: in the charger"
+        },
+        "text": {
+          "nl": "Bij een externe DC-snellader gebeurt de omzetting in de lader. Voertuig, laadtoestand en beschikbare locatieruimte blijven het tempo mede bepalen.",
+          "en": "At an external DC fast charger, conversion happens in the charger. Vehicle, state of charge and available site power still help determine speed."
+        },
+        "nodes": [
+          {
+            "icon": "grid",
+            "label": {
+              "nl": "Net · AC",
+              "en": "Grid · AC"
+            }
+          },
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "DC-snellader\nAC → DC",
+              "en": "DC fast charger\nAC → DC"
+            }
+          },
+          {
+            "icon": "plug",
+            "label": {
+              "nl": "CCS · DC",
+              "en": "CCS · DC"
+            }
+          },
+          {
+            "icon": "battery",
+            "label": {
+              "nl": "Voertuigbatterij",
+              "en": "Vehicle battery"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "plug-and-charge/what-is-pnc": {
+    "title": {
+      "nl": "Herkenning en contractcertificaten onderscheiden",
+      "en": "Distinguish recognition from contract certificates"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "EVCCID",
+          "en": "EVCCID"
+        },
+        "text": {
+          "nl": "De lader leest de voertuigidentiteit en koppelt die aan een account. Aparte goedkeuring en geldige laadrechten blijven nodig. EVCCID is geen cryptografisch identiteitsbewijs.",
+          "en": "The charger reads the vehicle identifier and links it to an account. Separate approval and valid charging permissions remain necessary. EVCCID is not cryptographic proof of identity."
+        },
+        "nodes": [
+          {
+            "icon": "car",
+            "label": {
+              "nl": "Voertuig · EVCCID",
+              "en": "Vehicle · EVCCID"
+            }
+          },
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Registratie op lader",
+              "en": "Enrol at charger"
+            }
+          },
+          {
+            "icon": "account",
+            "label": {
+              "nl": "Accounteigenaar\nkeurt goed",
+              "en": "Account owner\napproves"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "nl": "Contractcertificaat",
+          "en": "Contract certificate"
+        },
+        "text": {
+          "nl": "De certificaatvariant gebruikt certificaten en een keten van vertrouwen. Dat is een andere methode, met eigen voertuig-, contract- en interoperabiliteitsvereisten.",
+          "en": "The certificate variant uses certificates and a chain of trust. It is a different method with its own vehicle, contract and interoperability requirements."
+        },
+        "nodes": [
+          {
+            "icon": "car",
+            "label": {
+              "nl": "Voertuigcertificaat",
+              "en": "Vehicle certificate"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Vertrouwensketen",
+              "en": "Trust chain"
+            }
+          },
+          {
+            "icon": "account",
+            "label": {
+              "nl": "Contractautorisatie",
+              "en": "Contract authorisation"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "technical/iso-15118": {
+    "title": {
+      "nl": "Twee manieren van identificeren",
+      "en": "Two identification methods"
+    },
+    "note": {
+      "nl": "Huidige Stroomlijnen-herkenning gebruikt EVCCID. Het certificaatschema in dit artikel beschrijft een andere technologie.",
+      "en": "Current Stroomlijnen recognition uses EVCCID. The certificate sequence in this article describes a different technology."
+    },
+    "steps": [
+      {
+        "icon": "car",
+        "label": {
+          "nl": "EVCCID",
+          "en": "EVCCID"
+        },
+        "text": {
+          "nl": "De lader leest de voertuigidentiteit en koppelt die aan een account. Aparte goedkeuring en geldige laadrechten blijven nodig. EVCCID is geen cryptografisch identiteitsbewijs.",
+          "en": "The charger reads the vehicle identifier and links it to an account. Separate approval and valid charging permissions remain necessary. EVCCID is not cryptographic proof of identity."
+        },
+        "nodes": [
+          {
+            "icon": "car",
+            "label": {
+              "nl": "Voertuig · EVCCID",
+              "en": "Vehicle · EVCCID"
+            }
+          },
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Registratie op lader",
+              "en": "Enrol at charger"
+            }
+          },
+          {
+            "icon": "account",
+            "label": {
+              "nl": "Accounteigenaar\nkeurt goed",
+              "en": "Account owner\napproves"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "nl": "Contractcertificaat",
+          "en": "Contract certificate"
+        },
+        "text": {
+          "nl": "De certificaatvariant gebruikt certificaten en een keten van vertrouwen. Dat is een andere methode, met eigen voertuig-, contract- en interoperabiliteitsvereisten.",
+          "en": "The certificate variant uses certificates and a chain of trust. It is a different method with its own vehicle, contract and interoperability requirements."
+        },
+        "nodes": [
+          {
+            "icon": "car",
+            "label": {
+              "nl": "Voertuigcertificaat",
+              "en": "Vehicle certificate"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Vertrouwensketen",
+              "en": "Trust chain"
+            }
+          },
+          {
+            "icon": "account",
+            "label": {
+              "nl": "Contractautorisatie",
+              "en": "Contract authorisation"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pandeneigenaren/cpo-roaming-uitgelegd": {
+    "title": {
+      "nl": "Apparaatprotocol en roaming hebben andere rollen",
+      "en": "Device protocols and roaming have different roles"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "charger",
+        "label": {
+          "nl": "Lokaal laden",
+          "en": "Local charging"
+        },
+        "text": {
+          "nl": "De lader communiceert lokaal met het bastion: OEM-AC via OCPP, onze eigen DC via de directe API.",
+          "en": "The charger communicates locally with the bastion: OEM AC through OCPP, our custom DC through the direct API."
+        },
+        "nodes": [
+          {
+            "icon": "charger",
+            "label": {
+              "nl": "Laadpunt",
+              "en": "Charge point"
+            }
+          },
+          {
+            "icon": "shield",
+            "label": {
+              "nl": "Bastion",
+              "en": "Bastion"
+            }
+          },
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "CPO-platform",
+              "en": "CPO platform"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "network",
+        "label": {
+          "nl": "Roaming",
+          "en": "Roaming"
+        },
+        "text": {
+          "nl": "Bij een afgesproken roamingkoppeling communiceren CPO en eMSP via OCPI. Dat is geen apparaatverbinding; roaming staat bij ons standaard uit.",
+          "en": "With an agreed roaming connection, the CPO and eMSP communicate through OCPI. This is not a device connection; our roaming is off by default."
+        },
+        "nodes": [
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "CPO",
+              "en": "CPO"
+            }
+          },
+          {
+            "icon": "network",
+            "label": {
+              "nl": "OCPI",
+              "en": "OCPI"
+            }
+          },
+          {
+            "icon": "account",
+            "label": {
+              "nl": "eMSP",
+              "en": "eMSP"
+            }
+          }
+        ]
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Afrekenen",
+          "en": "Settlement"
+        },
+        "text": {
+          "nl": "In het roamingmodel rekent de CPO met de eMSP af, en factureert de eMSP aan de bestuurder. Controleer dekking en tarief vooraf.",
+          "en": "In the roaming model, the CPO settles with the eMSP, which invoices the driver. Check coverage and tariff beforehand."
+        },
+        "nodes": [
+          {
+            "icon": "cloud",
+            "label": {
+              "nl": "CPO",
+              "en": "CPO"
+            }
+          },
+          {
+            "icon": "invoice",
+            "label": {
+              "nl": "eMSP-factuur",
+              "en": "eMSP invoice"
+            }
+          },
+          {
+            "icon": "car",
+            "label": {
+              "nl": "Bestuurder",
+              "en": "Driver"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "title": {
+      "nl": "Kies de uitleg die bij uw vraag past",
+      "en": "Choose the guide for your question"
+    },
+    "note": {
+      "nl": "Vereenvoudigde uitleg. De voorwaarden en details staan in het artikel.",
+      "en": "Simplified explanation. Conditions and details are covered in the article."
+    },
+    "steps": [
+      {
+        "icon": "plug",
+        "label": {
+          "nl": "Laden starten",
+          "en": "Start charging"
+        },
+        "text": {
+          "nl": "Bekijk de stappen bij de lader, van aansluiten en toestemming tot veilig stoppen.",
+          "en": "See the steps at the charger, from connection and permission to stopping safely."
+        },
+        "href": "getting-started/first-session"
+      },
+      {
+        "icon": "car",
+        "label": {
+          "nl": "Herkenning",
+          "en": "Recognition"
+        },
+        "text": {
+          "nl": "Controleer registratie, EVCCID en afzonderlijke goedkeuring bij problemen met automatisch starten.",
+          "en": "Check enrolment, EVCCID and separate approval if automatic starting fails."
+        },
+        "href": "plug-and-charge/troubleshooting"
+      },
+      {
+        "icon": "meter",
+        "label": {
+          "nl": "Langzaam laden",
+          "en": "Slow charging"
+        },
+        "text": {
+          "nl": "Bekijk hoe voertuiglimieten en beschikbare locatieruimte het laadvermogen bepalen.",
+          "en": "See how vehicle limits and available site capacity determine charging power."
+        },
+        "href": "energie/ems"
+      },
+      {
+        "icon": "invoice",
+        "label": {
+          "nl": "Kosten",
+          "en": "Costs"
+        },
+        "text": {
+          "nl": "Volg de geleverde kWh naar tarief en factuurcontrole.",
+          "en": "Follow delivered kWh through tariffs and invoice checks."
+        },
+        "href": "klantportaal/invoicing"
+      }
+    ]
+  }
+}

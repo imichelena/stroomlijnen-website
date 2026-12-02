@@ -5,6 +5,8 @@ description: What you see and can do in the Stroomlijnen Customer Portal — das
 keywords: [Customer Portal, dashboard, portal.stroomlijnen.nl, sessions, invoices, roles]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # The Customer Portal
 
 The Customer Portal is the web environment in which you can see what is happening at your site(s) and where you manage your fleet and costs.
@@ -16,6 +18,8 @@ You receive access during onboarding; there is no self-registration. That way we
 :::note About the section names
 The layout of the portal changes over time and can differ per account. The names below are descriptive, not exact button labels. Sign in at [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl) for the current layout, or ask your account manager.
 :::
+
+<ArticleVisual topic="klantportaal/overview" locale="en" />
 
 ## The sections
 

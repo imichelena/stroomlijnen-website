@@ -5,9 +5,13 @@ description: Stapsgewijze uitleg van een laadsessie bij een Stroomlijnen-lader â
 keywords: [eerste laadsessie, CCS2, RFID, Plug and Charge, laden vrachtwagen]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Uw eerste laadsessie
 
 Of u vlootbeheerder bent die alles inricht of chauffeur die voor het eerst bij de lader staat: hier staat wat er gebeurt.
+
+<ArticleVisual topic="getting-started/first-session" locale="nl" />
 
 ## Voordat u aankomt
 

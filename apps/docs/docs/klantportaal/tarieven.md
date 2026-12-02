@@ -5,9 +5,13 @@ description: Waar een kWh-tarief bij laden uit bestaat, waarom het per locatie v
 keywords: [tarief, kWh-prijs, energiebelasting, nettarieven, cultuurtarief, ERE]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Tariefopbouw
 
 Een kWh-tarief bij een laadpunt is geen willekeurig getal. Het is de som van een paar componenten, en het helpt om ze te kennen — zeker als u tarieven van aanbieders vergelijkt.
+
+<ArticleVisual topic="klantportaal/tarieven" locale="nl" />
 
 ## De componenten
 

@@ -5,9 +5,13 @@ description: The difference between alternating current and direct current charg
 keywords: [AC charger, DC charger, alternating current, direct current, CCS2, Type 2, charging capacity, MCS]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # AC and DC chargers explained
 
 There are two ways to charge an electric vehicle, and the difference lies in one place: **where the conversion from alternating current to direct current takes place.**
+
+<ArticleVisual topic="pandeneigenaren/ac-vs-dc-laders" locale="en" />
 
 ## The principle
 

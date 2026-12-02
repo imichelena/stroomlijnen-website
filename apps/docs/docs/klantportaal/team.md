@@ -5,9 +5,13 @@ description: Wie krijgt toegang tot het Klantportaal, met welke rol, en hoe u to
 keywords: [team, rollen, gebruikers, toegang, rechten, owner, manager, viewer]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Team en rollen
 
 Laadgegevens zijn bedrijfsgegevens. Geef mensen daarom niet meer toegang dan ze nodig hebben.
+
+<ArticleVisual topic="klantportaal/team" locale="nl" />
 
 ## De rollen
 

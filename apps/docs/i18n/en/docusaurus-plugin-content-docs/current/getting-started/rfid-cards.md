@@ -5,9 +5,13 @@ description: How charging cards work at Stroomlijnen, how you request them, link
 keywords: [RFID card, charging card, NL*STM, requesting a card, blocking a card, Customer Portal]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # RFID cards
 
 An RFID card is the simplest fallback option: tap and charge. At Stroomlijnen you mainly use a card as a **backup** alongside automatic vehicle recognition, or for vehicles that cannot (yet) be recognised automatically.
+
+<ArticleVisual topic="getting-started/rfid-cards" locale="en" />
 
 ## How it works
 

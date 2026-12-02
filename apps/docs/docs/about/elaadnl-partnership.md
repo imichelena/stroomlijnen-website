@@ -5,6 +5,8 @@ description: Waarom we de standaarden van ElaadNL en de Open Charge Alliance vol
 keywords: [ElaadNL, OCPP, OCPI, ISO 15118, standaarden, interoperabiliteit, Open Charge Alliance]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # ElaadNL en open standaarden
 
 De laadsector draait op open standaarden. Wij volgen die standaarden en de richtlijnen die in Nederland door [ElaadNL](https://elaad.nl) en internationaal door de **Open Charge Alliance** worden onderhouden — niet omdat het verplicht is, maar omdat het de enige manier is om niet vast te lopen in een eigen ecosysteem.
@@ -12,6 +14,8 @@ De laadsector draait op open standaarden. Wij volgen die standaarden en de richt
 :::note Over "partnerschap"
 Wij zijn geen deelnemer aan ElaadNL-programma's en hebben geen formele partnerschapsovereenkomst met ElaadNL. Wat we doen is hun **publicaties en standaarden volgen** en onze implementaties daaraan toetsen. De vorige versie van deze pagina suggereerde meer dan dat; dat is gecorrigeerd.
 :::
+
+<ArticleVisual topic="about/elaadnl-partnership" locale="nl" />
 
 ## Wat ElaadNL doet
 
@@ -44,9 +48,9 @@ Daarom testen we elke combinatie van lader, firmware en voertuig voordat we iets
 
 ## Netbewust laden en GACS
 
-ElaadNL onderzoekt al jaren hoe laden het net beïnvloedt en hoe je dat spreidt. Die kennis landt in Nederland onder meer in **GACS** (Generic Adaptive Charging Specification), een specificatie waarmee een netbeheerder of aggregator signalen kan afgeven over beschikbare netcapaciteit.
+ElaadNL onderzoekt hoe laden het elektriciteitsnet beïnvloedt en hoe de vraag kan worden gespreid. Die kennis helpt bij keuzes voor netbewust laden.
 
-Onze energiebeheersystemen zijn in staat om op zulke signalen te reageren — het is dezelfde logica als het per-fase budget dat we al gebruiken. Zie [Wat doet een EMS?](/docs/energie/ems).
+In de Nederlandse gebouwregelgeving betekent **GACS** **gebouwautomatiserings- en controlesysteem**. Het is geen naam voor een generiek adaptief laadprotocol. Een EMS kan bijdragen aan energiecoördinatie, maar naleving hangt af van de complete gebouwinstallatie en de ingeschakelde functies. Zie de [GACS-uitleg van RVO](https://www.rvo.nl/onderwerpen/wetten-en-regels-gebouwen/epbd-iii/systeemeisen-technische-bouwsystemen/gacs) en [Wat doet een EMS?](/docs/energie/ems).
 
 ## Verder lezen
 

@@ -20,6 +20,7 @@ function FigureHeader({eyebrow, model}: {eyebrow:string; model:string}) {
 }
 
 const capacityPreview = [20, 75, capacityLimits.maxBuildingKw, 45];
+const architecturePreview = [1, 2, 0];
 const dayPreview = [{period:2, storage:true}, {period:2, storage:false}, {period:0, storage:true}, {period:1, storage:false}, {period:1, storage:true}];
 
 const comparisonScaleKw = capacityLimits.maxBuildingKw + capacityLimits.requestedChargingKw;
@@ -214,17 +215,23 @@ export function DayFlow({locale}: EnergyVisualProps = {}) {
 }
 
 export function ControlArchitecture({locale}: EnergyVisualProps = {}) {
- const {id,t}=useVisual(locale);
+ const {id,t,en}=useVisual(locale);
+ const [activeLayer,setActiveLayer]=useState(0);
+ const discovery=useDiscovery(architecturePreview,setActiveLayer);
  const controllerImage = useBaseUrl('/img/ems-edge-e410.webp');
  const c=t.architecture;
- return <figure className={styles.visual} aria-labelledby={`${id}-caption`}>
+ return <figure ref={discovery.root} className={styles.visual} aria-labelledby={`${id}-caption`} data-control-architecture="true">
   <FigureHeader eyebrow={c.eyebrow} model={c.model}/>
+  <DiscoveryCue state={discovery.state} stop={discovery.stop} en={en}/>
   <div className={styles.architectureContext}>
    <div className={styles.contextImage}><img src={controllerImage} width={1536} height={1024} alt={c.imageAlt} loading="lazy" decoding="async"/></div>
    <div className={styles.contextCopy}><span>{c.contextLabel}</span><h4>{c.contextTitle}</h4><p>{c.contextText}</p></div>
   </div>
   <div className={styles.architectureLayers}>
-   {c.layerTitles.map((title,layer)=><section className={styles.architectureLayer} data-layer={layer} aria-labelledby={`${id}-layer-${layer}`} key={title}>
+   <div className={styles.layerSelectors} role="group" aria-label={en?'Explore each layer':'Bekijk elke laag'}>
+    {c.layerTitles.map((title,layer)=><button type="button" aria-pressed={activeLayer===layer} onClick={()=>{discovery.stop();setActiveLayer(layer);}} key={title}>{title}</button>)}
+   </div>
+   {c.layerTitles.map((title,layer)=><section className={styles.architectureLayer} data-layer={layer} data-active={activeLayer===layer} aria-labelledby={`${id}-layer-${layer}`} key={title}>
     <div className={styles.layerHeading}><h4 id={`${id}-layer-${layer}`}>{title}</h4><p>{c.layerDescriptions[layer]}</p></div>
     <div className={styles.layerFlow}>
      {c.nodes[layer].map(([label,note],index)=><React.Fragment key={label}>

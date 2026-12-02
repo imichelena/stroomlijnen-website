@@ -5,9 +5,13 @@ description: How to get charging data out of the Customer Portal, what can be do
 keywords: [API, link, export, CSV, OCPI, integration, accounting, ERP]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Integrations and data export
 
 Your charging data is yours. There are three levels at which you can use it, from simple to technical.
+
+<ArticleVisual topic="technical/integration" locale="en" />
 
 ## 1. Exporting from the Customer Portal
 

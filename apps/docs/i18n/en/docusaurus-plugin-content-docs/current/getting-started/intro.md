@@ -5,6 +5,8 @@ description: Introduction to Stroomlijnen — a Dutch CPO and eMSP that installs
 keywords: [Stroomlijnen, CPO, eMSP, electric charging, trucks, grid congestion, energy storage]
 ---
 
+import {ControlArchitecture} from '@site/src/components/EnergyVisuals';
+
 # What is Stroomlijnen?
 
 Stroomlijnen B.V. is a Dutch **Charge Point Operator (CPO)** and **e-Mobility Service Provider (eMSP)**. We install charging infrastructure at locations that already have a large electricity connection — theatres, cultural institutions, hotels and businesses — and make sure that connection can also be used to charge vehicles without the building running into problems.
@@ -18,6 +20,8 @@ A charge point connects a vehicle to your site’s energy system. Power manageme
 Our approach divides these responsibilities between the cloud, an on-site gateway (the bastion) and charger software. The EMS manages available power; network and access controls protect communication and operation. Capabilities depend on the device and site configuration.
 
 Start with the overall system below. The [architecture and security boundaries](/en/docs/security/architecture) are explained separately, with diagrams.
+
+<ControlArchitecture locale="en" />
 
 ## Where we come from
 

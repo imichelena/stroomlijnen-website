@@ -5,6 +5,8 @@ description: What OCPP is, which versions exist, what it can and cannot do, and 
 keywords: [OCPP, OCPP 1.6, OCPP 2.0.1, CSMS, charge point protocol, smart charging, Open Charge Alliance]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # OCPP — the protocol between charger and back-end
 
 :::info Stroomlijnen policy for new and existing chargers
@@ -18,6 +20,8 @@ keywords: [OCPP, OCPP 1.6, OCPP 2.0.1, CSMS, charge point protocol, smart chargi
 **OCPP (Open Charge Point Protocol)** is the open standard with which a charging point communicates with the management system — the **CSMS** (Charging Station Management System). It is the reason you can change operator without replacing the chargers.
 
 OCPP is maintained by the **Open Charge Alliance (OCA)** and is free to use.
+
+<ArticleVisual topic="technical/ocpp-overview" locale="en" />
 
 ## What OCPP handles
 

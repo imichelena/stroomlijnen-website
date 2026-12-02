@@ -5,7 +5,11 @@ description: Answers to the questions we get most often about charging with Stro
 keywords: [FAQ, frequently asked questions, charging, tariffs, roaming, Plug and Charge, grid congestion]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Frequently asked questions
+
+<ArticleVisual topic="faq" locale="en" />
 
 ## General
 

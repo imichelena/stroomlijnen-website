@@ -5,9 +5,13 @@ description: Voertuig aanmelden op het laadscherm met een accountgebonden pas, E
 keywords: [automatische herkenning instellen, EVCCID, voertuig aanmelden, koppelen]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Automatische herkenning instellen
 
 Stroomlijnen gebruikt bij ondersteunde DC-laders **EVCCID: het MAC-adres van de voertuigcommunicatiecontroller**. De lader leest dit bij het aansluiten uit. Een VIN of kenteken invoeren in het portaal activeert deze herkenning niet. Dit is geen authenticatie met ISO 15118-contractcertificaten.
+
+<ArticleVisual topic="plug-and-charge/setup-guide" locale="nl" />
 
 ## Voorbereiden
 

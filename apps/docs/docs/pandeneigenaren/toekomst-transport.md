@@ -5,6 +5,8 @@ description: Wat de cijfers zeggen over elektrificatie van logistiek in Nederlan
 keywords: [elektrische trucks, elektrificatie, prognose, ElaadNL, zero-emissie, laadinfrastructuur]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Toekomst van elektrisch vrachtvervoer
 
 Deze pagina vat samen wat er bekend is over de elektrificatie van logistiek in Nederland. De cijfers komen uit publiek onderzoek; waar ze een peildatum hebben, staat die erbij.
@@ -12,6 +14,8 @@ Deze pagina vat samen wat er bekend is over de elektrificatie van logistiek in N
 :::note Bron en houdbaarheid
 De onderstaande cijfers zijn ontleend aan de **ElaadNL Outlook Logistiek** (versie 2025) en aan RVO/CBS-publicaties. Dit soort prognoses wordt jaarlijks herzien. Gebruik ze als richting, niet als vaststaand feit, en raadpleeg de actuele publicatie op [elaad.nl](https://elaad.nl) voordat u ze in een businesscase gebruikt.
 :::
+
+<ArticleVisual topic="pandeneigenaren/toekomst-transport" locale="nl" />
 
 ## Waar we staan
 

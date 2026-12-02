@@ -5,9 +5,13 @@ description: De rollen in de laadsector, het verschil tussen OCPP en OCPI, hoe r
 keywords: [CPO, eMSP, roaming, OCPI, OCPP, hub, Gireve, Hubject, IDRO, AFIR]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # CPO, eMSP en roaming uitgelegd
 
 De laadsector heeft zijn eigen jargon. Deze pagina zet de rollen en protocollen op een rij, en vertelt daarna eerlijk wat Stroomlijnen doet — want daarover bestaat veel verwarring.
+
+<ArticleVisual topic="pandeneigenaren/cpo-roaming-uitgelegd" locale="nl" />
 
 ## De twee rollen
 

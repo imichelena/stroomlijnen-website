@@ -5,6 +5,8 @@ description: Why we follow the standards of ElaadNL and the Open Charge Alliance
 keywords: [ElaadNL, OCPP, OCPI, ISO 15118, standards, interoperability, Open Charge Alliance]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # ElaadNL and open standards
 
 The charging sector runs on open standards. We follow those standards and the guidelines maintained in the Netherlands by [ElaadNL](https://elaad.nl) and internationally by the **Open Charge Alliance** — not because it is mandatory, but because it is the only way not to get stuck in an ecosystem of our own.
@@ -12,6 +14,8 @@ The charging sector runs on open standards. We follow those standards and the gu
 :::note About "partnership"
 We are not a participant in ElaadNL programmes and have no formal partnership agreement with ElaadNL. What we do is **follow their publications and standards** and test our implementations against them. The previous version of this page suggested more than that; that has been corrected.
 :::
+
+<ArticleVisual topic="about/elaadnl-partnership" locale="en" />
 
 ## What ElaadNL does
 
@@ -44,9 +48,9 @@ That is why we test every combination of charger, firmware and vehicle before we
 
 ## Grid-aware charging and GACS
 
-ElaadNL has been researching for years how charging affects the grid and how to spread it. In the Netherlands, that knowledge lands among other things in **GACS** (Generic Adaptive Charging Specification), a specification with which a grid operator or aggregator can issue signals about available grid capacity.
+ElaadNL studies how charging affects the electricity grid and how demand can be spread. This supports informed choices about grid-aware charging.
 
-Our energy management systems are able to respond to such signals — it is the same logic as the per-phase budget we already use. See [What does an EMS do?](/en/docs/energie/ems).
+In Dutch building legislation, **GACS** means **gebouwautomatiserings- en controlesysteem** (building automation and control system). It is not the name of a generic adaptive charging protocol. An EMS can contribute to energy coordination, but compliance depends on the complete building installation and its enabled functions. See [RVO’s GACS guidance](https://www.rvo.nl/onderwerpen/wetten-en-regels-gebouwen/epbd-iii/systeemeisen-technische-bouwsystemen/gacs) and [What does an EMS do?](/en/docs/energie/ems).
 
 ## Further reading
 

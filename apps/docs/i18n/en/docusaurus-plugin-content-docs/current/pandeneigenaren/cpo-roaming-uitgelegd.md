@@ -5,9 +5,13 @@ description: The roles in the charging sector, the difference between OCPP and O
 keywords: [CPO, eMSP, roaming, OCPI, OCPP, hub, Gireve, Hubject, IDRO, AFIR]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # CPO, eMSP and roaming explained
 
 The charging sector has its own jargon. This page sets out the roles and protocols, and then honestly explains what Stroomlijnen does — because there is a lot of confusion about that.
+
+<ArticleVisual topic="pandeneigenaren/cpo-roaming-uitgelegd" locale="en" />
 
 ## The two roles
 

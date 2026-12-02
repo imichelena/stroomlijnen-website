@@ -5,9 +5,13 @@ description: Het lokale laadnetwerk, de uplink van het bastion en het onderzoeke
 keywords: [netwerkvereisten, firewall, VLAN, DHCP, DNS, NTP, laadpaal offline, connectiviteit]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Netwerkvereisten voor een laadlocatie
 
 **Stroomlijnen heeft geen publiek OCPP-eindpunt.** Voorzie de regelaar op locatie (het bastion) van een uplink. De laders communiceren op het geïsoleerde locatienetwerk. Het bastion opent de private verbinding naar het platform.
+
+<ArticleVisual topic="technical/network-requirements" locale="nl" />
 
 ## Connectiviteit
 

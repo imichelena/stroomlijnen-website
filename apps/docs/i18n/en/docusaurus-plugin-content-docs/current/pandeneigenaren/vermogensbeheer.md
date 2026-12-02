@@ -5,9 +5,13 @@ description: Connection capacity, contracted capacity, per-phase ceilings, peak 
 keywords: [connection capacity, GTV, contracted capacity, peak shaving, load management, upgrade, kVA]
 ---
 
+import {CapacityExplorer} from '@site/src/components/EnergyVisuals';
+
 # Capacity management and grid connection
 
 Before you install charging points, you need to know how much capacity you have and who uses it. This page explains the concepts and the calculation errors that are often made.
+
+<CapacityExplorer locale="en" />
 
 ## Two numbers, one misunderstanding
 

@@ -5,6 +5,8 @@ description: How to prepare the conversation with the building owner, municipali
 keywords: [municipality, insurer, permission, liability, fire safety, building owner]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Municipality and insurer
 
 Two parties on which a charging project can founder: the **building owner** (often the municipality, if you rent) and the **insurer**. Both conversations go better if you do not make claims you cannot substantiate.
@@ -12,6 +14,8 @@ Two parties on which a charging project can founder: the **building owner** (oft
 :::warning A warning in advance
 This page contains arguments, not guarantees. Whether your insurer agrees depends on your policy, your building and your installation. Never say "this will not lead to a premium increase" on behalf of your insurer — only your insurer knows that.
 :::
+
+<ArticleVisual topic="pandeneigenaren/gemeente-verzekeraar" locale="en" />
 
 ## The building owner
 

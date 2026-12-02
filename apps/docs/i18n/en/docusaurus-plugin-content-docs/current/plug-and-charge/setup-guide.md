@@ -5,9 +5,13 @@ description: Enrol a vehicle on the charger screen with an account-linked card, 
 keywords: [setting up automatic recognition, EVCCID, registering a vehicle, linking]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Setting up automatic recognition
 
 At supported DC chargers, Stroomlijnen uses **EVCCID: the MAC address of the vehicle communication controller**. The charger reads it when the vehicle is connected. Entering a VIN or registration number in the portal does not activate this recognition. This is not authentication using ISO 15118 contract certificates.
+
+<ArticleVisual topic="plug-and-charge/setup-guide" locale="en" />
 
 ## Preparation
 

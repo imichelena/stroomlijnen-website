@@ -5,9 +5,13 @@ description: Inpluggen en laden zonder pas of app — wat Plug & Charge is, welk
 keywords: [Plug and Charge, automatische herkenning, inpluggen, laden zonder pas, EVCCID]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Wat is Plug & Charge?
 
 Automatische herkenning kan laden zonder pas of app bij iedere volgende sessie mogelijk maken. Daarvoor moeten herkenning én autorisatie slagen. Alleen een kabel aansluiten garandeert geen start.
+
+<ArticleVisual topic="plug-and-charge/what-is-pnc" locale="nl" />
 
 ## Twee verschillende technieken
 

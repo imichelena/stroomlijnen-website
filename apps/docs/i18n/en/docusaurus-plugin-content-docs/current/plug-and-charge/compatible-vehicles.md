@@ -5,9 +5,13 @@ description: What compatibility depends on, how to check it for your vehicle, an
 keywords: [compatibility, CCS2, ISO 15118, Plug and Charge vehicles, EVCCID, brands]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Which vehicles can use this?
 
 **Being able to charge** and **being recognised automatically** are different questions. A matching connector is no guarantee of automatic recognition or a successful charging session.
+
+<ArticleVisual topic="plug-and-charge/compatible-vehicles" locale="en" />
 
 ## Charging with a cable
 

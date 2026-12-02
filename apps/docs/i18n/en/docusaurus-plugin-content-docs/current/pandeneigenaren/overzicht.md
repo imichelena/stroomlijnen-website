@@ -5,9 +5,13 @@ description: Why locations with a large connection are interesting for charging,
 keywords: [charging point installation, theatre, hotel, property owner, CPO, grid connection]
 ---
 
+import {CapacityExplorer} from '@site/src/components/EnergyVisuals';
+
 # Installing charging points at your location
 
 You have space, a large electricity connection and a car park that stands empty for part of the day. We make sure charging can happen there — and that the building does not suffer for it.
+
+<CapacityExplorer locale="en" />
 
 ## Why your location is interesting
 

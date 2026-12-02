@@ -5,11 +5,15 @@ description: Practical guide for drivers going on tour with an electric vehicle.
 keywords: [electric touring, driver, range, OBC, charging strategy, fast charger, truck, van]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Electric touring — what you need to know
 
 A practical guide for drivers going on tour with an electric vehicle. The core rule is simple: **charge when you are standing still, not when you are driving**.
 
 ---
+
+<ArticleVisual topic="chauffeurs/elektrisch-touren" locale="en" />
 
 ## The vehicle
 

@@ -5,9 +5,13 @@ description: Hoe u als locatie-eigenaar aan laadpunten verdient, welke contractv
 keywords: [verdienmodel, opbrengst, contractvorm, ERE, Cultuurfonds, passief inkomen, capaciteitsverhuur]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Verdienmodel
 
 Aan laden kan een locatie verdienen. Hoeveel, en op welke manier, hangt af van de contractvorm. Er zijn drie gangbare modellen — en ze verschillen niet alleen in opbrengst maar ook in **wie de risico's draagt**.
+
+<ArticleVisual topic="pandeneigenaren/verdienmodel" locale="nl" />
 
 ## De drie modellen
 

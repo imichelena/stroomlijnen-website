@@ -5,13 +5,17 @@ description: De weg van kabel naar kWh — CCS-communicatie, ISO 15118, identifi
 keywords: [Plug and Charge werking, ISO 15118, CCS, PLC, identificatie, autorisatie, EMAID]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Hoe Plug & Charge technisch werkt
 
 Deze pagina legt uit wat er gebeurt tussen inpluggen en stroom. Voor de diepere protocoluitleg: zie [ISO 15118 verdieping](/docs/technical/iso-15118).
 
+<ArticleVisual topic="plug-and-charge/how-it-works" locale="nl" />
+
 ## Eerst: de kabel doet meer dan stroom
 
-Een CCS-stekker heeft naast de stroompennen twee hulpcontacten. Via de **Control Pilot** (CP) meldt het voertuig dat het is aangesloten en hoeveel stroom het aankan. Bij DC-laden komt daar **Power Line Communication (PLC)** bij: data over dezelfde aders als de stroom.
+Een CCS-stekker heeft naast de stroompennen twee hulpcontacten. Via de **Control Pilot** (CP) meldt het voertuig dat het is aangesloten en hoeveel stroom het aankan. Bij DC-laden komt daar **Power Line Communication (PLC)** bij: data via het Control Pilot-pad van de laadkabel, niet via de DC-vermogensaders.
 
 Die datalaag is wat Plug & Charge mogelijk maakt. Zonder PLC geen gesprek, en dus geen automatische identificatie.
 
@@ -20,21 +24,21 @@ Die datalaag is wat Plug & Charge mogelijk maakt. Zonder PLC geen gesprek, en du
 ```mermaid
 sequenceDiagram
     participant EV as Voertuig
-    participant EVSE as Lader
-    participant CSMS as Backend
-
-    EV->>EVSE: kabel aangesloten (CP-signaal)
-    EVSE->>EV: PLC-verbinding opzetten
-    EVSE->>EV: SLAC — welke lader is dit?
-    EV->>EVSE: protocolonderhandeling
-    EV->>EVSE: sessie starten
-    EVSE->>EV: welke diensten?
-    EV->>EVSE: identificatie (voertuig of contractcertificaat)
-    EVSE->>CSMS: autorisatieverzoek
-    CSMS->>EVSE: geaccepteerd + budget/limiet
-    EV->>EVSE: laadparameters
-    EVSE->>EV: stroom loopt
+    participant DC as Stroomlijnen DC-lader
+    participant B as Lokaal bastion / EMS
+    participant P as Platform
+    EV->>DC: Fysieke aansluiting
+    DC->>EV: PLC / SLAC en protocolonderhandeling
+    EV->>DC: Voertuigidentiteit (EVCCID)
+    DC->>B: Autorisatieverzoek via directe API
+    B->>P: Toestemming controleren via private locatieverbinding
+    P->>B: Autorisatieresultaat
+    B->>DC: Resultaat en lokaal bepaalde vermogenslimiet
+    DC->>EV: Laadparameters afspreken
+    Note over EV,DC: Energie stroomt alleen bij toestemming en geschikte laadvoorwaarden
 ```
+
+Dit vereenvoudigde schema toont een online sessie op onze eigen DC-lader. Het is geen certificaatgebaseerde Plug & Charge. Het lokale autorisatiebeleid bepaalt of een nieuwe sessie mag starten bij een platformonderbreking.
 
 In gewone taal:
 

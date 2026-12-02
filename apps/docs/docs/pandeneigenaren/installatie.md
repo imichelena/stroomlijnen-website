@@ -5,9 +5,13 @@ description: Het echte traject bij het plaatsen van laadinfrastructuur — wat e
 keywords: [installatie, traject, doorlooptijd, SPRILA, vergunning, inbedrijfname, productietijd]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Van beslissing tot eerste laadsessie
 
 Een laadpunt plaatsen is geen installatie van een paar dagen; het is een traject met een lange levertijd. Reken realistisch op **vier tot zes maanden** van eerste gesprek tot eerste sessie. Wie hier acht weken belooft, heeft nog nooit een laadpaal uit Azië laten komen.
+
+<ArticleVisual topic="pandeneigenaren/installatie" locale="nl" />
 
 ## Het traject
 

@@ -5,9 +5,13 @@ description: Plugging in and charging without a card or app — what Plug & Char
 keywords: [Plug and Charge, automatic recognition, plugging in, charging without a card, EVCCID]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # What is Plug & Charge?
 
 Automatic recognition can make charging without a card or app possible on subsequent sessions. Both recognition and authorisation must succeed. Connecting a cable alone does not guarantee a start.
+
+<ArticleVisual topic="plug-and-charge/what-is-pnc" locale="en" />
 
 ## Two different technologies
 

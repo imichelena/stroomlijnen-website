@@ -5,7 +5,11 @@ description: Antwoorden op de vragen die we het vaakst krijgen over laden bij St
 keywords: [FAQ, veelgestelde vragen, laden, tarieven, roaming, Plug and Charge, netcongestie]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Veelgestelde vragen
+
+<ArticleVisual topic="faq" locale="nl" />
 
 ## Algemeen
 

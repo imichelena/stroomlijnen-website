@@ -5,9 +5,13 @@ description: Site networking for local chargers, the bastion uplink and troubles
 keywords: [network requirements, firewall, VLAN, DHCP, DNS, NTP, charge point offline, connectivity]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Network requirements for a charging site
 
 **Stroomlijnen has no public OCPP endpoint.** Provide connectivity for the on-site controller (the bastion). Chargers communicate on the isolated site network. The bastion initiates the private connection to the platform.
+
+<ArticleVisual topic="technical/network-requirements" locale="en" />
 
 ## Connectivity
 

@@ -5,9 +5,13 @@ description: How the monthly invoice is structured, what it contains, how to che
 keywords: [invoice, invoicing, kWh tariff, VAT, session details, disputing an invoice]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Invoicing
 
 You pay for **energy**, not for sessions or time. That is the entire tariff model, and it is deliberately simple: one tariff per kWh per site, laid down in your agreement.
+
+<ArticleVisual topic="klantportaal/invoicing" locale="en" />
 
 ## What the invoice consists of
 

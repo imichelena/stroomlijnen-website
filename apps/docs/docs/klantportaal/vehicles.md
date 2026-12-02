@@ -5,9 +5,13 @@ description: Voertuigadministratie, EVCCID-aanmelding op de lader, afzonderlijke
 keywords: [voertuigen, VIN, kenteken, laadpas, RFID, kostenplaats, voertuiggroep]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Voertuigen en laadpassen
 
 Voor automatische herkenning zijn een vastgelegde voertuigidentifier en geldige toestemming nodig. Administratieve voertuiggegevens alleen zijn daarvoor niet voldoende.
+
+<ArticleVisual topic="klantportaal/vehicles" locale="nl" />
 
 ## Een voertuig aanmelden voor automatische herkenning
 

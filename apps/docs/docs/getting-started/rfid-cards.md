@@ -5,9 +5,13 @@ description: Hoe laadpassen bij Stroomlijnen werken, hoe u ze aanvraagt, aan een
 keywords: [RFID-pas, laadpas, NL*STM, pas aanvragen, pas blokkeren, Klantportaal]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # RFID-passen
 
 Een RFID-pas is de eenvoudigste terugvaloptie: tikken en laden. Bij Stroomlijnen gebruikt u een pas vooral als **reserve** naast automatische voertuigherkenning, of voor voertuigen die (nog) niet automatisch herkend kunnen worden.
+
+<ArticleVisual topic="getting-started/rfid-cards" locale="nl" />
 
 ## Hoe het werkt
 

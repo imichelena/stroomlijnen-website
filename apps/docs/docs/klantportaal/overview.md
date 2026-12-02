@@ -5,6 +5,8 @@ description: Wat u ziet en kunt doen in het Stroomlijnen Klantportaal — dashbo
 keywords: [Klantportaal, dashboard, portal.stroomlijnen.nl, sessies, facturen, rollen]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Het Klantportaal
 
 Het Klantportaal is de webomgeving waarin u ziet wat er op uw locatie(s) gebeurt en waar u uw vloot en kosten beheert.
@@ -16,6 +18,8 @@ U krijgt toegang tijdens de onboarding; er is geen zelfregistratie. Zo voorkomen
 :::note Over de namen van de onderdelen
 De indeling van het portaal verandert en kan per account verschillen. De namen hieronder zijn beschrijvend bedoeld, niet als exacte knopnamen. Log in op [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl) voor de actuele indeling, of vraag het uw accountmanager.
 :::
+
+<ArticleVisual topic="klantportaal/overview" locale="nl" />
 
 ## De onderdelen
 

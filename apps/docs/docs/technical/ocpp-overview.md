@@ -5,6 +5,8 @@ description: Wat OCPP is, welke versies er zijn, wat het wel en niet kan, en hoe
 keywords: [OCPP, OCPP 1.6, OCPP 2.0.1, CSMS, laadpaal protocol, slim laden, Open Charge Alliance]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # OCPP — het protocol tussen lader en backend
 
 :::info Stroomlijnen-beleid voor nieuwe en bestaande laders
@@ -18,6 +20,8 @@ keywords: [OCPP, OCPP 1.6, OCPP 2.0.1, CSMS, laadpaal protocol, slim laden, Open
 **OCPP (Open Charge Point Protocol)** is de open standaard waarmee een laadpunt communiceert met het beheersysteem — het **CSMS** (Charging Station Management System). Het is de reden dat u van beheerder kunt wisselen zonder de laders te vervangen.
 
 OCPP wordt beheerd door de **Open Charge Alliance (OCA)** en is vrij te gebruiken.
+
+<ArticleVisual topic="technical/ocpp-overview" locale="nl" />
 
 ## Wat OCPP regelt
 

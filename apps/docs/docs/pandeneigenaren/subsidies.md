@@ -5,6 +5,8 @@ description: SPRILA in 2026 — bedragen, voorwaarden, rekenmethodiek en de fout
 keywords: [SPRILA, subsidie, RVO, laadinfrastructuur, batterij, KIA, EIA, eHerkenning, AGVV]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Subsidies voor laadinfrastructuur
 
 Voor laadinfrastructuur bij bedrijven is er in Nederland één regeling die er echt toe doet: **SPRILA**. Daarnaast zijn er fiscale regelingen (KIA, EIA) die de investering verlichten.
@@ -12,6 +14,8 @@ Voor laadinfrastructuur bij bedrijven is er in Nederland één regeling die er e
 :::warning Controleer altijd de actuele versie
 Subsidiebedragen en voorwaarden veranderen jaarlijks. De cijfers hieronder zijn de stand van **2026** en geverifieerd tegen de RVO-bronnen die onderaan staan. Controleer vóór een aanvraag altijd de actuele RVO-pagina — en dien de aanvraag in **vóórdat** u de opdracht geeft.
 :::
+
+<ArticleVisual topic="pandeneigenaren/subsidies" locale="nl" />
 
 ## SPRILA
 

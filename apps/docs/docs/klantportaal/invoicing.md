@@ -5,9 +5,13 @@ description: Hoe de maandfactuur is opgebouwd, wat erin staat, hoe u hem control
 keywords: [factuur, facturering, kWh-tarief, BTW, sessiedetails, factuur betwisten]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Facturering
 
 U betaalt voor **energie**, niet voor sessies of tijd. Dat is het hele tariefmodel, en het is bewust simpel: één tarief per kWh per locatie, vastgelegd in uw overeenkomst.
+
+<ArticleVisual topic="klantportaal/invoicing" locale="nl" />
 
 ## Waar de factuur uit bestaat
 

@@ -5,9 +5,13 @@ description: How to find a Stroomlijnen charging location, what you will find at
 keywords: [finding a charging location, sites, map, NDW, roaming, charge points]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Finding a charging location
 
 Our charging locations are at sites where we have installed them together with the owner: theatres and cultural institutions, hotels and businesses. They are not all publicly accessible — some are there for the own fleet or for guests.
+
+<ArticleVisual topic="locations/finding-charger" locale="en" />
 
 ## Where to find the current list
 

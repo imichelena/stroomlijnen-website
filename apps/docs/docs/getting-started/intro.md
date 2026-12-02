@@ -5,6 +5,8 @@ description: Introductie tot Stroomlijnen — een Nederlandse CPO en eMSP die la
 keywords: [Stroomlijnen, CPO, eMSP, elektrisch laden, vrachtwagens, netcongestie, energieopslag]
 ---
 
+import {ControlArchitecture} from '@site/src/components/EnergyVisuals';
+
 # Wat is Stroomlijnen?
 
 Stroomlijnen B.V. is een Nederlandse **Charge Point Operator (CPO)** en **e-Mobility Service Provider (eMSP)**. We plaatsen laadinfrastructuur op locaties die al een grote elektriciteitsaansluiting hebben — theaters, culturele instellingen, hotels en bedrijven — en zorgen dat die aansluiting ook gebruikt kan worden om voertuigen te laden zonder dat het gebouw in de problemen komt.
@@ -18,6 +20,8 @@ Een laadpunt verbindt een voertuig met het energiesysteem van uw locatie. Daarom
 Onze aanpak verdeelt die verantwoordelijkheden over de cloud, een gateway op locatie (het bastion) en de laadpaalsoftware. Het EMS beheert het beschikbare vermogen; netwerk- en toegangsbeveiliging beschermen de communicatie en bediening. De mogelijkheden verschillen per apparaat en locatieconfiguratie.
 
 Begin hieronder met het geheel. De [architectuur en beveiligingsgrenzen](/docs/security/architecture) worden apart uitgelegd, met diagrammen.
+
+<ControlArchitecture locale="nl" />
 
 ## Waar we vandaan komen
 

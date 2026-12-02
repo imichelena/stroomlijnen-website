@@ -5,9 +5,13 @@ description: Waar compatibiliteit van afhangt, hoe u het voor uw voertuig contro
 keywords: [compatibiliteit, CCS2, ISO 15118, Plug and Charge voertuigen, EVCCID, merken]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Welke voertuigen kunnen dit?
 
 **Kunnen laden** en **automatisch herkend worden** zijn verschillende vragen. Een passende stekker is geen garantie voor automatische herkenning of voor een geslaagde laadsessie.
+
+<ArticleVisual topic="plug-and-charge/compatible-vehicles" locale="nl" />
 
 ## Laden met een kabel
 

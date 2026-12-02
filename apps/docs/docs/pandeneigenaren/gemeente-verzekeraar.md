@@ -5,6 +5,8 @@ description: Hoe u het gesprek met gebouweigenaar, gemeente en verzekeraar voorb
 keywords: [gemeente, verzekeraar, toestemming, aansprakelijkheid, brandveiligheid, gebouweigenaar]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Gemeente en verzekeraar
 
 Twee partijen waar een laadproject op kan stranden: de **gebouweigenaar** (vaak de gemeente, als u huurt) en de **verzekeraar**. Beide gesprekken gaan beter als u geen claims doet die u niet kunt onderbouwen.
@@ -12,6 +14,8 @@ Twee partijen waar een laadproject op kan stranden: de **gebouweigenaar** (vaak 
 :::warning Een waarschuwing vooraf
 Op deze pagina staan argumenten, geen garanties. Of uw verzekeraar akkoord gaat, hangt af van uw polis, uw gebouw en uw installatie. Zeg nooit "dit leidt niet tot een premieverhoging" namens uw verzekeraar — dat weet alleen uw verzekeraar.
 :::
+
+<ArticleVisual topic="pandeneigenaren/gemeente-verzekeraar" locale="nl" />
 
 ## De gebouweigenaar
 

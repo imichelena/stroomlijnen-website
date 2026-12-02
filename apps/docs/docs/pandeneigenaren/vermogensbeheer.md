@@ -5,9 +5,13 @@ description: Aansluitvermogen, gecontracteerd vermogen, per-fase plafonds, peaks
 keywords: [aansluitvermogen, GTV, gecontracteerd vermogen, peakshaving, loadmanagement, verzwaring, kVA]
 ---
 
+import {CapacityExplorer} from '@site/src/components/EnergyVisuals';
+
 # Vermogensbeheer en netaansluiting
 
 Voordat u laadpunten plaatst, moet u weten hoeveel vermogen u heeft en wie het gebruikt. Deze pagina legt de begrippen uit en de rekenfouten die vaak worden gemaakt.
+
+<CapacityExplorer locale="nl" />
 
 ## Twee getallen, één misverstand
 

@@ -5,11 +5,15 @@ description: Praktische gids voor chauffeurs die met een elektrisch voertuig op 
 keywords: [elektrisch touren, chauffeur, range, OBC, laadstrategie, snellader, vrachtwagen, bestelwagen]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Elektrisch touren — wat je moet weten
 
 Een praktische gids voor chauffeurs die met een elektrisch voertuig op tournee gaan. De kernregel is eenvoudig: **laad als je stilstaat, niet als je rijdt**.
 
 ---
+
+<ArticleVisual topic="chauffeurs/elektrisch-touren" locale="nl" />
 
 ## Het voertuig
 

@@ -5,9 +5,13 @@ description: What a per-kWh charging tariff consists of, why it differs per site
 keywords: [tariff, kWh price, energy tax, grid tariffs, cultural tariff, ERE]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Tariff structure
 
 A per-kWh tariff at a charging point is not an arbitrary number. It is the sum of a few components, and it helps to know them — especially if you compare tariffs from different providers.
+
+<ArticleVisual topic="klantportaal/tarieven" locale="en" />
 
 ## The components
 

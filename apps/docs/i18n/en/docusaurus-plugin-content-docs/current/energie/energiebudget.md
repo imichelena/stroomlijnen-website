@@ -5,11 +5,15 @@ description: How you determine who may charge how much, how reservations work an
 keywords: [energy budget, reservation, charging budget, reserving, priority, charging window, admission]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Energy budgets and reservations
 
 Intelligent distribution solves the technical problem: staying within the power that is available. But there is a second question that is just as important: **who gets that power?**
 
 Energy budgets and reservations exist for that.
+
+<ArticleVisual topic="energie/energiebudget" locale="en" />
 
 ## A budget is an agreement, not a setting
 

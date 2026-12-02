@@ -5,9 +5,13 @@ description: Best practices voor gedeelde laadlocaties — wees een goede buur o
 keywords: [charging etiquette, shared charging, EV courtesy, parking rules, fleet charging]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Laadetiquette
 
 Stroomlijnen-laders zijn gedeelde voorzieningen. Door een paar eenvoudige omgangsvormen in acht te nemen, blijft de ervaring goed voor iedereen.
+
+<ArticleVisual topic="locations/etiquette" locale="nl" />
 
 ## De Gouden Regels
 

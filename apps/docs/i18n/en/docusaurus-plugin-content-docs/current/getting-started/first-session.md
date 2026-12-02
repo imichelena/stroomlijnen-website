@@ -5,9 +5,13 @@ description: Step-by-step explanation of a charging session at a Stroomlijnen ch
 keywords: [first charging session, CCS2, RFID, Plug and Charge, charging truck]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Your first charging session
 
 Whether you are a fleet manager setting everything up or a driver standing at the charger for the first time: here is what happens.
+
+<ArticleVisual topic="getting-started/first-session" locale="en" />
 
 ## Before you arrive
 

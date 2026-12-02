@@ -5,9 +5,13 @@ description: What to do if a session does not start automatically or stops immed
 keywords: [troubleshooting, charging session does not start, error message, fault, diagnosis]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Troubleshooting
 
 Distinguish **enrolment**, **approval** and **charging**. A recorded EVCCID (the MAC address of the vehicle communication controller) does not mean the account owner has already approved it or that charging is possible in every circumstance. Entering a VIN does not solve this.
+
+<ArticleVisual topic="plug-and-charge/troubleshooting" locale="en" />
 
 ## Enrolment fails
 

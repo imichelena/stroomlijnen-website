@@ -5,9 +5,13 @@ description: How you as a site owner earn from charging points, which contract f
 keywords: [revenue model, yield, contract form, ERE, Cultuurfonds, passive income, capacity rental]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Revenue model
 
 A location can earn from charging. How much, and in what way, depends on the contract form. There are three common models — and they differ not only in revenue but also in **who carries the risks**.
+
+<ArticleVisual topic="pandeneigenaren/verdienmodel" locale="en" />
 
 ## The three models
 

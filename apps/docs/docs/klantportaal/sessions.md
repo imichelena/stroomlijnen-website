@@ -5,9 +5,13 @@ description: Laadsessies bekijken, filteren, begrijpen en exporteren — inclusi
 keywords: [laadsessies, sessiehistorie, export, CSV, vermogenscurve, energie per sessie]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Sessies
 
 Elke laadsessie wordt vastgelegd: wanneer, waar, hoeveel energie, tegen welk tarief en hoe er is geauthenticeerd.
+
+<ArticleVisual topic="klantportaal/sessions" locale="nl" />
 
 ## Actieve sessies
 

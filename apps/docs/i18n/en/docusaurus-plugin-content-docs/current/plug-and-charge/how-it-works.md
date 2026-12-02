@@ -5,13 +5,17 @@ description: The path from cable to kWh — CCS communication, ISO 15118, identi
 keywords: [how Plug and Charge works, ISO 15118, CCS, PLC, identification, authorisation, EMAID]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # How Plug & Charge works technically
 
 This page explains what happens between plugging in and power. For the deeper protocol explanation: see [ISO 15118 in depth](/en/docs/technical/iso-15118).
 
+<ArticleVisual topic="plug-and-charge/how-it-works" locale="en" />
+
 ## First: the cable does more than carry power
 
-A CCS plug has two auxiliary contacts in addition to the power pins. Via the **Control Pilot** (CP), the vehicle reports that it is connected and how much current it can handle. For DC charging, **Power Line Communication (PLC)** is added: data over the same conductors as the power.
+A CCS plug has two auxiliary contacts in addition to the power pins. Via the **Control Pilot** (CP), the vehicle reports that it is connected and how much current it can handle. For DC charging, **Power Line Communication (PLC)** is added: data over the charging cable’s Control Pilot path, not over the DC power conductors.
 
 That data layer is what makes Plug & Charge possible. Without PLC there is no conversation, and therefore no automatic identification.
 
@@ -19,22 +23,22 @@ That data layer is what makes Plug & Charge possible. Without PLC there is no co
 
 ```mermaid
 sequenceDiagram
-    participant EV as Voertuig
-    participant EVSE as Lader
-    participant CSMS as Backend
-
-    EV->>EVSE: kabel aangesloten (CP-signaal)
-    EVSE->>EV: PLC-verbinding opzetten
-    EVSE->>EV: SLAC — which charger is this?
-    EV->>EVSE: protocolonderhandeling
-    EV->>EVSE: sessie starten
-    EVSE->>EV: which services are available?
-    EV->>EVSE: identification (vehicle or contract certificate)
-    EVSE->>CSMS: autorisatieverzoek
-    CSMS->>EVSE: geaccepteerd + budget/limiet
-    EV->>EVSE: laadparameters
-    EVSE->>EV: stroom loopt
+    participant EV as Vehicle
+    participant DC as Stroomlijnen DC charger
+    participant B as Local bastion / EMS
+    participant P as Platform
+    EV->>DC: Physical connection
+    DC->>EV: PLC / SLAC and protocol negotiation
+    EV->>DC: Vehicle identifier (EVCCID)
+    DC->>B: Direct API authorisation request
+    B->>P: Permission check over private site connection
+    P->>B: Authorisation result
+    B->>DC: Result and locally determined power limit
+    DC->>EV: Agree charging parameters
+    Note over EV,DC: Energy flows only when permission and charging conditions allow it
 ```
+
+This simplified sequence shows an online session on our own DC charger. It is not certificate-based Plug & Charge. Local authorisation policy determines whether a new session may start during a platform interruption.
 
 In plain language:
 

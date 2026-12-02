@@ -5,11 +5,15 @@ description: Hoe u bepaalt wie hoeveel mag laden, hoe reserveringen werken en wa
 keywords: [energiebudget, reservering, laadbudget, reserveren, prioriteit, laadvenster, toelating]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Energiebudgetten en reserveringen
 
 Slim verdelen lost het technische probleem op: blijven binnen het vermogen dat er is. Maar er is een tweede vraag die net zo belangrijk is: **wie krijgt dat vermogen?**
 
 Daarvoor bestaan energiebudgetten en reserveringen.
+
+<ArticleVisual topic="energie/energiebudget" locale="nl" />
 
 ## Een budget is een afspraak, geen instelling
 

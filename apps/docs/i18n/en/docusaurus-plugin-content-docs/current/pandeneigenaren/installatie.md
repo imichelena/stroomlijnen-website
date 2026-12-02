@@ -5,9 +5,13 @@ description: The real process when installing charging infrastructure — what h
 keywords: [installation, process, lead time, SPRILA, permit, commissioning, production time]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # From decision to first charging session
 
 Installing a charging point is not an installation of a few days; it is a process with a long delivery time. Realistically allow **four to six months** from first conversation to first session. Anyone who promises eight weeks here has never had a charging point shipped from Asia.
+
+<ArticleVisual topic="pandeneigenaren/installatie" locale="en" />
 
 ## The process
 

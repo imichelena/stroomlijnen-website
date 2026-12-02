@@ -5,6 +5,8 @@ description: What the figures say about electrification of logistics in the Neth
 keywords: [electric trucks, electrification, forecast, ElaadNL, zero emission, charging infrastructure]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # The future of electric freight transport
 
 This page summarises what is known about the electrification of logistics in the Netherlands. The figures come from public research; where they have a reference date, it is stated.
@@ -12,6 +14,8 @@ This page summarises what is known about the electrification of logistics in the
 :::note Source and shelf life
 The figures below are taken from the **ElaadNL Outlook Logistiek** (2025 version) and from RVO/CBS publications. Forecasts of this kind are revised annually. Use them as a direction, not as established fact, and consult the current publication at [elaad.nl](https://elaad.nl) before using them in a business case.
 :::
+
+<ArticleVisual topic="pandeneigenaren/toekomst-transport" locale="en" />
 
 ## Where we stand
 

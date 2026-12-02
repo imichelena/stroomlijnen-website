@@ -5,11 +5,15 @@ description: What to look out for when choosing a Charge Point Operator — the 
 keywords: [choosing a CPO, OCPP, vendor lock-in, SLA, contract form, tender]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Choosing a CPO
 
 A **CPO (Charge Point Operator)** manages your charging infrastructure operationally: authorisation, metering, invoicing, monitoring and fault service. You often enter into a contract for several years, so the choice is not reversible without cost.
 
 This page is deliberately not "why we are the best". It is a checklist with which you can assess any provider.
+
+<ArticleVisual topic="pandeneigenaren/cpo-kiezen" locale="en" />
 
 ## The seven questions that make the difference
 

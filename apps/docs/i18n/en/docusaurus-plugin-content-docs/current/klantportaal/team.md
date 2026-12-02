@@ -5,9 +5,13 @@ description: Who gets access to the Customer Portal, with which role, and how to
 keywords: [team, roles, users, access, permissions, owner, manager, viewer]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Team and roles
 
 Charging data is company data. So do not give people more access than they need.
+
+<ArticleVisual topic="klantportaal/team" locale="en" />
 
 ## The roles
 

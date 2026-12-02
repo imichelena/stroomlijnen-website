@@ -48,6 +48,13 @@
 .contextCopy h4 { font-size:20px!important; font-weight:400!important; line-height:1.25!important; letter-spacing:-.035em; color:var(--ev-ink); margin-bottom:12px!important }
 .contextCopy p { font-size:12px!important; line-height:1.8!important; color:var(--ev-muted) }
 .architectureLayers { padding:0 25px 27px }
+.layerSelectors{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.layerSelectors button{flex:1;min-height:44px;padding:10px 12px;border:1px solid var(--ev-border);border-radius:8px;background:var(--ev-card);color:var(--ev-ink);font:inherit;font-size:14px;cursor:pointer}
+.layerSelectors button[aria-pressed='true']{background:var(--ev-soft);border-color:var(--ev-route)}
+.architectureLayer[data-active='true']{background:var(--ev-soft);box-shadow:inset 3px 0 var(--ev-route);padding-inline:14px;border-radius:8px}
+.architectureLayer{transition:background .3s}
+.visual[data-discovery='running'] .architectureLayer[data-active='true'] .layerArrow{animation:layer-flow 1.4s ease-in-out infinite}
+@keyframes layer-flow{50%{opacity:.3}}
 .architectureLayer { border-top:1px solid var(--ev-border); padding:22px 0 24px }
 .architectureLayer:last-child { padding-bottom:0 }
 .layerNode { min-width:0; border:1px solid var(--ev-border); border-top:2px solid var(--ev-slate); border-radius:3px; background:var(--ev-paper); padding:15px 12px }

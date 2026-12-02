@@ -270,6 +270,18 @@ for (const [host, paths, shell] of [
   }
 }
 
+// Every published article must retain its visual explanation and discoverable controls.
+const docSource = join(dirname(fileURLToPath(import.meta.url)), '../apps/docs/docs');
+for (const source of listFiles(docSource).filter(path => /\.mdx?$/.test(path))) {
+  const slug = relative(docSource, source).replaceAll(sep, '/').replace(/\.mdx?$/, '');
+  for (const prefix of ['', '/en']) {
+    const url = new URL('https://docs.stroomlijnen.nl' + prefix + '/docs/' + slug + '/');
+    const page = resolvePage(url);
+    if (!page?.tags.some(tag => tag.name === 'figure')) report(url, 'Article is missing its visual aid');
+    if (!page?.tags.some(tag => (tag.attrs.class ?? '').split(/\s+/).includes('sl-discovery-cue'))) report(url, 'Article is missing discovery controls');
+  }
+}
+
 if (errors.size) {
   for (const message of errors) console.error(message);
   console.error('Release verification failed with ' + errors.size + ' issue(s).');

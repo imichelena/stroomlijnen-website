@@ -5,9 +5,13 @@ description: Hoe u laadgegevens uit het Klantportaal haalt, wat er met CSV kan e
 keywords: [API, koppeling, export, CSV, OCPI, integratie, boekhouding, ERP]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Koppelingen en data-export
 
 Uw laadgegevens zijn van u. Er zijn drie niveaus waarop u ze kunt gebruiken, van simpel naar technisch.
+
+<ArticleVisual topic="technical/integration" locale="nl" />
 
 ## 1. Exporteren uit het Klantportaal
 

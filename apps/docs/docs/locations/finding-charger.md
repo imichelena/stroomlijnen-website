@@ -5,9 +5,13 @@ description: Hoe u een Stroomlijnen-laadplek vindt, wat u op een locatie aantref
 keywords: [laadplek vinden, locaties, kaart, NDW, roaming, laadpalen]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Een laadplek vinden
 
 Onze laadplekken staan op locaties waar we ze samen met de eigenaar hebben geplaatst: theaters en culturele instellingen, hotels en bedrijven. Ze zijn niet allemaal openbaar toegankelijk — sommige zijn er voor de eigen vloot of voor gasten.
+
+<ArticleVisual topic="locations/finding-charger" locale="nl" />
 
 ## Waar u de actuele lijst vindt
 

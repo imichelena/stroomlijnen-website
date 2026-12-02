@@ -5,9 +5,13 @@ description: Wat u aantreft op een Stroomlijnen-laadlocatie — aankomst, appara
 keywords: [laadlocatie, CCS2, laadpaal bediening, veiligheid, noodstop, storing melden]
 ---
 
+import ArticleVisual from '@site/src/components/ArticleVisual';
+
 # Locatiegids
 
 Wat u op een typische Stroomlijnen-locatie aantreft, en hoe u er laadt zonder problemen.
+
+<ArticleVisual topic="locations/site-guide" locale="nl" />
 
 ## Aankomst
 
