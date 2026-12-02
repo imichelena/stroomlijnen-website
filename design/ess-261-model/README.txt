@@ -23,3 +23,11 @@ The original charger image is reused unchanged from
 The solar/building companion cutouts were generated with the built-in image_gen
 using the recorded prompts; the battery itself is Blender geometry.
 The complete local asset pack also retains the companion cutouts and compositor.
+
+DOWNLOAD PDF SIZE
+After composing brochure page 03, run:
+ python source/optimize_brochure.py full-resolution.pdf download.pdf
+This sizes only page-03 raster artwork to 300 dpi at its printed dimensions,
+using JPEG quality 95 and retaining transparency masks. Labels, arrows, text
+and other pages stay unchanged. Already-sized images are skipped to avoid
+repeated recompression. Keep the original renders and editable master.

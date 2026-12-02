@@ -144,6 +144,10 @@ for (const host of hosts) {
 }
 
 for (const [name] of expectedBrochures) {
+  if (/^Stroomlijnen-ESS-261-Brochure-(?:NL|EN)\.pdf$/.test(name) &&
+      statSync(join(brochureSource, name)).size > 5 * 1024 * 1024) {
+    report(name, 'ESS download exceeds 5 MiB; optimize embedded render images before publishing');
+  }
   const published = join(root, 'docs.stroomlijnen.nl/brochures', name);
   if (!statSync(published, {throwIfNoEntry:false})?.isFile() ||
       !readFileSync(published).equals(readFileSync(join(brochureSource, name)))) {
