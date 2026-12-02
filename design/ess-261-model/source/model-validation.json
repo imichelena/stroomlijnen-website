@@ -1,0 +1,17 @@
+{
+  "model": "Stroomlijnen ESS 261",
+  "module_count": 5,
+  "packed_logo": true,
+  "exports": [
+    {
+      "file": "Stroomlijnen-ESS-261-assembled.glb",
+      "mesh_count": 414,
+      "bytes": 8394464
+    },
+    {
+      "file": "Stroomlijnen-ESS-261-exploded.glb",
+      "mesh_count": 432,
+      "bytes": 8626072
+    }
+  ]
+}

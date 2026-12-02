@@ -1,0 +1,15 @@
+TOOL: built-in image_gen.imagegen
+Mode: transparent-background image generation/editing. No CLI fallback.
+
+SOLAR ARRAY
+Use case: product-mockup. Asset: a standalone photorealistic 3D solar panel array for a premium Stroomlijnen ESS energy-flow brochure. Create a precision-manufactured compact rack of exactly four monocrystalline solar panels arranged two wide by two high, tilted toward the viewer at 35 degrees. Dark blue-black cells with fine silver busbars and subtle realistic blue reflections, slim aluminium frames and sturdy galvanized triangular mounting legs. Three-quarter product camera, showing front and right edge; soft large studio lighting, realistic materials, immaculate high detail. The solar panels connect directly to an ESS MPPT, so do not include an external inverter or controller. Two discreet black DC cables emerge at the lower right, short ends only. Isolated cutout on genuine transparent alpha, very restrained small contact shadow. Entire array visible with generous margin, no ground platform, no background, no diagram arrows, no labels, no decorative icons. This must look like an excellent photographic 3D product render, not flat vector clip art.
+
+BUILDING LOAD
+Reference: website/design/scene-masters/office.png
+Use case: precise-object-edit. Asset: premium isolated 3D building load visual for a Stroomlijnen ESS energy-flow brochure. Input image is the approved Stroomlijnen office rendering; preserve its distinctive sage vertical facade, warm stone framing, glass windows, warm interiors and realistic architectural quality. Make a compact cutout of JUST this exact three-storey building, with a tiny perimeter planting strip at its base. Remove the entire car park, ALL vehicles, chargers, batteries, pavement platform, trees, and roof solar panels (the solar array is shown separately in this diagram). Keep the building shape, facade design, exact natural proportions and original camera view. No new wings. Entire building visible, tidy rectangular footprint. Soft studio light and a very small contact shadow. Genuine transparent alpha background, no white or grey box, no ground plane, no pedestal, no text, no lines, no icons. This will be placed beside the main exploded battery as the building consuming AC power. Use high photographic 3D detail, never a flat illustration.
+
+ESS
+No generative image modification: built and rendered procedurally in Blender.
+
+STROOMLIJNEN 120 kW CHARGER
+No generation or alteration: existing original high-resolution product cutout.

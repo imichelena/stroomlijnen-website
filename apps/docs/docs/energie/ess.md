@@ -6,6 +6,7 @@ keywords: [ESS, batterijopslag, peakshaving, buffer, netcongestie, C-waarde, SPR
 ---
 
 import { DayFlow } from '@site/src/components/EnergyVisuals';
+import EssDiagram from '@site/src/components/EssDiagram';
 
 # Batterijopslag als buffer (ESS)
 
@@ -55,6 +56,18 @@ Dezelfde batterij doet dus meerdere diensten: hij vangt de gebouwpiek op, maakt 
 Volg drie momenten op een voorbeeldlocatie. Bekijk hoe opwek, laden en opslag elk een ander ritme hebben.
 
 <DayFlow locale="nl" />
+
+## Eén DC-bus, minder omzettingsstappen {#shared-dc-bus}
+
+In de ESS delen de batterij, de **MPPT-laadregelaar** en de **bidirectionele PCS (omvormer)** één gelijkspanningsverbinding: de DC-bus. Zonnepanelen kunnen via de MPPT DC-DC-laadregelaar rechtstreeks op deze bus aansluiten. Zonnestroom kan daardoor in de batterij worden opgeslagen zonder eerst naar wisselstroom en daarna weer naar gelijkstroom te worden omgezet. Dat voorkomt onnodige omzettingsstappen en de bijbehorende verliezen. De DC-DC-omzetters en de PCS zelf hebben nog steeds omzettingsverliezen.
+
+<EssDiagram locale="nl" />
+
+- **Van zon naar opslag:** zonnepanelen → MPPT → gedeelde DC-bus → batterij.
+- **Naar het gebouw en externe laders:** de PCS zet energie van de DC-bus om naar AC voor de locatie. De afgebeelde Stroomlijnen 120 kW DC-lader heeft een AC-ingang en zet die energie zelf om naar DC voor het voertuig.
+- **Geïntegreerd DC-laden:** sommige uitvoeringen hebben een extra DC-DC-laadmodule op dezelfde DC-bus. Dit is een optie, naast de route via een externe lader.
+
+MPPT en geïntegreerd DC-laden zijn configuratieafhankelijk. Het EMS stemt laden en ontladen af op de locatie; het batterijbeheer bewaakt de grenzen van de batterij. De tekening toont de functionele verbindingen, geen installatieschema.
 
 ## Veiligheid en gebouwintegratie
 

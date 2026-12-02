@@ -1,0 +1,25 @@
+.ess-energy-figure .ess-energy-image {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: #f5f4ef;
+  box-shadow: 0 5px 16px rgba(21, 47, 57, .09);
+  cursor: zoom-in;
+}
+.ess-energy-figure img { display: block; width: 100%; height: auto; }
+.ess-energy-figure .architecture-dialog-canvas { background: #f5f4ef; }
+.ess-energy-figure .architecture-dialog-canvas:not(.is-zoomed) img {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100dvh - 170px);
+  margin-inline: auto;
+  object-fit: contain;
+}
+.ess-energy-figure .architecture-dialog-canvas.is-zoomed img { width: 1800px; max-width: none; }
+.ess-energy-figure figcaption p { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+@media print {
+  .ess-energy-figure .ess-energy-image { display: block !important; box-shadow: none; }
+  .ess-energy-figure .sl-discovery-cue { display: none; }
+}

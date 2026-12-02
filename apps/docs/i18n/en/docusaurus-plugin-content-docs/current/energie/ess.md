@@ -6,6 +6,7 @@ keywords: [ESS, battery storage, peak shaving, buffer, grid congestion, C-rate, 
 ---
 
 import { DayFlow } from '@site/src/components/EnergyVisuals';
+import EssDiagram from '@site/src/components/EssDiagram';
 
 # Battery storage as a buffer (ESS)
 
@@ -55,6 +56,18 @@ So the same battery performs several services: it absorbs the building peak, ena
 Explore three moments at an example site. Generation, charging and storage each follow a different rhythm.
 
 <DayFlow locale="en" />
+
+## One DC bus, fewer conversion stages {#shared-dc-bus}
+
+Inside the ESS, the battery, **MPPT charge controller** and **bidirectional PCS (inverter)** share one direct-current connection: the DC bus. Solar panels can connect directly to this bus through the MPPT DC-DC charge controller. Solar energy can therefore reach the battery without first being converted to AC and then back to DC. This avoids unnecessary conversion stages and their associated losses. The DC-DC converters and PCS still have conversion losses of their own.
+
+<EssDiagram locale="en" />
+
+- **From solar to storage:** solar panels → MPPT → shared DC bus → battery.
+- **To the building and external chargers:** the PCS converts energy from the DC bus to AC for the site. The illustrated Stroomlijnen 120 kW DC charger has an AC input and performs its own conversion to DC for the vehicle.
+- **Integrated DC charging:** some configurations include an additional DC-DC charging module on the same DC bus. This is an option alongside the external-charger route.
+
+MPPT and integrated DC charging depend on the selected configuration. The EMS coordinates charging and discharging for the site; battery management enforces the battery's operating limits. The illustration shows functional connections, not an installation wiring diagram.
 
 ## Safety and building integration
 
