@@ -275,3 +275,37 @@ body .site-header .primary-nav { margin-left: auto; }
   body .mast .mast-right, body .nav-inner .sl-languages, body.stroom-story .site-header .sl-languages { grid-row: 2; grid-column: 2; align-self: start; }
   body .mast .topnav, body .site-header .primary-nav, body.stroom-story .site-header nav:not(.sl-languages) { grid-row: 2; grid-column: 1; }
 }
+
+/* Discovery previews use the existing controls, with a quiet, explicit invitation. */
+body .sl-discovery-cue {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: 6px 16px; padding: 10px 0; margin: 0 0 12px;
+  color: #526863; font: 400 12px/1.5 Inter, Arial, sans-serif;
+}
+body .sl-discovery-cue > span::before { content: '↔'; display: inline-block; margin-right: 8px; color: #637d51; }
+body .sl-discovery-cue button {
+  border: 0; border-bottom: 1px solid currentColor; padding: 5px 0;
+  color: inherit; background: transparent; font: inherit; cursor: pointer;
+}
+body .sl-discovery-cue button[hidden] { display: none; }
+body figure > .sl-discovery-cue { margin: 0; padding: 10px 20px; }
+body .sector-explorer > .sl-discovery-cue { grid-column: 1 / -1; }
+body [data-discovery="running"] :is([aria-selected="true"], [data-campus-choice][aria-pressed="true"], input[type="range"], input:checked + span, [data-discovery-highlight]) {
+  outline: 2px solid #879d70; outline-offset: 3px;
+  animation: sl-discovery-focus 2.4s ease-out;
+}
+@keyframes sl-discovery-focus { from { box-shadow: 0 0 0 5px #879d7026; } to { box-shadow: 0 0 0 0 transparent; } }
+@media (prefers-reduced-motion: reduce) { body [data-discovery] * { animation: none !important; } }
+
+body .sl-discovery-cue button:disabled { border-color: transparent; cursor: default; opacity: .8; }
+body .day-visual > .sl-discovery-cue { color: #d7e3cc; }
+html[data-theme="dark"] .sl-discovery-cue { color: #c4d2c3; }
+@media print { body .sl-discovery-cue { display: none; } }
+
+body .day-visual > .sl-discovery-cue { margin: 0 0 8px; padding: 0; }
+@media (min-width: 801px) {
+  body .day-visual[data-discovery] {
+    max-height: calc(100svh - var(--sl-header-clearance) - 48px);
+    overflow-y: auto;
+  }
+}
