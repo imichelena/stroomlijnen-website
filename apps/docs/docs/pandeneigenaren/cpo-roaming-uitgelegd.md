@@ -103,7 +103,7 @@ Dat betekent concreet:
 
 ### Publicatie van laadpuntdata
 
-Onder de Europese **AFIR**-verordening moeten publiek toegankelijke laadpunten worden aangemeld bij het nationale toegangspunt (in Nederland de **NDW**). Dat traject loopt; zodra het rond is, verschijnen onze publieke laadpunten in de gangbare kaarten en apps. Zie [Een laadplek vinden](/docs/locations/finding-charger).
+Onder de Europese **AFIR**-verordening moeten publiek toegankelijke laadpunten worden aangemeld bij het nationale toegangspunt (in Nederland de **NDW**). Controleer de actuele locaties en toegangsvoorwaarden voordat u vertrekt; niet elke kaart of app toont alle laadpunten. Zie [Een laadplek vinden](/docs/locations/finding-charger).
 
 ## Veelgemaakte fouten bij het lezen van aanbiedingen
 

@@ -29,11 +29,11 @@ For structural integration with an ERP, fleet management system or accounting pa
 
 | Integration | For | Status |
 |---|---|---|
-| **OCPI** (CPO ↔ eMSP) | Roaming: that another eMSP can charge with us, or we with them | Technically present (OCPI 2.2.1); disabled by default, can be enabled bilaterally on request |
+| **OCPI** (CPO ↔ eMSP) | Roaming: that another eMSP can charge with us, or we with them | On request; availability and arrangements are agreed with each roaming partner |
 | **OCPI publication** | Making your charging points visible in public maps and databases | In preparation |
 | **Custom API** | Your system reads sessions or writes vehicles | On request, per customer |
 
-The private site API connects the bastion to the platform. For customer reporting, use portal exports or arrange a separate integration with your account manager. Neither requires access to the charging network.
+For customer reporting, use portal exports or arrange a separate integration with your account manager. Neither requires access to the isolated charging network.
 
 ## 3. What OCPI is and is not
 

@@ -54,7 +54,7 @@ You rent out the space and the capacity to an operator for a fixed amount, regar
 Attractive if you want certainty and do not want to share in growth.
 
 :::note Why there are no amounts here
-Revenue per kWh and per month differs by location, contract duration and year. Figures in a knowledge base age and are then used in negotiations where they no longer apply. Your concrete proposal comes from a calculation on your own data; it comes with a substantiation, not a little table.
+Revenue per kWh and per month differs by location, contract duration and year. Your proposal includes a calculation based on your own data, with its assumptions and an explanation for your situation.
 :::
 
 ## The ERE revenue

@@ -12,7 +12,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 The charging sector runs on open standards. We follow those standards and the guidelines maintained in the Netherlands by [ElaadNL](https://elaad.nl) and internationally by the **Open Charge Alliance** — not because it is mandatory, but because it is the only way not to get stuck in an ecosystem of our own.
 
 :::note About "partnership"
-We are not a participant in ElaadNL programmes and have no formal partnership agreement with ElaadNL. What we do is **follow their publications and standards** and test our implementations against them. The previous version of this page suggested more than that; that has been corrected.
+We are not a participant in ElaadNL programmes and have no formal partnership agreement with ElaadNL. What we do is **follow their publications and standards** and test our implementations against them. This does not constitute a formal partnership.
 :::
 
 <ArticleVisual topic="about/elaadnl-partnership" locale="en" />

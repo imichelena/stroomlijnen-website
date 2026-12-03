@@ -2,7 +2,7 @@
 sidebar_position: 1
 title: Een laadplek vinden
 description: Hoe u een Stroomlijnen-laadplek vindt, wat u op een locatie aantreft en waarom onze locaties nog niet overal op kaarten staan.
-keywords: [laadplek vinden, locaties, kaart, NDW, roaming, laadpalen]
+keywords: [laadplek vinden, locaties, kaart, roaming, laadpalen]
 ---
 
 import ArticleVisual from '@site/src/components/ArticleVisual';
@@ -22,7 +22,7 @@ Onze laadplekken staan op locaties waar we ze samen met de eigenaar hebben gepla
 | **Uw accountmanager** | Locaties in voorbereiding, en toegang voor specifieke kentekens |
 
 :::note Nog niet op publieke kaarten
-Onze laadpunten zijn nog niet overal zichtbaar in apps als Chargemap of PlugShare. Het aanleveren van laadpuntdata aan de Nationale Databank Wegverkeersgegevens (NDW) — verplicht onder de Europese AFIR-verordening — is in voorbereiding. Tot die tijd: gebruik de lijst op onze site of vraag het na. Er bestaat geen aparte Stroomlijnen-kaart-app; als u die elders genoemd ziet, klopt dat niet meer.
+Onze laadpunten zijn niet overal zichtbaar in apps als Chargemap of PlugShare. Gebruik de locaties op onze website en in het Klantportaal, en controleer vooraf of u toegang heeft. Vraag uw accountmanager om hulp als een locatie ontbreekt. Er bestaat geen aparte Stroomlijnen-kaart-app.
 :::
 
 ## Toegang

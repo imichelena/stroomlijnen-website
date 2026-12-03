@@ -23,7 +23,7 @@ De regelaar verdeelt het laadbudget. Het elektrische vermogen loopt door de kabe
 
 ## De kern: één budget, continu gemeten
 
-Het systeem werkt met één getal dat steeds opnieuw wordt bepaald:
+Vereenvoudigd komt de beschikbare ruimte voor laden neer op:
 
 ```
 ruimte = plafond − gemeten afname + wat de batterij kan bijdragen
@@ -32,9 +32,9 @@ ruimte = plafond − gemeten afname + wat de batterij kan bijdragen
 Een paar eigenschappen die daarbij belangrijk zijn:
 
 - **Per fase, niet alleen totaal.** Elke fase van uw aansluiting heeft een eigen zekering. Ook als het totale vermogen binnen de grens blijft, kan één fase overbelast raken. Daarom is de **krapste fase** bepalend.
-- **Uit meting, niet uit een spreadsheet.** Het plafond komt van de meter, niet uit een aanname over wat het gebouw "meestal" doet.
-- **Met een houdbaarheidsdatum.** Elke toekenning geldt kort en moet opnieuw worden bevestigd. Een oude meting is geen toestemming.
-- **Eén eigenaar per getal.** Er is precies één component die bepaalt hoeveel een laadpunt mag trekken. Twee systemen die onafhankelijk van elkaar limieten instellen, kunnen elkaar tegenwerken.
+- **Actuele metingen.** Het laadvermogen wordt afgestemd op het gemeten verbruik en de ingestelde locatiegrenzen, niet alleen op wat het gebouw meestal verbruikt.
+- **Meebewegen met de vraag.** Als het gebouw meer vermogen nodig heeft, kan er minder overblijven voor laden. Zodra er weer ruimte is, kan het laadvermogen toenemen.
+- **Gezamenlijke afstemming.** Laden, opwek en opslag worden in samenhang bekeken, zodat de beschikbare ruimte past bij het gebruik van de locatie.
 
 ## Toelaten versus begrenzen
 
@@ -42,7 +42,7 @@ Dit onderscheid verklaart de meeste verwarring bij gebruikers:
 
 | | **Toelating** (bij inpluggen) | **Begrenzen** (doorlopend) |
 |---|---|---|
-| Wanneer | Eén keer, als de sessie begint | Continu, elke seconde |
+| Wanneer | Als de sessie begint | Doorlopend tijdens het laden |
 | Vraag | Kan deze sessie überhaupt worden bediend? | Hoeveel vermogen mag er nu naartoe? |
 | Bij te weinig ruimte | De sessie start niet | De sessie gaat langzamer, maar stopt niet |
 
@@ -65,24 +65,22 @@ We laten een sessie niet stilvallen zonder dat u het weet. Als het vermogen omla
 
 ## Als er iets mis is met de meting
 
-Een EMS dat blijft doorrekenen op een oude meting is gevaarlijker dan een EMS dat stopt. Daarom gelden deze regels:
+Betrouwbare metingen zijn nodig om het beschikbare laadvermogen te bepalen. Bij een storing kan het laden daarom worden beperkt of onderbroken. Wat u als gebruiker merkt, hangt af van de installatie en de aard van de storing.
 
 | Situatie | Wat het systeem doet |
 |---|---|
-| Meter geeft kort geen data | Laatste goede budget aanhouden, verhogingen blokkeren |
-| Meter blijft weg | Verhogingen op nul, huidige limieten blijven staan |
-| Verificatie valt uit | De gateway houdt de laatst geverifieerde limiet aan en geeft een melding |
-| Cloud of internet weg | De aansturing op locatie loopt door; sessies blijven werken en worden later verwerkt |
-| Gegevensopslag of logging valt uit | Nieuwe sessies worden geweigerd in plaats van "blind" gestart |
+| Metingen ontbreken of zijn onbetrouwbaar | Het beschikbare laadvermogen kan worden beperkt. Volg de melding op de lader of in het portaal. |
+| Een storing blijft aanhouden | Laat de installatie controleren en meld de storing via de afgesproken servicekanalen. Laden of het starten van nieuwe sessies kan beperkt zijn. |
+| De internetverbinding valt weg | De lokale regeling kan blijven werken. Portaalgegevens worden mogelijk later bijgewerkt; of een nieuwe sessie offline kan starten, hangt af van de afspraken en configuratie op de locatie. |
 
-Dat laatste klinkt streng, maar het is de enige manier om achteraf te kunnen aantonen wat er is gebeurd. Elke limiet, elke weigering en elke begrenzing wordt vastgelegd met een reden.
+Bij de ingebruikname worden het gedrag bij storingen en de mogelijkheden voor offline laden voor uw locatie afgestemd.
 
 ## Wat u ervan merkt
 
-- **Geen doorslaande zekeringen** doordat het plafond uit een live meting komt
+- **Bescherming van de aansluiting** — het laadvermogen wordt afgestemd op het gemeten verbruik en de locatiegrenzen
 - **Eerlijke verwachtingen** — een lagere laadsnelheid met een kloppende eindtijd in plaats van een stille stop
 - **Bewijs achteraf** — per sessie is te herleiden waarom er werd begrensd
-- **Doorladen zonder internet** — de regeling draait op locatie, niet in de cloud
+- **Lokale regeling** — de regeling draait op locatie; de mogelijkheden om zonder internet te laden worden per installatie afgesproken
 
 ## EMS en de GACS-verplichting
 

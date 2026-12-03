@@ -36,8 +36,8 @@ Everything else that differs follows from that.
 | Suitable for overnight/stay charging | Yes | Yes |
 | Suitable for quick top-up charging | No | Yes |
 
-:::note The price range is enormous — and that is information
-For a 60 kW DC charger there are quotations of around € 50.000 (European, including installation and service) and purchase prices of a few thousand euros (direct import from Asia, excluding transport, customs clearance and commissioning). That difference is not "profiteering": it lies in margin, certification, service, warranty and who carries the risk if something breaks. So never compare only the number on the quotation.
+:::note Large price differences call for careful comparison
+Compare quotations for the complete delivery: charging equipment, installation, commissioning, product documentation, warranty and service. A low hardware-only price says little about the total cost during use. Have the included work and support clearly recorded.
 :::
 
 ## The on-board charger is the bottleneck with AC

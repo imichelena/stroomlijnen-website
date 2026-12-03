@@ -2,7 +2,7 @@
 sidebar_position: 1
 title: Finding a charging location
 description: How to find a Stroomlijnen charging location, what you will find at a site and why our sites are not yet on maps everywhere.
-keywords: [finding a charging location, sites, map, NDW, roaming, charge points]
+keywords: [finding a charging location, sites, map, roaming, charge points]
 ---
 
 import ArticleVisual from '@site/src/components/ArticleVisual';
@@ -22,7 +22,7 @@ Our charging locations are at sites where we have installed them together with t
 | **Your account manager** | Sites in preparation, and access for specific registration numbers |
 
 :::note Not yet on public maps
-Our charging points are not yet visible everywhere in apps such as Chargemap or PlugShare. Supplying charging point data to the National Road Traffic Data Database (NDW) — mandatory under the European AFIR regulation — is in preparation. Until then: use the list on our site or ask. There is no separate Stroomlijnen map app; if you see one mentioned elsewhere, that is no longer correct.
+Our charging points are not visible everywhere in apps such as Chargemap or PlugShare. Use the locations on our website and in the Customer Portal, and check access before travelling. Ask your account manager for help if a location is missing. There is no separate Stroomlijnen map app.
 :::
 
 ## Access

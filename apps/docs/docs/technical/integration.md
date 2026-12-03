@@ -29,11 +29,11 @@ Voor structurele integratie met een ERP, vlootmanagementsysteem of boekhoudpakke
 
 | Koppeling | Waarvoor | Status |
 |---|---|---|
-| **OCPI** (CPO ↔ eMSP) | Roaming: dat een andere eMSP bij ons kan laden, of wij bij hen | Technisch aanwezig (OCPI 2.2.1); standaard uit, op verzoek bilateraal aan te zetten |
+| **OCPI** (CPO ↔ eMSP) | Roaming: dat een andere eMSP bij ons kan laden, of wij bij hen | Op aanvraag; mogelijkheden en afspraken worden per roamingpartner afgestemd |
 | **OCPI-publicatie** | Uw laadpunten zichtbaar maken in publieke kaarten en databanken | In voorbereiding |
 | **Maatwerk-API** | Uw systeem leest sessiegegevens uit of registreert voertuigen | Op aanvraag, per klant |
 
-De private locatie-API verbindt het bastion met het platform. Voor klantrapportages gebruikt u de portaalexport of spreekt u met uw accountmanager een aparte koppeling af. In beide gevallen blijft het laadnetwerk afgeschermd.
+Voor klantrapportages gebruikt u de portaalexport of spreekt u met uw accountmanager een aparte koppeling af. Daarvoor is geen toegang tot het afgeschermde laadnetwerk nodig.
 
 ## 3. Wat OCPI wel en niet is
 

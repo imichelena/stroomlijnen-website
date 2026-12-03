@@ -66,12 +66,12 @@ Zie [Van beslissing tot eerste laadsessie](/docs/pandeneigenaren/installatie) vo
 
 Een belangrijk verschil met een standaardaanbieder: wij beginnen niet met een pakket maar met **uw cijfers**. Uit uw kwartierdata blijkt hoeveel ruimte er werkelijk is, en wanneer.
 
-Twee voorbeelden uit de praktijk om te laten zien hoe verschillend dat uitpakt:
+De uitkomst verschilt per locatie:
 
-- Een locatie met een **aansluiting van 156 kW en een gemeten piek van 175 kW** — die zit dus structureel boven zijn contract. Daar is eerst winst te halen met afvlakken, en pas daarna met laden.
-- Een locatie met een **aansluiting van 60 kW en een gemeten piek van 33 kW** — daar is 's nachts ruimte over, en kan er meer dan de eigenaar dacht.
+- Bij een gebouw dat zijn gecontracteerde vermogen al overschrijdt, moet eerst de gebouwpiek worden beperkt voordat er ruimte ontstaat voor laden.
+- Bij een gebouw dat buiten de gebruiksuren weinig vermogen vraagt, kan juist onbenutte capaciteit beschikbaar zijn voor laadpunten.
 
-Dezelfde vraag, twee tegengestelde antwoorden. Daarom is een analyse vooraf geen verkoopgesprek maar het eerste echte werk.
+Daarom begint het ontwerp met een analyse van het verbruik over de dag, zodat de oplossing bij uw locatie past.
 
 ## Verder lezen
 

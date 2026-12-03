@@ -1,6 +1,6 @@
 ---
 title: Cybersecurity en veilige architectuur
-description: Cloud, locatiebastion en eigen laadpaal-APK — beveiligingsrollen, vertrouwensgrenzen en protocoldiagrammen.
+description: Hoe Stroomlijnen laadapparatuur afschermt, toegang beheert en helpt om laaddiensten beschikbaar te houden.
 sidebar_label: Veilige architectuur
 ---
 
@@ -8,72 +8,59 @@ import ArchitectureDiagram from '@site/src/components/ArchitectureDiagram';
 
 # Veilige energie-infrastructuur. Vanaf het ontwerp.
 
-**Beveiliging staat centraal in de aanpak van Stroomlijnen voor energie-infrastructuur.** Daarvoor kijken we verder dan de laadpaal: naar het cloudplatform, het bastion op locatie en de software op het apparaat. Elke laag heeft een andere verantwoordelijkheid. Een privénetwerk vervangt geen apparaatidentiteit of beveiliging op applicatieniveau.
+**Laadinfrastructuur is steeds belangrijker voor de dagelijkse mobiliteit.** Een voertuig dat niet op tijd is geladen, kan een rit of levering vertragen. Daarom kijken we bij beveiliging naar de volledige laadlocatie: de apparatuur, het lokale netwerk, de software en de mensen die toegang hebben.
 
 ## Besloten besturingsnetwerk, geen rechtstreeks met internet verbonden laadpalen {#privébesturingsnetwerk-geen-internetgerichte-laadpalen}
 
-De gedocumenteerde locatie-implementatie plaatst laadpalen en andere apparaten op het binnennetwerk achter het bastion, **zonder directe doorsturing van het binnennetwerk naar internet**. Het bastion bemiddelt hun toegestane communicatie en initieert de locatieverbinding via de private WireGuard-overlay. Deze architectuur heeft geen publiek OCPP-eindpunt voor laadpalen.
+De laders en batterij communiceren op een afgeschermd locatienetwerk achter de regelaar op locatie: het **bastion**. Zij zijn niet rechtstreeks bereikbaar vanaf het openbare internet. Het bastion verzorgt de toegestane communicatie met het Stroomlijnen-platform via een beveiligde privéverbinding. **Stroomlijnen heeft geen publiek OCPP-eindpunt.**
 
-Dit is bewuste scheiding, niet slechts een publiek laadpaaleindpunt met een wachtwoord. Het binnennetwerk, het bastion en de overlay tussen cloud en locatie vormen verschillende grenzen. **Privé betekent niet fysiek losgekoppeld:** de overlay gebruikt een onderliggende uplink. Publieke klantdiensten en expliciet toegestaan uitgaand infrastructuurverkeer staan los van het geïsoleerde laadpaalnetwerk. “Onze infrastructuur gebruikt nooit internet” zou onjuist zijn.
+Privé betekent niet dat de locatie zonder internetverbinding werkt. De privéverbinding gebruikt een gewone uplink, terwijl het laadnetwerk gescheiden blijft van publieke diensten en het kantoor- of gastennetwerk.
 
-## Bastionbeveiliging en bescherming tegen ongewenste externe verbindingen
+## Drie rollen op de laadlocatie
 
-De gedocumenteerde bastionmaatregelen omvatten een standaard blokkerende firewall, scheiding van het binnennetwerk en het WAN, lokale protocolbeëindiging en certificaatvalidatie op het directe APK-eindpunt. In plaats van onbeperkte uitgaande toegang te geven en iedere ongewenste bestemming afzonderlijk op te sommen, beperkt de locatiegrens de communicatie tot noodzakelijke lokale diensten.
+### Platform: inzicht en beheer
 
-Die grens is ook belangrijk voor OEM-apparaten waarvan wij de firmware niet beheren. Zij is bedoeld om te voorkomen dat een ongeautoriseerd afstandsbesturings- of telemetriekanaal een externe server bereikt. Dat bewijst niet dat het apparaat zelf geen ongewenste code bevat.
+Het platform maakt laadgegevens en beheerfuncties beschikbaar aan bevoegde gebruikers. U kunt de locatie beheren zonder de laders zelf open te stellen voor het openbare internet.
 
-## Een Europese softwarelaag onder beheer van Stroomlijnen
+### Bastion: gecontroleerde toegang
 
-Op onze eigen DC-laders is de APK de applicatielaag van Stroomlijnen, niet slechts de standaardapplicatie van de fabrikant met een ander logo. Stroomlijnen beheert deze softwarelaag en de integratie met het locatiebastion. Dit staat los van de onderliggende hardware, het besturingssysteem en de ingebedde controllers; het is geen claim dat elk onderdeel in Europa is gemaakt.
+Het bastion vormt de beveiligde toegangspoort voor de laadapparatuur en energieopslag. Het beperkt de communicatie tot wat voor de locatie nodig is. Het EMS stemt daarnaast het laadvermogen af op de beschikbare capaciteit.
 
-De beveiligingsaanpak combineert beheer van de laadpaalapplicatie met isolatie aan de locatiegrens. De canonieke architectuur bepaalt dat apparaten op het binnennetwerk geen direct internetpad hebben, ook niet voor ongeautoriseerde externe verbindingen. Dit zijn concrete architectuurmaatregelen, geen algemene claim dat elk onderdeel van een volledig apparaat aantoonbaar vrij is van achterdeuren.
+### Laadapparatuur: de sessie uitvoeren
 
-## Drie lagen, duidelijke verantwoordelijkheden
+Onze eigen DC-laders gebruiken Stroomlijnen-software en een **directe API** naar het lokale bastion. AC-laders communiceren via **lokale OCPP**. Beide blijven binnen het afgeschermde laadnetwerk.
 
-### Cloud: een API voor het platform
+<ArchitectureDiagram nl name="01-security-architecture" title="Platform, bastion en laadapparatuur" description="Het platform verzorgt inzicht en beheer. Het bastion is de gecontroleerde toegangspoort. Laadapparatuur blijft onderdeel van het afgeschermde locatienetwerk." />
 
-De gedocumenteerde architectuur gebruikt API-verkeer dat het bastion initieert tussen de locatie en het cloudplatform. OCPP-verbindingen van laadpalen eindigen lokaal bij het bastion, niet in het cloudplatform. Zo blijft de platforminterface gescheiden van de protocollen van afzonderlijke laadpalen.
+## Beveiligde verbindingen en passende apparatuur
 
-### Bastion: de grens van de locatie
+Versleuteling beschermt gegevens onderweg. Netwerkisolatie beperkt welke systemen de laadapparatuur kunnen bereiken. Toegangsbeheer bepaalt wie de diensten mag gebruiken. Deze maatregelen vullen elkaar aan; één ervan vervangt de andere niet.
 
-Het bastion bemiddelt tussen de laadpalen op locatie en het platform. Het beëindigt lokale OCPP-verbindingen van OEM-AC-laders en ontvangt de directe API-verbinding van onze eigen DC-laadpaal-APK. De WireGuard-overlay beveiligt het transport tussen cloud en locatie; daardoor zijn niet automatisch alle lokale apparaatprotocollen versleuteld.
+**Nieuwe OCPP-laders die wij verkopen ondersteunen minimaal OCPP 2.0.1.** OCPP 1.6J ondersteunen we uitsluitend als uitzondering voor bestaande AC-laders die een klant al bezit en wil behouden. De eigen DC-laders gebruiken de directe API. Zie het [OCPP-overzicht](/docs/technical/ocpp-overview).
 
-### APK: onze eigen DC-laadpaalsoftware
+<ArchitectureDiagram nl name="02-network-protocols" title="Privéverbinding en lokale laadapparatuur" description="Het bastion verbindt de afgeschermde locatie met het platform. Eigen DC gebruikt de directe API; nieuwe OCPP-laders ondersteunen minimaal OCPP 2.0.1. Bestaande AC-laders kunnen na beoordeling via de legacy-uitzondering worden opgenomen." />
 
-Onze eigen DC-APK gebruikt de directe API in plaats van OCPP. De verbinding naar het directe API-eindpunt van het bastion gebruikt HTTPS met wederzijdse TLS: de laadpaal presenteert een clientcertificaat. Dit geldt voor die verbinding, niet automatisch voor elke telemetrie- of besturingsinterface van de laadpaal.
+De mogelijkheden van oudere apparatuur hangen af van model en firmware. Een privéverbinding maakt een oudere lokale verbinding niet automatisch versleuteld. We beoordelen daarom de concrete apparatuur en de locatie voordat deze in gebruik worden genomen.
 
-<ArchitectureDiagram nl name="01-security-architecture" title="Cloud, bastion en eigen APK" description="De cloud ontvangt API-verkeer van de locatie. Het bastion vormt de locatiegrens. Onze eigen DC-APK authenticeert zich met een clientcertificaat bij de directe API van het bastion. OEM-AC gebruikt een apart lokaal OCPP-pad." />
+## Wat u zelf kunt regelen
 
-## Netwerkoverlay en protocollen
+- Houd het laadnetwerk gescheiden van kantoor- en gastennetwerken. Open geen publieke toegang naar laders of bastion.
+- Geef alleen bevoegde medewerkers toegang tot beheerfuncties en fysieke apparatuur.
+- Stem netwerkveranderingen en onderhoud af met Stroomlijnen, zodat de afgesproken beveiliging behouden blijft.
+- Meld onverwacht gedrag met de locatie, lader-ID en het tijdstip. Deel gevoelige technische informatie uitsluitend via de afgesproken supportkanalen.
 
-**Transportbeveiliging en applicatie-identiteit zijn verschillende lagen.** WireGuard verbindt het transport tussen locatie en cloud. Wederzijdse TLS geldt voor de directe API-verbinding van onze eigen APK. OEM-AC-laders krijgen die mogelijkheid niet automatisch doordat ze achter een bastion staan.
+Zie de [netwerkvereisten](/docs/technical/network-requirements) voor de voorbereiding met uw netwerkbeheerder. Specifieke instellingen en installatieafspraken worden bij de voorbereiding en oplevering gedeeld.
 
-<ArchitectureDiagram nl name="02-network-protocols" title="Netwerkoverlay en protocolgrenzen" description="Het bastion initieert platform-API-verkeer via de WireGuard-overlay. Op locatie maakt de eigen DC-APK verbinding met het bastion via HTTPS met wederzijdse TLS, terwijl OEM-AC OCPP gebruikt waarvan de verbinding lokaal bij het bastion eindigt. Oudere onversleutelde WebSocket-verbindingen zijn niet end-to-end versleuteld." />
+## Als de verbinding wegvalt
 
-### Waarom AC en DC apart staan
+Een storing in de platformverbinding betekent niet automatisch dat een lopende laadsessie is gestopt. Controleer het laadscherm en de lokale situatie. Of een nieuwe sessie zonder platformverbinding mag starten, hangt af van de afspraken voor de locatie.
 
-OEM-AC-firmware en onze eigen DC-APK zijn verschillende softwareomgevingen. Ondersteuning voor clientcertificaten kan niet voor de hele OEM-vloot worden aangenomen. Het gedocumenteerde ontwerp houdt de OEM-OCPP-verbinding binnen het locatienetwerk en vertaalt deze naar de platform-API. Als een oudere lokale verbinding een onversleutelde WebSocket-verbinding gebruikt, blijft die beperking bestaan: netwerkisolatie is geen versleuteling.
+Onze DC-laders bewaren sessiegegevens lokaal wanneer de verbinding wegvalt en kunnen deze na herstel doorgeven. Controleer de sessiestatus in het portaal zodra de verbinding terug is. Open tijdens het onderzoek geen directe internettoegang naar de apparatuur.
 
-## Wat deze diagrammen wel en niet aantonen
+## Beveiliging vraagt blijvende aandacht
 
-Beveiligingsmogelijkheden hangen af van het apparaatmodel, de firmware en de configuratie bij oplevering. De diagrammen leggen de architectuur uit; ze zijn geen beveiligingscertificering.
+Netwerkisolatie en versleuteling zijn onderdelen van een bredere aanpak. Fysieke toegang, softwareonderhoud, de gekozen apparatuur en zorgvuldig beheer blijven belangrijk. Deze uitleg is geen beveiligingscertificering en geen garantie dat ieder apparaat vrij is van kwetsbaarheden.
 
-Het protocoldiagram beschrijft authenticatie- en sessieverbindingen. Lokale Modbus-telemetrie, apparaatbesturing, EMS-veiligheidsfuncties en software-updates zijn afzonderlijke onderwerpen; het label voor wederzijdse TLS dekt die niet. We suggereren niet dat al het lokale verkeer versleuteld is of dat een netwerktunnel op zichzelf een besturingscommando autoriseert.
+Voor algemene achtergrond kunt u het [beveiligingsdocument van de Open Charge Alliance](https://openchargealliance.org/ocpp-info-whitepapers/ocpp-1-6-security-whitepaper-4th-edition/) raadplegen. Ons openbare [OpenCPO-project](https://opencpo.io/) geeft aanvullende context over onze benadering van beveiliging voor laadpaalexploitanten.
 
-## Sessie-integriteit en verbindingsverlies
-
-Het bastion controleert de apparaatidentiteit, vertaalt protocollen en buffert berichten op de locatie. Het EMS bepaalt het beschikbare laadvermogen. Het platform verwerkt sessieberichten via zijn API.
-
-- **Start van de sessie.** Een automatische start voor een goedgekeurd voertuig op onze DC-lader vereist een nieuwe fysieke aansluiting. Opnieuw opstarten van de laadapp terwijl het voertuig aangesloten blijft, mag geen tweede sessie aanmaken.
-- **Verbindingsverlies.** De DC-applicatie buffert sessieberichten en diagnostische meetwaarden lokaal. Of een nieuwe sessie offline mag starten, hangt af van het autorisatiebeleid op de locatie.
-- **Verbindingsherstel.** Gebufferde berichten kunnen opnieuw worden verstuurd. Het platform koppelt updates aan de juiste sessie op basis van de berichtbron, de identiteit van de lader en de oorspronkelijke starttijd.
-
-## Protocol en open source
-
-OCPP ondersteunt versleuteld transport. Er zijn ook publiek bereikbare implementaties aangetroffen die onversleutelde verbindingen accepteren. TLS beschermt de berichten onderweg. Netwerkisolatie beperkt daarnaast welke systemen elkaar kunnen bereiken. Zie het [beveiligingsdocument van de Open Charge Alliance](https://openchargealliance.org/ocpp-info-whitepapers/ocpp-1-6-security-whitepaper-4th-edition/) en het [veldonderzoek naar publiek bereikbare OCPP-diensten](https://flare.io/learn/resources/blog/growing-cybersecurity-threat-ev-charging-infrastructure).
-
-Ons [OpenCPO-project](https://opencpo.io/) documenteert apparaatgebonden certificaten, individuele intrekking en auditlogs voor laadpaalexploitanten. Welke maatregelen lokaal gelden, hangt af van de geïnstalleerde apparatuur en de locatieconfiguratie.
-
-## Verantwoordelijkheden op locatie
-
-Fysieke toegang, het lokale netwerk en de configuratie van elk geïnstalleerd apparaat blijven relevant. [Neem contact op met Stroomlijnen](https://stroomlijnen.nl/contact) voor de beoordeling van een concrete installatie. Beoordeel de werkelijke configuratie in plaats van de beveiliging af te leiden uit een algemeen diagram.
+[Neem contact op met Stroomlijnen](https://stroomlijnen.nl/contact) voor de beoordeling van uw locatie en de bijbehorende installatieafspraken.

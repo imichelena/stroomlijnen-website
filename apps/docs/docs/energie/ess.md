@@ -80,18 +80,19 @@ Bij een batterij in een gebouw zijn zowel brandveiligheid als elektrotechniek va
 
 Zie ook [Gemeente en verzekeraar](/docs/pandeneigenaren/gemeente-verzekeraar).
 
-## ESS 261: transportdocumentatie {#transport-documentation}
+## ESS 261: transport en veiligheidsinformatie {#transport-documentation}
 
-Het productdossier voor de **ESS 261 / fabrikantmodel GCC261K-125** (261 kWh, 125 kW) bevat de volgende documenten. Ze vermelden Shenzhen Hongjiali New Energy Co., Ltd. als fabrikant.
+Voor de **ESS 261 (261 kWh, 125 kW)** is documentatie beschikbaar over transportbeproevingen, vervoersclassificatie en veilige omgang.
 
-| Document | Referentie en uitgever | Reikwijdte |
-|---|---|---|
-| **UN 38.3-testrapport** | TSZ26GE053A01-01 · Shenzhen Tiansu Calibration and Testing · 21 augustus 2026 | Verwijst naar geverifieerde testgegevens van de interne batterijpakketten uit TSZ26GE053A02-01 volgens het UN Manual of Tests and Criteria, rev. 8, amendement 1, paragraaf 38.3. De testtabel vermeldt geslaagde T.1–T.8-tests op de toepasselijke pakket- en celniveaus. |
-| **UN 38.3-testoverzicht** | TSZ26GE053A01-03 · Shenzhen Tiansu · 21 augustus 2026 | Vat de transporttestresultaten voor het GCC261K-125-dossier samen en identificeert de batterij als 832 V, 314 Ah en 261 kWh. |
-| **Classificatie voor zeevervoer** | SEKSZ202608213985PXY560001 · Beijing DGM Air Transport Technology Development · 24 augustus 2026 | Classificeert het vermelde product als **UN 3480, lithium-ionbatterijen, klasse 9** volgens IMDG Code amendement 42-24. Het rapport vermeldt een geldigheid tot en met **31 december 2026**. |
-| **Veiligheidsinformatieblad (MSDS)** | TSZ26GE053A01-02 · Shenzhen Tiansu · 21 augustus 2026 | Informatie over gevaren, omgang, opslag, noodmaatregelen en vervoer. Het document vermeldt een geldigheid tot en met **31 december 2026**. |
+| Onderwerp | Wat dit voor u betekent |
+|---|---|
+| **UN 38.3** | Transportbeproevingen zijn gedocumenteerd voor de toepasselijke batterij- en celniveaus. |
+| **UN 3480 · klasse 9** | De batterij valt bij vervoer onder de classificatie voor lithium-ionbatterijen. Voor zeevervoer gelden de toepasselijke IMDG-voorwaarden. |
+| **Veiligheidsinformatieblad (MSDS)** | Beschrijft gevaren, veilige omgang, opslag, noodmaatregelen en vervoer. |
 
-**Wat dit betekent:** de batterijtransporttests en de classificatie als gevaarlijke goederen zijn gedocumenteerd. Een MSDS is een veiligheidsinformatieblad, geen productveiligheidscertificaat. Deze documenten vervangen niet de locatiegebonden beoordeling van brandveiligheid, installatie en verzekering. De volledige documenten zijn op verzoek beschikbaar; bij het regelen van vervoer wordt de voor de zending geldige editie gecontroleerd.
+Deze documenten ondersteunen een verantwoorde voorbereiding van het vervoer. Een veiligheidsinformatieblad is geen productveiligheidscertificaat; transportbeproevingen vervangen evenmin de beoordeling van brandveiligheid, installatie en verzekering op uw locatie.
+
+Relevante documentatie is op verzoek beschikbaar voor uw installateur, vervoerder of verzekeraar. Bij het regelen van vervoer worden de uitvoering en de op dat moment geldige voorwaarden en documenten gecontroleerd.
 
 ## Wat het kost en wat er gesubsidieerd wordt
 

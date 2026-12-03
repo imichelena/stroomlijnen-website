@@ -17,7 +17,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 | Verbinding | Wat de netwerkbeheerder moet regelen |
 |---|---|
-| AC-lader van een andere fabrikant naar bastion | Lokale bereikbaarheid op het laadnetwerk. De OCPP-verbinding eindigt bij het bastion. OCPP 1.6J is uitsluitend een uitzondering voor de integratie van bestaande AC-laders van de klant. |
+| AC-lader van een andere fabrikant naar bastion | Lokale bereikbaarheid op het laadnetwerk. De OCPP-verbinding eindigt bij het bastion. Voor nieuwe OCPP-laders geldt minimaal OCPP 2.0.1. OCPP 1.6J is uitsluitend een uitzondering voor de integratie van bestaande AC-laders van de klant. |
 | Stroomlijnen DC-lader naar bastion | Lokale bereikbaarheid voor de laadapplicatie van Stroomlijnen. Deze gebruikt de directe API. |
 | Bastion naar platform | Een betrouwbare uplink voor de uitgaande privétunnel. Via deze tunnel wisselt het bastion API-verkeer uit met het platform. |
 

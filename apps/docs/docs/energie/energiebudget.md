@@ -50,10 +50,6 @@ Met een reservering houdt u geen laadpaal vrij, maar **vermogen in de tijd**. Da
 - **Er wordt pessimistisch gerekend.** De haalbaarheid wordt getoetst tegen een ongunstige laadcurve, niet tegen het mooiste scenario.
 - **U krijgt een uitkomst, meer dan alleen ja of nee.** Bij het plannen van een gecontracteerde sessie hoort een resultaat met haalbaarheid, laadsnelheid, verwachte eindtijd, het slechtste geval en de speling in kWh.
 
-```
-{ haalbaar, snelheid_kw, klaar_om, slechtste_geval, speling_kwh, reden }
-```
-
 Is iets niet haalbaar, dan hoort u dat **vóór** de sessie begint — niet om 22:30 als de vrachtwagen nog niet vol is.
 
 ## Laadvensters

@@ -6,7 +6,7 @@ export default function ArchitectureDiagram({name, title, description, nl=false}
  const dialog=useRef<HTMLDialogElement>(null);
  const [zoom,setZoom]=useState(false);
  const enlarge=()=>{setZoom(false);dialog.current?.showModal();};
- const images=<><img className="architecture-light" src={base+'-light.svg?revision=dimensional-3'} width="1400" height="1060" alt={description} loading="lazy" decoding="async" /><img className="architecture-dark" src={base+'.svg?revision=dimensional-3'} width="1400" height="1060" alt={description} loading="lazy" decoding="async" /></>;
+ const images=<><img className="architecture-light" src={base+'-light.svg?revision=public-overview-4'} width="1400" height="1060" alt={description} loading="lazy" decoding="async" /><img className="architecture-dark" src={base+'.svg?revision=public-overview-4'} width="1400" height="1060" alt={description} loading="lazy" decoding="async" /></>;
  return <section className="architecture-section">
   <ArticleVisual topic={name==='01-security-architecture'?'security-layers':'security-protocols'} locale={nl?'nl':'en'} />
   <details className="architecture-reference"><summary>{nl?'Volledig referentiediagram en SVG-downloads':'Full reference diagram and SVG downloads'}</summary>
@@ -15,8 +15,8 @@ export default function ArchitectureDiagram({name, title, description, nl=false}
   <figcaption><strong>{title}</strong><p>{description}</p>
    <button type="button" className="button button--secondary" aria-haspopup="dialog" onClick={enlarge}>{nl?'Diagram vergroten':'Enlarge diagram'}</button>
    <p>{nl?'Het volledige diagram past in de pagina. Vergroot het voor details. De diagramlabels zijn in het Engels.':'The full diagram fits the page. Enlarge it to inspect the details.'}</p>
-   <a href={base+'-light.svg?revision=dimensional-3'} target="_blank" rel="noopener noreferrer">{nl?'Open licht diagram (SVG)':'Open light diagram (SVG)'}</a>{' · '}
-   <a href={base+'.svg?revision=dimensional-3'} target="_blank" rel="noopener noreferrer">{nl?'Open donker diagram (SVG)':'Open dark diagram (SVG)'}</a>
+   <a href={base+'-light.svg?revision=public-overview-4'} target="_blank" rel="noopener noreferrer">{nl?'Open licht diagram (SVG)':'Open light diagram (SVG)'}</a>{' · '}
+   <a href={base+'.svg?revision=public-overview-4'} target="_blank" rel="noopener noreferrer">{nl?'Open donker diagram (SVG)':'Open dark diagram (SVG)'}</a>
   </figcaption>
   <dialog ref={dialog} className="architecture-dialog" aria-label={title}>
    <div className="architecture-dialog-toolbar"><strong>{title}</strong><button type="button" onClick={()=>setZoom(!zoom)}>{zoom?(nl?'Passend maken':'Fit diagram'):(nl?'Inzoomen':'Zoom in')}</button><button type="button" onClick={()=>dialog.current?.close()}>{nl?'Sluiten':'Close'}</button></div>

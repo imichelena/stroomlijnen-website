@@ -1208,23 +1208,23 @@
           "en": "Custom DC"
         },
         "text": {
-          "nl": "Onze DC-APK maakt lokaal verbinding met de directe API van het bastion via HTTPS met wederzijdse TLS. Het bastion verzorgt het platformverkeer.",
-          "en": "Our DC APK connects locally to the bastion’s direct API using HTTPS with mutual TLS. The bastion handles platform traffic."
+          "nl": "Onze DC-laders gebruiken een directe API naar het lokale bastion. Het bastion verzorgt de beveiligde verbinding met het platform.",
+          "en": "Our DC chargers use a direct API to the local bastion. The bastion manages the secure connection to the platform."
         },
         "nodes": [
           {
             "icon": "charger",
             "label": {
-              "nl": "Eigen DC-APK",
-              "en": "Custom DC APK"
+              "nl": "Stroomlijnen DC-lader",
+              "en": "Stroomlijnen DC charger"
             },
             "asset": "dc"
           },
           {
             "icon": "shield",
             "label": {
-              "nl": "Bastion\nDirecte API · mTLS",
-              "en": "Bastion\nDirect API · mTLS"
+              "nl": "Bastion\nBeveiligde verbinding",
+              "en": "Bastion\nSecure connection"
             },
             "asset": "ems"
           },
@@ -1238,8 +1238,8 @@
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform-API",
-              "en": "Platform API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]
@@ -1247,27 +1247,27 @@
       {
         "icon": "network",
         "label": {
-          "nl": "OEM AC",
-          "en": "OEM AC"
+          "nl": "AC-laders",
+          "en": "AC chargers"
         },
         "text": {
-          "nl": "OCPP van OEM-AC-laders eindigt lokaal bij het bastion. Het cloudplatform ontvangt API-verkeer, geen rechtstreekse OCPP-verbinding van de lader.",
-          "en": "OEM AC OCPP terminates locally at the bastion. The cloud platform receives API traffic, not a direct charger OCPP connection."
+          "nl": "OCPP van AC-laders eindigt lokaal bij het bastion. De laders hebben geen rechtstreekse verbinding met een publiek OCPP-eindpunt.",
+          "en": "AC charger OCPP terminates locally at the bastion. Chargers do not connect directly to a public OCPP endpoint."
         },
         "nodes": [
           {
             "icon": "charger",
             "label": {
-              "nl": "OEM AC\nLokale OCPP",
-              "en": "OEM AC\nLocal OCPP"
+              "nl": "AC-lader\nLokale OCPP",
+              "en": "AC charger\nLocal OCPP"
             },
             "asset": "ac"
           },
           {
             "icon": "shield",
             "label": {
-              "nl": "Bastion\nProtocolbeëindiging",
-              "en": "Bastion\nProtocol termination"
+              "nl": "Lokaal bastion",
+              "en": "Local bastion"
             },
             "asset": "ems"
           },
@@ -1281,8 +1281,8 @@
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform-API",
-              "en": "Platform API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]
@@ -1342,23 +1342,23 @@
           "en": "Device identity"
         },
         "text": {
-          "nl": "Wederzijdse TLS hoort bij de eigen APK-verbinding met de directe API. Dit label geldt niet automatisch voor andere lokale protocollen.",
-          "en": "Mutual TLS applies to the custom APK’s direct API connection. It does not automatically apply to other local protocols."
+          "nl": "Apparaatidentiteit en toegangsrechten worden gecontroleerd voordat communicatie wordt toegestaan. De beschikbare beveiligingsfuncties hangen af van het apparaat en de configuratie.",
+          "en": "Device identity and permissions are checked before communication is allowed. Available security features depend on equipment and configuration."
         },
         "nodes": [
           {
             "icon": "charger",
             "label": {
-              "nl": "Eigen DC-APK",
-              "en": "Custom DC APK"
+              "nl": "Stroomlijnen DC-lader",
+              "en": "Stroomlijnen DC charger"
             },
             "asset": "dc"
           },
           {
             "icon": "shield",
             "label": {
-              "nl": "Bastion\nDirecte API · mTLS",
-              "en": "Bastion\nDirect API · mTLS"
+              "nl": "Bastion\nBeveiligde verbinding",
+              "en": "Bastion\nSecure connection"
             },
             "asset": "ems"
           }
@@ -1371,8 +1371,8 @@
           "en": "Cloud transport"
         },
         "text": {
-          "nl": "Het bastion initieert platform-API-verkeer via de private WireGuard-overlay. De tunnel gebruikt een onderliggende uplink; privé betekent niet fysiek losgekoppeld.",
-          "en": "The bastion initiates platform API traffic over the private WireGuard overlay. The tunnel uses an underlying uplink; private does not mean air-gapped."
+          "nl": "Het bastion verbindt de locatie via een versleutelde private tunnel met het platform. De tunnel gebruikt een internetverbinding; de apparaten zijn daardoor niet rechtstreeks vanaf internet bereikbaar.",
+          "en": "The bastion connects the site to the platform through an encrypted private tunnel. The tunnel uses an Internet connection without making site equipment directly reachable from the Internet."
         },
         "nodes": [
           {
@@ -1386,15 +1386,15 @@
           {
             "icon": "network",
             "label": {
-              "nl": "WireGuard-overlay",
-              "en": "WireGuard overlay"
+              "nl": "Private tunnel",
+              "en": "Private tunnel"
             }
           },
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform-API",
-              "en": "Platform API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]
@@ -1420,15 +1420,15 @@
           {
             "icon": "shield",
             "label": {
-              "nl": "Lokale beëindiging",
-              "en": "Local termination"
+              "nl": "Lokaal bastion",
+              "en": "Local bastion"
             }
           },
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform via API",
-              "en": "Platform via API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]
@@ -1575,16 +1575,16 @@
           {
             "icon": "charger",
             "label": {
-              "nl": "OEM AC\nLokale OCPP",
-              "en": "OEM AC\nLocal OCPP"
+              "nl": "AC-lader\nLokale OCPP",
+              "en": "AC charger\nLocal OCPP"
             },
             "asset": "ac"
           },
           {
             "icon": "shield",
             "label": {
-              "nl": "Bastion\nProtocolbeëindiging",
-              "en": "Bastion\nProtocol termination"
+              "nl": "Lokaal bastion",
+              "en": "Local bastion"
             },
             "asset": "ems"
           },
@@ -1598,8 +1598,8 @@
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform-API",
-              "en": "Platform API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]
@@ -1633,8 +1633,8 @@
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform-API",
-              "en": "Platform API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]
@@ -1653,16 +1653,16 @@
           {
             "icon": "charger",
             "label": {
-              "nl": "Eigen DC-APK",
-              "en": "Custom DC APK"
+              "nl": "Stroomlijnen DC-lader",
+              "en": "Stroomlijnen DC charger"
             },
             "asset": "dc"
           },
           {
             "icon": "shield",
             "label": {
-              "nl": "Bastion\nDirecte API · mTLS",
-              "en": "Bastion\nDirect API · mTLS"
+              "nl": "Bastion\nBeveiligde verbinding",
+              "en": "Bastion\nSecure connection"
             },
             "asset": "ems"
           },
@@ -1676,8 +1676,8 @@
           {
             "icon": "cloud",
             "label": {
-              "nl": "Platform-API",
-              "en": "Platform API"
+              "nl": "Platform",
+              "en": "Platform"
             }
           }
         ]

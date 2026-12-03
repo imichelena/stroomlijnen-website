@@ -23,7 +23,7 @@ The controller allocates charging power. Electricity flows through cables and th
 
 ## The core: one budget, continuously measured
 
-The system works with a single figure that is determined anew all the time:
+A simplified way to understand the headroom available for charging is:
 
 ```
 headroom = ceiling − measured draw + what the battery can contribute
@@ -32,9 +32,9 @@ headroom = ceiling − measured draw + what the battery can contribute
 A few properties that matter here:
 
 - **Per phase, not just the total.** Your connection is a fuse per phase. A neatly balanced total can still blow a single phase. That is why the **tightest phase** is decisive.
-- **From measurement, not from a spreadsheet.** The ceiling comes from the meter, not from an assumption about what the building "usually" does.
-- **With an expiry date.** Every allocation is valid briefly and must be confirmed again. An old measurement is not permission.
-- **One owner per figure.** There is exactly one component that determines how much a charge point may draw. Two systems both setting a limit is asking for trouble.
+- **Current measurements.** Charging power follows measured consumption and configured site limits, rather than relying only on what the building usually consumes.
+- **Adapting to demand.** When the building needs more power, less may remain for charging. Charging power can increase again when headroom becomes available.
+- **Coordinated use.** Charging, generation and storage are considered together so that available capacity fits the way the site is used.
 
 ## Admitting versus limiting
 
@@ -42,7 +42,7 @@ This distinction explains most of the confusion among users:
 
 | | **Admission** (on plugging in) | **Limiting** (continuous) |
 |---|---|---|
-| When | Once, when the session starts | Continuously, every second |
+| When | When the session starts | Throughout charging |
 | Question | Can this session be served at all? | How much power may go to it now? |
 | With too little headroom | The session does not start | The session slows down, but does not stop |
 
@@ -65,24 +65,22 @@ We do not let a session quietly stall without you knowing. If the power has to g
 
 ## If something is wrong with the measurement
 
-An EMS that keeps calculating on an old measurement is more dangerous than an EMS that stops. That is why these rules apply:
+Reliable measurements are needed to determine available charging power. A fault may therefore limit or interrupt charging. What you experience depends on the installation and the type of fault.
 
 | Situation | What the system does |
 |---|---|
-| Meter briefly provides no data | Maintain the last good budget, block increases |
-| Meter stays away | Increases set to zero, current limits remain in place |
-| Verification fails | Transmission freezes at the last good value and an alert is issued |
-| Cloud or internet down | The control system on site keeps running; sessions continue to work and are processed later |
-| Storage or logging broken | New sessions are refused instead of started "blind" |
+| Measurements are missing or unreliable | Available charging power may be limited. Follow the message on the charger or in the portal. |
+| A fault persists | Have the installation checked and report the fault through the agreed service channels. Charging or starting new sessions may be restricted. |
+| The internet connection is lost | Local control can continue. Portal data may update later; whether a new session can start offline depends on the site's arrangements and configuration. |
 
-The last one sounds strict, but it is the only way to demonstrate afterwards what happened. Every limit, every refusal and every restriction is recorded with a reason.
+Fault behavior and offline-charging capabilities are agreed for your site during commissioning.
 
 ## What you notice of it
 
-- **No blown fuses**, because the ceiling comes from a live measurement
+- **Protecting the connection** — charging power follows measured consumption and site limits
 - **Honest expectations** — a lower charging speed with an accurate end time instead of a silent stop
 - **Evidence afterwards** — for each session it can be traced why it was limited
-- **Charging without internet** — the loop runs on site, not in the cloud
+- **Local control** — control runs on site; offline-charging capabilities are agreed for each installation
 
 ## EMS and the GACS building-automation requirements
 

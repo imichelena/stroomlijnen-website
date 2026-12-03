@@ -103,7 +103,7 @@ In concrete terms this means:
 
 ### Publication of charging point data
 
-Under the European **AFIR** regulation, publicly accessible charging points must be registered with the national access point (in the Netherlands the **NDW**). That process is under way; once it is complete, our public charging points will appear in the common maps and apps. See [Finding a charging space](/en/docs/locations/finding-charger).
+Under the European **AFIR** regulation, publicly accessible charging points must be registered with the national access point (in the Netherlands the **NDW**). Check current locations and access conditions before travelling; not every map or app shows every charging point. See [Finding a charging space](/en/docs/locations/finding-charger).
 
 ## Common mistakes when reading offers
 

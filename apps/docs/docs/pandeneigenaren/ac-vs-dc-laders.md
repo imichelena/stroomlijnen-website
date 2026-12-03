@@ -37,7 +37,7 @@ Die keuze bepaalt onder meer het laadvermogen en de benodigde apparatuur.
 | Geschikt voor snel bijladen | Nee | Ja |
 
 :::note Grote prijsverschillen vragen om een zorgvuldige vergelijking
-Voor een 60 kW DC-lader bestaan offertes van rond de € 50.000 (Europees, inclusief installatie en service) en inkoopprijzen van enkele duizenden euro's (directe import uit Azië, exclusief transport, inklaring en inbedrijfname). Dat verschil is geen "afzetterij": het zit in marge, certificering, service, garantie en wie het risico draagt als er iets stukgaat. Vergelijk dus nooit alleen het getal op de offerte.
+Vergelijk offertes op de complete levering: laadapparatuur, installatie, inbedrijfname, productdocumentatie, garantie en service. Een lage prijs voor alleen de hardware zegt weinig over de totale kosten tijdens het gebruik. Laat duidelijk vastleggen welke werkzaamheden en ondersteuning zijn inbegrepen.
 :::
 
 ## De boordlader is de bottleneck bij AC

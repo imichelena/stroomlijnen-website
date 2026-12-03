@@ -41,7 +41,7 @@ const config: Config = {
   themes: [
     '@docusaurus/theme-mermaid',
     [
-      require.resolve('@easyops-cn/docusaurus-search-local'),
+      '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
         language: ['en', 'nl'],
@@ -56,7 +56,7 @@ const config: Config = {
     ],
   ],
 
-  clientModules: [require.resolve('./src/clientModules/reading.js'), require.resolve('../shared/visual.js')],
+  clientModules: ['./src/clientModules/reading.js', '../shared/visual.js'],
 
   headTags: [
     {

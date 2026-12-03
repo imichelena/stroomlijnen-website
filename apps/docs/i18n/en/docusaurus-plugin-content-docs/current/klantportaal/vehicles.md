@@ -60,7 +60,7 @@ The session history is retained for your records; you do not lose historical dat
 
 ## What you cannot configure
 
-We are honest about this, because the previous documentation suggested more:
+The following settings are not available in the portal:
 
 - **No charging power per vehicle** — the power is determined by the EMS and by what the vehicle requests
 - **No SoC target per vehicle** — the vehicle determines the level to which it charges

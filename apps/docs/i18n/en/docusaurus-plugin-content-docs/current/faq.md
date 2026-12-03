@@ -96,7 +96,7 @@ Not today. Bidirectional charging is future functionality; we do not claim it as
 At [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl). There is no self-registration; you receive access during onboarding. See [Customer Portal](/en/docs/klantportaal/overview).
 
 ### Is there an app?
-Drivers can start with a QR code. There is no Stroomlijnen app in the app stores; if you see one mentioned somewhere, that is no longer correct.
+Drivers can start with a QR code. There is no Stroomlijnen app in the app stores.
 
 ### Is there an API?
 No public API with documentation and self-service keys. You can export CSV, and a link is possible on request. See [Integrations and data export](/en/docs/technical/integration).

@@ -11,7 +11,7 @@ import ArticleVisual from '@site/src/components/ArticleVisual';
 
 # From decision to first charging session
 
-Installing a charging point is not an installation of a few days; it is a process with a long delivery time. Realistically allow **four to six months** from first conversation to first session. Anyone who promises eight weeks here has never had a charging point shipped from Asia.
+Installing a charging point is not an installation of a few days; it is a process with a long delivery time. Realistically allow **four to six months** from first conversation to first session. Production and transport of the charging equipment account for a significant part of that lead time.
 
 <ArticleVisual topic="pandeneigenaren/installatie" locale="en" />
 
@@ -19,7 +19,7 @@ Installing a charging point is not an installation of a few days; it is a proces
 
 <ConceptDiagram kind="installation" locale="en" />
 
-Steps 3 to 5 partly run in parallel, but the delivery time from Asia is the hard limit: nothing can be gained there.
+Steps 3 to 5 partly run in parallel, but production and transport remain important to the schedule.
 
 ## 1. Intake and data analysis
 
@@ -47,13 +47,7 @@ See [Subsidies](/en/docs/pandeneigenaren/subsidies) for amounts, conditions and 
 
 ## 4–5. Order, production and transport
 
-Our DC chargers come from **Hongjiali (HGL)** in China. That is deliberate: it is the reason a 120 kW charger has become affordable instead of an investment that does not fit a culture budget.
-
-- Production time: **6–8 weeks**
-- Sea transport to Rotterdam: **approximately 25 days**
-- After that: customs clearance, transport to the location, receipt check
-
-Do not expect daily updates in this phase — for weeks nothing visible happens. That is normal.
+Discuss the expected delivery time when placing your order. Availability, production and transport all affect the schedule. Equipment is checked on receipt before installation begins. Coordinate your installer’s work with the confirmed delivery.
 
 ## 6. Installation and connection
 

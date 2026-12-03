@@ -69,7 +69,7 @@ Report the installation **proactively**. Not because we require it, but because 
 
 ### What you should *not* claim
 
-The previous version of this page was full of sentences like this. They have been removed, because they cannot be substantiated:
+Avoid general guarantees that you cannot substantiate:
 
 - ~~"The charging point does not increase the fire risk"~~ — ask your insurer
 - ~~"In practice this does not lead to a premium increase"~~ — that is a statement on behalf of your insurer

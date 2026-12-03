@@ -66,12 +66,12 @@ See [From decision to first charging session](/en/docs/pandeneigenaren/installat
 
 An important difference from a standard provider: we do not start with a package but with **your figures**. Your quarter-hour data shows how much room there really is, and when.
 
-Two examples from practice to show how differently that can turn out:
+The outcome differs by site:
 
-- A location with a **connection of 156 kW and a measured peak of 175 kW** — so it sits structurally above its contract. There, the first gain is to be had from smoothing, and only afterwards from charging.
-- A location with a **connection of 60 kW and a measured peak of 33 kW** — there, room is left over at night, and more is possible than the owner thought.
+- If a building already exceeds its contracted capacity, its peak demand must first be reduced to create room for charging.
+- If a building uses little power outside operating hours, unused capacity may already be available for charging points.
 
-The same question, two opposite answers. That is why an analysis beforehand is not a sales conversation but the first real piece of work.
+That is why the design starts with an analysis of consumption throughout the day, so the solution fits your site.
 
 ## Further reading
 

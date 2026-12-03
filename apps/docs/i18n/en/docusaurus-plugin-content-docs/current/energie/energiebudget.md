@@ -50,10 +50,6 @@ A reservation does not reserve a charge point, but **power over time**. That has
 - **The calculation is pessimistic.** Feasibility is tested against an unfavourable charging curve, not against the best-case scenario.
 - **You get an outcome, not a yes/no.** Planning a contracted session produces a result with feasibility, charging speed, expected end time, the worst case and the margin in kWh.
 
-```
-{ feasible, speed_kw, ready_at, worst_case, margin_kwh, reason }
-```
-
 If something is not feasible, you hear about it **before** the session starts — not at 22:30 when the truck is not yet full.
 
 ## Charging windows

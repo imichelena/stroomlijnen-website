@@ -47,13 +47,7 @@ Zie [Subsidies](/docs/pandeneigenaren/subsidies) voor bedragen, voorwaarden en d
 
 ## 4–5. Bestelling, productie en transport
 
-Onze DC-laders komen van **Hongjiali (HGL)** uit China. Dat is bewust: het is de reden dat een 120 kW-lader betaalbaar is geworden in plaats van een investering die niet in een cultuurbudget past.
-
-- Productietijd: **6–8 weken**
-- Zeetransport naar Rotterdam: **circa 25 dagen**
-- Daarna: inklaring, transport naar de locatie, ontvangstcontrole
-
-Tijdens productie en transport kan het enkele weken duren voordat een volgende stap zichtbaar is.
+Bespreek bij uw bestelling de verwachte levertijd. Beschikbaarheid, productie en transport bepalen mede de planning. De apparatuur wordt bij ontvangst gecontroleerd voordat de installatie begint. Stem de werkzaamheden van uw installateur af op de bevestigde levering.
 
 ## 6. Installatie en aansluiting
 

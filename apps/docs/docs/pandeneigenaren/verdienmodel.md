@@ -54,7 +54,7 @@ U verhuurt de ruimte en het vermogen aan een exploitant voor een vast bedrag, on
 Aantrekkelijk als u zekerheid wilt en niet wilt meeprofiteren van groei.
 
 :::note Waarom hier geen bedragen staan
-Opbrengsten per kWh en per maand verschillen per locatie, contractduur en jaar. Getallen in een kennisbank verouderen en worden dan gebruikt in onderhandelingen waar ze niet meer kloppen. Uw concrete voorstel komt uit een berekening op basis van uw eigen gegevens; daarbij krijgt u een onderbouwing voor uw situatie.
+Opbrengsten per kWh en per maand verschillen per locatie, contractduur en jaar. Uw voorstel bevat een berekening op basis van uw eigen gegevens, met de aannames en een onderbouwing voor uw situatie.
 :::
 
 ## De ERE-opbrengst

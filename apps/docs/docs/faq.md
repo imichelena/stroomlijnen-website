@@ -96,7 +96,7 @@ Niet vandaag. Bidirectioneel laden is toekomstige functionaliteit; we claimen he
 Op [portal.stroomlijnen.nl](https://portal.stroomlijnen.nl). Er is geen zelfregistratie; toegang krijgt u bij de inrichting van uw account. Zie [Klantportaal](/docs/klantportaal/overview).
 
 ### Is er een app?
-Chauffeurs kunnen starten met een QR-code. Er is geen Stroomlijnen-app in de app stores; als u die ergens genoemd ziet, klopt dat niet meer.
+Chauffeurs kunnen starten met een QR-code. Er is geen Stroomlijnen-app in de app stores.
 
 ### Is er een API?
 Geen openbare API met documentatie en selfservice-sleutels. U kunt wel CSV exporteren, en op aanvraag is een koppeling mogelijk. Zie [Koppelingen en data-export](/docs/technical/integration).
