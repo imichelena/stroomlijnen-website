@@ -2,9 +2,9 @@
 
 `ArticleVisual` provides localized process guides, selectable communication routes and an illustrative charging curve. `content.json` holds Dutch and English labels, descriptions and optional guide links. Keep factual boundaries consistent with the surrounding article.
 
-Visual refresh, 3 December 2026: the shared icon library contains 20 editable dimensional SVG illustrations with coordinated navy, steel and sage materials, bevels and contact shadows. Each instance has unique gradient/filter IDs. Product nodes use approved AC, DC and EMS renders under `static/img/products`; generic vehicle batteries remain generic, and legacy customer equipment is not depicted as new Stroomlijnen stock. Never regenerate approved hardware just to resize it.
+Visual refresh, 3 December 2026: diagrams share a cartoon illustration family with navy outlines, pale faces, shallow cel shading and small contact shadows. `Icon.tsx` provides editable SVG concepts and seven optimized transparent equipment illustrations under `static/img/icons/`: CCS2 connector, meter, distribution board, DC charger, AC charger, ESS cabinet and EMS controller. The product icons follow our own hardware silhouettes. `dc`, `ac`, `ess` and `ems` identify those products; `charger` and `battery` remain generic for customer-owned equipment and vehicle batteries. Do not mix product photographs into illustrated flow nodes.
 
-The first-session guide pairs the approved DC charger render with the active step illustration. A separately expandable, labelled capture of the real welcome screen is available as a reference; its interface has not been redesigned or translated into a fictional screenshot. The app redesign belongs to a separate task.
+The first-session guide pairs the DC charger icon with the active step illustration. A separately expandable, labelled capture of the real welcome screen remains a photographic reference; its interface has not been redesigned or translated into a fictional screenshot. The app redesign belongs to a separate task.
 
 Dimensional step transitions, moving route markers and energy-allocation transitions explain the active selection. Automatic movement is limited to the discovery sequence and respects reduced-motion and manual takeover. Static technical references retain their full labels, downloadable SVGs and enlargement controls.
 

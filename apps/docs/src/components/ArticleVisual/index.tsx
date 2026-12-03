@@ -28,7 +28,7 @@ export default function ArticleVisual({topic, locale}: {topic:string; locale?:st
   <div className="doc-visual-heading"><span>{en?'Explore the explanation':'Bekijk stap voor stap'}</span><strong id={`${id}-title`}>{visual.title[lang]}</strong></div>
   <DiscoveryCue state={discovery.state} stop={discovery.stop} en={en}/>
   {topic==='getting-started/first-session' && <div className="doc-session-scene">
-   <div className="doc-session-product"><img src={`${productBase}dc-120.webp`} width="960" height="640" alt={en?'Stroomlijnen DC fast charger with two CCS connectors':'Stroomlijnen DC-snellader met twee CCS-stekkers'}/><span>Stroomlijnen · DC</span></div>
+   <div className="doc-session-product"><Icon name="dc"/><span>Stroomlijnen · DC</span></div>
    <div className="doc-session-action"><span className="doc-session-number">0{active+1} / 04</span><div className="doc-session-object" key={active}><Icon name={selected.icon}/></div><strong>{selected.label[lang]}</strong><span className="doc-session-progress" aria-hidden="true">{visual.steps.map((_,i)=><i key={i} data-current={i===active || undefined}/>)}</span></div>
   </div>}
   {visual.kind==='curve' && <svg className="doc-visual-curve" viewBox="0 0 640 220" role="img" aria-label={en?'Illustrative charging curve: power rises, holds, tapers, then stops.':'Illustratieve laadcurve: vermogen stijgt, blijft stabiel, neemt af en stopt.'}>
@@ -46,7 +46,7 @@ export default function ArticleVisual({topic, locale}: {topic:string; locale?:st
   {route && <div className="doc-visual-route" data-blocked={selected.blocked || undefined} aria-label={en?'Selected communication path':'Geselecteerd communicatiepad'}>
    {route.map((node,index)=><React.Fragment key={`${active}-${index}`}>
     {index>0 && <span className="doc-visual-connector" aria-hidden="true"><i/></span>}
-    <div className="doc-visual-node">{node.asset ? <span className={`doc-product-art doc-product-${node.asset}`}>{node.asset==='ems' ? <svg viewBox="432 110 696 800" aria-hidden="true"><image href={`${productBase}ems-edge-e410.webp`} width="1536" height="1024"/></svg> : <img src={`${productBase}${node.asset==='ac'?'ac-stroomlijnen-studio':'dc-120'}.webp`} alt="" loading="lazy"/>}</span> : <Icon name={node.icon}/>}<strong>{node.label[lang]}</strong></div>
+    <div className="doc-visual-node"><Icon name={node.asset || node.icon}/><strong>{node.label[lang]}</strong></div>
    </React.Fragment>)}
   </div>}
   <div id={`${id}-detail`} className="doc-visual-detail" aria-live="polite" aria-atomic="true"><strong>{selected.label[lang]}</strong><p>{selected.text[lang]}</p>

@@ -1202,7 +1202,7 @@
     },
     "steps": [
       {
-        "icon": "charger",
+        "icon": "dc",
         "label": {
           "nl": "Eigen DC",
           "en": "Custom DC"
@@ -1422,7 +1422,8 @@
             "label": {
               "nl": "Lokaal bastion",
               "en": "Local bastion"
-            }
+            },
+            "asset": "ems"
           },
           {
             "icon": "cloud",
@@ -1562,7 +1563,7 @@
     },
     "steps": [
       {
-        "icon": "charger",
+        "icon": "ac",
         "label": {
           "nl": "Nieuw: ≥ 2.0.1",
           "en": "New: ≥ 2.0.1"
@@ -1640,7 +1641,7 @@
         ]
       },
       {
-        "icon": "network",
+        "icon": "dc",
         "label": {
           "nl": "Eigen DC: API",
           "en": "Custom DC: API"
@@ -1713,7 +1714,7 @@
             }
           },
           {
-            "icon": "charger",
+            "icon": "ac",
             "label": {
               "nl": "AC-laadpunt",
               "en": "AC charge point"
@@ -1736,7 +1737,7 @@
         ]
       },
       {
-        "icon": "charger",
+        "icon": "dc",
         "label": {
           "nl": "DC: in de lader",
           "en": "DC: in the charger"
@@ -1754,7 +1755,7 @@
             }
           },
           {
-            "icon": "charger",
+            "icon": "dc",
             "label": {
               "nl": "DC-snellader\nAC → DC",
               "en": "DC fast charger\nAC → DC"

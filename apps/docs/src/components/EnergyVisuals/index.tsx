@@ -20,16 +20,9 @@ function FigureHeader({eyebrow, model}: {eyebrow:string; model:string}) {
  return <div className={styles.header}><span className={styles.eyebrow}><i aria-hidden="true"/>{eyebrow}</span><span className={styles.model}>{model}</span></div>;
 }
 
-// Reframe the approved product pixels; do not redraw or regenerate the hardware.
+// Use the shared cartoon family for every node in an illustrated flow.
 function EnergyArtwork({kind}: {kind:string}) {
- const image = useBaseUrl(kind === 'bastion' ? '/img/products/ems-edge-e410.webp' : '/img/products/dc-120.webp');
- return <span className={styles.objectArtwork} data-product={kind === 'bastion' || kind === 'charger' || undefined} aria-hidden="true">
-  {kind === 'bastion' || kind === 'charger'
-   ? <svg viewBox={kind === 'bastion' ? '432 110 696 800' : '235 0 510 640'} aria-hidden="true" focusable="false">
-      <image href={image} width={kind === 'bastion' ? 1536 : 960} height={kind === 'bastion' ? 1024 : 640}/>
-     </svg>
-   : <Icon name={kind}/>}
- </span>;
+ return <span className={styles.objectArtwork} aria-hidden="true"><Icon name={kind === 'charger' ? 'dc' : kind}/></span>;
 }
 
 const layerArtwork = [
@@ -212,7 +205,7 @@ export function DayFlow({locale}: EnergyVisualProps = {}) {
         <div className={styles.balance}>
           <label className={styles.storageControl}>
             <input type="checkbox" checked={storageEnabled} onChange={event => setStorageEnabled(event.target.checked)} />
-            {c.storageEnabled}
+            <span className={styles.storageIcon}><Icon name="ess"/></span>{c.storageEnabled}
           </label>
           <div className={styles.balanceColumns}>
             <FlowColumn title={c.supply} total={flow.supplyKw} segments={supply} />
