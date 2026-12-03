@@ -56,7 +56,7 @@ export default function ConceptDiagram({kind, locale='nl', measured=false}: Prop
   {kind==='tour'&&<ol className="concept-journey">
    <li>{node('building',en?'Home base':'Thuisbasis',en?'Leave with a full battery':'Met een volle accu vertrekken')}</li>
    <li>{node('charger',en?'Theatre / venue':'Theater / locatie',en?'Charge during get-in, show and get-out':'Laden tijdens opbouw, voorstelling en afbouw')}</li>
-   <li>{node('battery',en?'Back to base':'Terug naar de thuisbasis',en?'Top up at home if needed':'Eventueel thuis bijladen')}</li>
+   <li>{node('truck',en?'Back to base':'Terug naar de thuisbasis',en?'Top up at home if needed':'Eventueel thuis bijladen')}</li>
   </ol>}
   {kind==='roaming'&&<div className="concept-roaming-stages">
    <div className="concept-roaming-pair"><div className="concept-node">{node('card',en?'Driver’s card':'Pas van de chauffeur','eMSP A')}</div><span className="concept-arrow" aria-hidden="true">→</span><div className="concept-node">{node('charger',en?'Charge point':'Laadpunt','CPO B')}</div></div>

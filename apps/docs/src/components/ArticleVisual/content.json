@@ -167,7 +167,7 @@
         }
       },
       {
-        "icon": "car",
+        "icon": "van",
         "label": {
           "nl": "Wagenpark",
           "en": "Fleet"
@@ -201,7 +201,7 @@
     },
     "steps": [
       {
-        "icon": "car",
+        "icon": "van",
         "label": {
           "nl": "Gegevens",
           "en": "Details"
@@ -460,7 +460,7 @@
         }
       },
       {
-        "icon": "car",
+        "icon": "van",
         "label": {
           "nl": "Voertuig past",
           "en": "Vehicle fits"
@@ -483,7 +483,7 @@
     },
     "steps": [
       {
-        "icon": "car",
+        "icon": "van",
         "label": {
           "nl": "Goed parkeren",
           "en": "Park correctly"
@@ -573,7 +573,7 @@
     },
     "steps": [
       {
-        "icon": "car",
+        "icon": "truck",
         "label": {
           "nl": "Route en voertuig",
           "en": "Route and vehicle"
@@ -854,7 +854,7 @@
     },
     "steps": [
       {
-        "icon": "car",
+        "icon": "truck",
         "label": {
           "nl": "Voertuig en inzet",
           "en": "Vehicle and duty"
@@ -910,7 +910,7 @@
         }
       },
       {
-        "icon": "car",
+        "icon": "van",
         "label": {
           "nl": "Gegevens aanvullen",
           "en": "Complete details"
@@ -1790,7 +1790,7 @@
     },
     "steps": [
       {
-        "icon": "car",
+        "icon": "van",
         "label": {
           "nl": "EVCCID",
           "en": "EVCCID"
@@ -1801,7 +1801,7 @@
         },
         "nodes": [
           {
-            "icon": "car",
+            "icon": "van",
             "label": {
               "nl": "Voertuig · EVCCID",
               "en": "Vehicle · EVCCID"
@@ -1836,7 +1836,7 @@
         },
         "nodes": [
           {
-            "icon": "car",
+            "icon": "van",
             "label": {
               "nl": "Voertuigcertificaat",
               "en": "Vehicle certificate"
@@ -1871,7 +1871,7 @@
     },
     "steps": [
       {
-        "icon": "car",
+        "icon": "truck",
         "label": {
           "nl": "EVCCID",
           "en": "EVCCID"
@@ -1882,7 +1882,7 @@
         },
         "nodes": [
           {
-            "icon": "car",
+            "icon": "truck",
             "label": {
               "nl": "Voertuig · EVCCID",
               "en": "Vehicle · EVCCID"
@@ -1917,7 +1917,7 @@
         },
         "nodes": [
           {
-            "icon": "car",
+            "icon": "truck",
             "label": {
               "nl": "Voertuigcertificaat",
               "en": "Vehicle certificate"
