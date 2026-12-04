@@ -40,6 +40,7 @@ const [px,py] = pos.platform;
     <filter id={`${id}-shadow`} x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0c2340" flood-opacity=".12"/></filter>
     <clipPath id={`${id}-dc-clip`}><rect x={dx+8} y={dy+8} width={dw-16} height="187" rx="9"/></clipPath>
     <clipPath id={`${id}-ac-clip`}><rect x={ax+8} y={ay+8} width={aw-16} height="187" rx="9"/></clipPath>
+    <clipPath id={`${id}-ess-clip`}><rect x={ex+8} y={ey+8} width={ew-16} height="187" rx="9"/></clipPath>
     <clipPath id={`${id}-ems-clip`}><rect x="8" y="8" width={bw-16} height="187" rx="9"/></clipPath>
     <g id={`${id}-lock`} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-1" width="16" height="13" rx="3"/><path d="M-5-1v-5a5 5 0 0 1 10 0v5M0 4v3"/></g>
     <g id={`${id}-shield`} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0-15 13-10v12c0 10-13 17-13 17S-13 12-13 2v-12z"/><path d="m-6 2 4 4 9-10"/></g>
@@ -92,7 +93,7 @@ const [px,py] = pos.platform;
 
   <g class="charger-card ess-card">
     <rect x={ex} y={ey} width={ew} height={eh} rx="13" fill="#f7f6f2" stroke="#d5ddd1" filter={`url(#${id}-shadow)`}/>
-    <image href="/images/hardware/ess-261.webp" x={ex+5} y={ey+7} width={ew-10} height="187" preserveAspectRatio="xMidYMid meet" style="mix-blend-mode:multiply"/>
+    <image href="/images/hardware/ess-261.webp" x={ex+8} y={ey+8} width={ew-16} height="187" preserveAspectRatio="xMidYMid slice" clip-path={`url(#${id}-ess-clip)`} style="mix-blend-mode:multiply"/>
     <path d={`M${ex+17} ${ey+198}h${ew-34}`} stroke="#d6dcd2"/>
     <text class="device-label" x={ex+ew/2} y={ey+222} text-anchor="middle">{en ? 'ESS battery' : 'ESS-batterij'}</text>
   </g>
