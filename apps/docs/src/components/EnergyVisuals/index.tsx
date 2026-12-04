@@ -230,7 +230,7 @@ export function ControlArchitecture({locale}: EnergyVisualProps = {}) {
  const {id,t,en}=useVisual(locale);
  const [activeLayer,setActiveLayer]=useState(0);
  const discovery=useDiscovery(architecturePreview,setActiveLayer);
- const controllerImage = useBaseUrl('/img/ems-edge-e410.webp');
+ const controllerImage = useBaseUrl('/img/ems-edge-e410.webp?v=bastion-ems-20261204');
  const c=t.architecture;
  return <figure ref={discovery.root} className={styles.visual} aria-labelledby={`${id}-caption`} data-control-architecture="true">
   <FigureHeader eyebrow={c.eyebrow} model={c.model}/>
