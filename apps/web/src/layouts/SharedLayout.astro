@@ -28,7 +28,9 @@ const canonical = (l: Lang) => new URL(paths[l], gatewayOrigin).href;
     {(page === 'receipt' || siteAudience === 'preview') && <meta name="robots" content="noindex, follow" />}
     <meta property="og:title" content={title+' | Stroomlijnen'} /><meta property="og:url" content={canonical(lang)} />
     <link rel="icon" href="/favicon-rings.png" /><meta name="theme-color" content="#f5f4ef" />
-  </head>
+  <!-- Umami analytics — anonymous, self-hosted (wiki #781) -->
+<script defer src="https://collect.stroomlijnen.nl/script.js" data-website-id="b049fbbe-5649-4332-84dd-1a25298987c3"></script>
+</head>
   <body data-page={page}>
     <a class="skip" href="#main">{en ? 'Skip to content' : 'Naar de inhoud'}</a>
     <header class="header"><div class="shell header-inner">
